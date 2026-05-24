@@ -877,7 +877,7 @@ def scrape_wikipedia_categories(cc, country_name):
 
     # Local-language Wikipedia editions
     country_langs = COUNTRY_LANGUAGES.get(cc, [])
-    for lang in country_langs[:2]:  # up to 2 local languages
+    for lang in country_langs[:12]:  # up to 12 local languages (raised from 2 for multilingual countries)
         if lang == 'en' or lang not in WIKIPEDIA_LANG_EDITIONS:
             continue
         if lang in langs_tried:
@@ -932,7 +932,7 @@ def scrape_wikipedia_org_search(cc, country_name):
     seen_titles = set()
 
     search_langs = []
-    for lang in country_langs[:2]:
+    for lang in country_langs[:12]:  # up to 12 local languages
         if lang in WIKIPEDIA_LANG_EDITIONS:
             search_langs.append(lang)
 

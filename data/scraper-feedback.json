@@ -13,14 +13,14 @@
       "runs": 1
     },
     "wikipedia_categories": {
-      "found": 137,
+      "found": 411,
       "inserted": 2,
-      "runs": 1
+      "runs": 3
     },
     "wikipedia_search": {
       "found": 0,
       "inserted": 2,
-      "runs": 1
+      "runs": 3
     }
   },
   "classes": {
@@ -178,21 +178,17 @@
     },
     "IN": {
       "name": "India",
-      "last_run": "2026-05-24T02:52:47.180623+00:00",
+      "last_run": "2026-05-24T02:56:58.519689+00:00",
       "total_found": 137,
-      "total_inserted": 6,
+      "total_inserted": 0,
       "by_source": {
-        "sparql": {
-          "found": 0,
-          "inserted": 2
-        },
         "wikipedia_categories": {
           "found": 137,
-          "inserted": 2
+          "inserted": 0
         },
         "wikipedia_search": {
           "found": 0,
-          "inserted": 2
+          "inserted": 0
         }
       }
     }
@@ -298,5 +294,5 @@
     "high_yield_classes": [],
     "best_wp_categories": []
   },
-  "updated_at": "2026-05-24T02:54:02.963774+00:00"
+  "updated_at": "2026-05-24T02:58:03.037445+00:00"
 }
