@@ -1,0 +1,230 @@
+{
+  "generated_at": "2026-05-05T11:43:03+00:00",
+  "dry_run": true,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [],
+  "scanned_until_limit": 9382,
+  "updated_or_would_update": 2720,
+  "by_rule": {
+    "cooperative": 551,
+    "commons_civic": 150,
+    "union": 172,
+    "housing_commons": 1092,
+    "education_commons": 1,
+    "open_knowledge": 16,
+    "farmers_market": 91,
+    "human_rights_reconciliation": 212,
+    "charitable_trust": 77,
+    "br_association": 8,
+    "mutual_aid": 17,
+    "indigenous_commons": 19,
+    "ecology": 238,
+    "health_care": 6,
+    "foundation": 48,
+    "food_security": 3,
+    "credit_union": 16,
+    "culture_commons": 3
+  },
+  "sample": [
+    {
+      "id": "rec_ee664314f9b8a7a4",
+      "name": "Emirates Community Empowerment (ECE)",
+      "country_code": "AE",
+      "source_file": "AE.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_220916aa1b925935",
+      "name": "Afghanistan Civil Society Network",
+      "country_code": "AF",
+      "source_file": "AF.json",
+      "rule": "commons_civic",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_39985d2fe0075f04",
+      "name": "Albania Civil Society Network",
+      "country_code": "AL",
+      "source_file": "AL.json",
+      "rule": "commons_civic",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_7ff1a4650650cc4a",
+      "name": "Confederation of the Trade Unions of Albania",
+      "country_code": "AL",
+      "source_file": "AL.json",
+      "rule": "union",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "union",
+      "tier": "B"
+    },
+    {
+      "id": "rec_1d89b56e6b7a9197",
+      "name": "Union of the Independent Trade Unions of Albania",
+      "country_code": "AL",
+      "source_file": "AL.json",
+      "rule": "union",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "union",
+      "tier": "B"
+    },
+    {
+      "id": "rec_0d4eb29df4638592",
+      "name": "Armenia Civil Society Network",
+      "country_code": "AM",
+      "source_file": "AM.json",
+      "rule": "commons_civic",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e056f029e86384ab",
+      "name": "Farm Credit Armenia Universal Credit Organization Commercial Cooperative (FCA UCO CC)",
+      "country_code": "AM",
+      "source_file": "AM.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_92a451f4483ed1e1",
+      "name": "Habitat for Humanity Armenia",
+      "country_code": "AM",
+      "source_file": "AM.json",
+      "rule": "housing_commons",
+      "framework_area": "universal_sufficiency",
+      "model_type": "housing_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9e651bf7dcf4306e",
+      "name": "Abastan Community Space",
+      "country_code": "AM",
+      "source_file": "AM.json",
+      "rule": "housing_commons",
+      "framework_area": "universal_sufficiency",
+      "model_type": "housing_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_0cca815aa6da5a45",
+      "name": "Angola Civil Society Network",
+      "country_code": "AO",
+      "source_file": "AO.json",
+      "rule": "commons_civic",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_fb437884bfb83050",
+      "name": "Central Geral de Sindicatos Independentes e Livres de Angola",
+      "country_code": "AO",
+      "source_file": "AO.json",
+      "rule": "union",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "union",
+      "tier": "B"
+    },
+    {
+      "id": "rec_97376f4009eb380f",
+      "name": "Argentina Civil Society Network",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "commons_civic",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_1d53448f21f74dc3",
+      "name": "Asociación de Cooperativas Argentinas Cooperativa Limitada (ACA C.L.)",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_c454b1a977ce8822",
+      "name": "Confederación Cooperativa de la República Argentina Ltda. (COOPERAR)",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e814789b68f9a518",
+      "name": "Cooperativa de Trabajos Portuarios Limitada de San Martin (Coop Portuaria)",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_3472c4fd6b04851a",
+      "name": "Federación Argentina de Cooperativas de Consumo (FACC)",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_25a3c40e4772d114",
+      "name": "Sancor Cooperativa de Seguros Ltda",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_4e03a947b36e77a0",
+      "name": "Agricultores Federados Argentinos Sociedad Cooperativa Limitada (AFA S.C.L.)",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9c83cf1798cfe982",
+      "name": "Habitat for Humanity Argentina",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "housing_commons",
+      "framework_area": "universal_sufficiency",
+      "model_type": "housing_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_2e6b32cb0811aee3",
+      "name": "Red Sol",
+      "country_code": "AR",
+      "source_file": "AR.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-05-05T11:19:29+00:00",
+  "dry_run": true,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "BR",
+    "AU",
+    "BG"
+  ],
+  "scanned_until_limit": 20736,
+  "updated_or_would_update": 20000,
+  "by_rule": {
+    "indigenous_commons": 674,
+    "culture_commons": 2341,
+    "public_benefit": 9415,
+    "education_commons": 4772,
+    "ecology": 298,
+    "health_care": 1799,
+    "foundation": 690,
+    "commons_civic": 11
+  },
+  "sample": [
+    {
+      "id": "rec_7afdd11d3e09017a",
+      "name": "Arising Indigenous Community Development Aid Incorporated",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_fa8fb98bc750698f",
+      "name": "Barwon Heads Community Arts Garden- Sustainability Group",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "culture_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "culture_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_bff5306831a01692",
+      "name": "DCSS = DIVERSE COMMUNITY JUSTICE & SOCIAL SERVICES (DCSS AUSTRALIA INC.) DEI LGBTIQA + DISABILITY & INDIGENOUS NONPROFIT CHARITY FOUNDATION",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_6003cdf170a33ba7",
+      "name": "Indigenous Futures Foundation Ltd",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e09fe57672939a05",
+      "name": "National Indigenous Corporation of Australia",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_01006aef9fa3427e",
+      "name": "The Yindjibarndi People Community Trust",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e19e5708c0824838",
+      "name": "Australian Chinese & Descendants Mutual Association Community Limited",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_ada9c489ffd6dbe5",
+      "name": "Australian Indigenous Alpine Sport Foundation Incorporated",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_5eb747b03a7d46dd",
+      "name": "COLLECTIVE EMPOWERMENT FOUNDATION LTD",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_321036aecd1af738",
+      "name": "COMMUNITY GARDENS AUSTRALIA LIMITED",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e3ff55967943104b",
+      "name": "Central Queensland Indigenous Development Limited",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_97f856486015faf4",
+      "name": "Gum Tree Foundation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9f5613f8c6855999",
+      "name": "Indigenous Education Foundation Limited",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_1552d75bd046b4dd",
+      "name": "Indigenous People of Biafra (Biafra Community in Australia) Incorporated",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_b8da60f24423ad77",
+      "name": "Mental Health and Well-being Foundation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_0d89b680d83a20b8",
+      "name": "Minderoo Foundation Limited as trustee for The Minderoo Foundation Trust",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_554950a904f648a4",
+      "name": "National Aboriginal & Torres Strait Islander Women's Alliance (Indigenous Corporation)",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_bff3ba9da15569aa",
+      "name": "National Centre Of Indigenous Excellence Limited",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_0bdff7567eca646a",
+      "name": "PHIL WALLEYSTACK INDIGENOUS ARTS FOUNDATION LIMITED",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_5eb56c149ea9ffd9",
+      "name": "THE GREENFIELDS FOUNDATION OF THE RURAL COMMUNITY BIODIVERSITY CONCEPTS LTD",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_298194f37e2b521f",
+      "name": "THE INDIGENOUS MARATHON FOUNDATION LIMITED.",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_afcc70e6fa633fe4",
+      "name": "THE INDIGENOUS SYSTEMS KNOWLEDGE COLLECTIVE LTD",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_72ced72de9591874",
+      "name": "The Leigh Phillips Charitable Foundation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_b4721a8b9d2a28a3",
+      "name": "The Michele Canci Foundation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_8bb6c1ffac8c273d",
+      "name": "The PW Foundation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    }
+  ]
+}

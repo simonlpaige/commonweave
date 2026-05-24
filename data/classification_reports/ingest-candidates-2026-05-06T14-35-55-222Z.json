@@ -1,0 +1,974 @@
+{
+  "dry_run": true,
+  "explicitOnly": false,
+  "promoteDiscovered": true,
+  "minQuality": 110,
+  "limit": 20,
+  "considered": 347,
+  "reviewed": 347,
+  "wouldInsert": 20,
+  "inserted": 0,
+  "skipped": 69,
+  "duplicates": 5,
+  "report": [
+    {
+      "id": "auto-directory-source-sixth-declaration-of-the-selva-lacandona-enlace-zapatista-68747470",
+      "action": "skip-duplicate",
+      "score": 135,
+      "proposed_name": "Sixth Declaration of the Selva Lacandona « Enlace Zapatista",
+      "matches": [
+        {
+          "id": "candidate-550411932b3299a9",
+          "name": "EZLN / Zapatistas",
+          "status": "candidate",
+          "website": "https://enlacezapatista.ezln.org.mx/",
+          "country_code": "MX"
+        }
+      ]
+    },
+    {
+      "id": "auto-directory-source-l-s-zapatistas-y-la-otra-los-peatones-de-la-historia-parte-iii-enlace-zapatista-68747470",
+      "action": "skip-duplicate",
+      "score": 135,
+      "proposed_name": "L@s zapatistas y la Otra: los peatones de la historia. Parte III. « Enlace Zapatista",
+      "matches": [
+        {
+          "id": "candidate-550411932b3299a9",
+          "name": "EZLN / Zapatistas",
+          "status": "candidate",
+          "website": "https://enlacezapatista.ezln.org.mx/",
+          "country_code": "MX"
+        }
+      ]
+    },
+    {
+      "id": "auto-directory-source-enero-zapatista-2022-enlace-zapatista-68747470",
+      "action": "skip-duplicate",
+      "score": 135,
+      "proposed_name": "Enero Zapatista 2022 « Enlace Zapatista",
+      "matches": [
+        {
+          "id": "candidate-550411932b3299a9",
+          "name": "EZLN / Zapatistas",
+          "status": "candidate",
+          "website": "https://enlacezapatista.ezln.org.mx/",
+          "country_code": "MX"
+        }
+      ]
+    },
+    {
+      "id": "auto-directory-source-indigenous-governing-council-congreso-nacional-ind-gena-68747470",
+      "action": "would-insert",
+      "score": 135,
+      "dbid": "candidate-23311a96c8cae63d",
+      "name": "Indigenous Governing Council - Congreso Nacional Indígena",
+      "country_code": "MX",
+      "website": "https://congresonacionalindigena.org/"
+    },
+    {
+      "id": "auto-network-connector-conseil-indig-ne-de-gouvernement-congreso-nacional-ind-gena-68747470",
+      "action": "would-insert",
+      "score": 135,
+      "dbid": "candidate-d814ae2fcc59f6f7",
+      "name": "Conseil Indigène de Gouvernement - Congreso Nacional Indígena",
+      "country_code": "MX",
+      "website": "http://congresonacionalindigena.org/"
+    },
+    {
+      "id": "auto-network-connector-welcome-to-community-networks-68747470",
+      "action": "would-insert",
+      "score": 135,
+      "dbid": "candidate-665818a669f56e97",
+      "name": "| Welcome to Community Networks",
+      "country_code": "US",
+      "website": "https://communitynets.org/"
+    },
+    {
+      "id": "auto-candidate-org-lead-program-of-the-first-session-of-the-international-meetings-of-resistance-and-reb-68747470",
+      "action": "skip-duplicate",
+      "score": 125,
+      "proposed_name": "PROGRAM OF THE FIRST SESSION OF THE INTERNATIONAL MEETINGS OF RESISTANCE AND REBELLIES. Tables and Speakers. « Enlace Zapatista",
+      "matches": [
+        {
+          "id": "candidate-550411932b3299a9",
+          "name": "EZLN / Zapatistas",
+          "status": "candidate",
+          "website": "https://enlacezapatista.ezln.org.mx/",
+          "country_code": "MX"
+        }
+      ]
+    },
+    {
+      "id": "auto-candidate-org-lead-brigada-de-observaci-n-y-solidaridad-a-comunidades-zapatistas-del-27-de-agosto-a-68747470",
+      "action": "skip-duplicate",
+      "score": 125,
+      "proposed_name": "Brigada de observación y solidaridad a comunidades zapatistas. Del 27 de agosto al 3 de septiembre. « Enlace Zapatista",
+      "matches": [
+        {
+          "id": "candidate-550411932b3299a9",
+          "name": "EZLN / Zapatistas",
+          "status": "candidate",
+          "website": "https://enlacezapatista.ezln.org.mx/",
+          "country_code": "MX"
+        }
+      ]
+    },
+    {
+      "id": "auto-candidate-org-lead-what-is-the-cni-congreso-nacional-ind-gena-68747470",
+      "action": "would-insert",
+      "score": 125,
+      "dbid": "candidate-20a33f92476fea42",
+      "name": "Congreso Nacional Indígena",
+      "country_code": "MX",
+      "website": "https://congresonacionalindigena.org/"
+    },
+    {
+      "id": "auto-network-connector-about-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "About // rhizomatica",
+      "proposed_name": "rhizomatica",
+      "website": "https://www.rhizomatica.org/about/"
+    },
+    {
+      "id": "auto-network-connector-resources-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Resources // rhizomatica",
+      "proposed_name": "rhizomatica",
+      "website": "https://www.rhizomatica.org/resources/"
+    },
+    {
+      "id": "auto-directory-source-what-we-do-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "What We Do // rhizomatica",
+      "proposed_name": "rhizomatica",
+      "website": "https://www.rhizomatica.org/what-we-do/"
+    },
+    {
+      "id": "auto-network-connector-uncategorized-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Uncategorized // rhizomatica",
+      "proposed_name": "Uncategorized // rhizomatica",
+      "website": "https://www.rhizomatica.org/category/uncategorized/"
+    },
+    {
+      "id": "auto-candidate-org-lead-peter-bloom-rhizomatica-68747470",
+      "action": "would-insert",
+      "score": 125,
+      "dbid": "candidate-d1cd3b41474253b0",
+      "name": "Peter Bloom // rhizomatica",
+      "country_code": "MX",
+      "website": "https://rhizomatica.org/"
+    },
+    {
+      "id": "auto-network-connector-europe-ripess-eu-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Europe – RIPESS EU",
+      "proposed_name": "Europe – RIPESS EU",
+      "website": "https://www.ripess.org/europe-ripess-eu/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-food-sovereignty-ripess-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Food sovereignty – RIPESS",
+      "proposed_name": "Food sovereignty – RIPESS",
+      "website": "https://www.ripess.org/working-areas/food-sovereignty/?lang=en"
+    },
+    {
+      "id": "auto-directory-source-advocacy-and-public-policies-ripess-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Advocacy and public policies – RIPESS",
+      "proposed_name": "Advocacy and public policies – RIPESS",
+      "website": "https://www.ripess.org/plaidoyer-et-politiques-publiques/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-platform-cooperativism-consortium-a-hub-that-helps-you-start-grow-or-convert-to--68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Platform Cooperativism Consortium | A hub that helps you start, grow, or convert to platform co-ops.",
+      "proposed_name": "Platform Cooperativism Consortium | A hub that helps you start, grow, or convert to platform co-ops.",
+      "website": "https://platform.coop/"
+    },
+    {
+      "id": "auto-network-connector-the-platform-cooperativism-consortium-platform-cooperativism-consortium-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "The Platform Cooperativism Consortium | Platform Cooperativism Consortium",
+      "proposed_name": "The Platform Cooperativism Consortium | Platform Cooperativism Consortium",
+      "website": "https://platform.coop/about/pcc/"
+    },
+    {
+      "id": "auto-directory-source-welcome-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Welcome – Platform Co-op Directory",
+      "proposed_name": "Welcome – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/"
+    },
+    {
+      "id": "auto-directory-source-cca-global-partners-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "CCA Global Partners – Platform Co-op Directory",
+      "proposed_name": "CCA Global Partners – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/organizations/1829"
+    },
+    {
+      "id": "auto-directory-source-search-results-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Search results – Platform Co-op Directory",
+      "proposed_name": "Search results – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/search/?s="
+    },
+    {
+      "id": "auto-directory-source-u-s-federation-of-worker-cooperatives-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "U.S. Federation of Worker Cooperatives – Platform Co-op Directory",
+      "proposed_name": "U.S. Federation of Worker Cooperatives – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/organizations/1828"
+    },
+    {
+      "id": "auto-directory-source-cohere-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Cohere – Platform Co-op Directory",
+      "proposed_name": "Cohere – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/organizations/1797"
+    },
+    {
+      "id": "auto-directory-source-members-of-the-international-cooperative-alliance-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Members of the International Cooperative Alliance | ICA",
+      "proposed_name": "ICA",
+      "website": "https://ica.coop/en/our-members/search-our-members"
+    },
+    {
+      "id": "auto-network-connector-international-cooperative-alliance-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "International Cooperative Alliance | ICA",
+      "proposed_name": "International Cooperative Alliance | ICA",
+      "website": "https://ica.coop/en"
+    },
+    {
+      "id": "auto-directory-source-alliance-members-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Alliance Members | ICA",
+      "proposed_name": "Alliance Members | ICA",
+      "website": "https://ica.coop/en/alliance-members"
+    },
+    {
+      "id": "auto-network-connector-about-international-cooperative-alliance-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "About International Cooperative Alliance | ICA",
+      "proposed_name": "ICA",
+      "website": "https://ica.coop/en/about-us/international-cooperative-alliance"
+    },
+    {
+      "id": "auto-directory-source-cooperatives-connect-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Cooperatives Connect | ICA",
+      "proposed_name": "Cooperatives Connect | ICA",
+      "website": "https://ica.coop/en/cooperatives-connect"
+    },
+    {
+      "id": "auto-directory-source-icett-members-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "ICETT Members | ICA",
+      "proposed_name": "ICETT Members | ICA",
+      "website": "https://ica.coop/en/icett/icett-members"
+    },
+    {
+      "id": "auto-directory-source-our-team-ica-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Our team | ICA",
+      "proposed_name": "Our team | ICA",
+      "website": "https://ica.coop/en/about-us/our-team"
+    },
+    {
+      "id": "auto-network-connector-find-your-local-open-food-network-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Find your local Open Food Network - Open Food Network",
+      "proposed_name": "Find your local Open Food Network - Open Food Network",
+      "website": "https://openfoodnetwork.org/find-your-local-open-food-network/"
+    },
+    {
+      "id": "auto-directory-source-a-new-way-of-working-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "A new way of working - Open Food Network",
+      "proposed_name": "A new way of working - Open Food Network",
+      "website": "https://openfoodnetwork.org/a-new-way-of-working/"
+    },
+    {
+      "id": "auto-directory-source-member-directory-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Member Directory - America's Electric Cooperatives",
+      "proposed_name": "Member Directory - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/our-organization/nreca-member-directory"
+    },
+    {
+      "id": "auto-network-connector-home-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Home - America's Electric Cooperatives",
+      "proposed_name": "America's Electric Cooperatives",
+      "website": "https://www.electric.coop/"
+    },
+    {
+      "id": "auto-directory-source-review-our-associate-member-directory-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Review our Associate Member Directory - America's Electric Cooperatives",
+      "proposed_name": "Review our Associate Member Directory - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/for-advertisers/associate-membership/review-associate-member-directory"
+    },
+    {
+      "id": "auto-directory-source-update-or-submit-your-member-listing-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Update or Submit Your Member Listing - America's Electric Cooperatives",
+      "proposed_name": "Update or Submit Your Member Listing - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/for-advertisers/associate-membership/update-submit-associate-member-listing"
+    },
+    {
+      "id": "auto-directory-source-membership-structure-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Membership Structure - America's Electric Cooperatives",
+      "proposed_name": "America's Electric Cooperatives",
+      "website": "https://www.electric.coop/our-organization/membership-structure"
+    },
+    {
+      "id": "auto-network-connector-the-institute-for-local-self-reliance-announces-two-initiatives-to-foster-local--68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "The Institute for Local Self-Reliance Announces Two Initiatives to Foster Local Broadband Solutions | Welcome to Community Networks",
+      "proposed_name": "The Institute for Local Self-Reliance Announces Two Initiatives to Foster Local Broadband Solutions | Welcome to Community Networks",
+      "website": "https://communitynets.org/content/institute-local-self-reliance-announces-two-initiatives-foster-local-broadband-solutions"
+    },
+    {
+      "id": "auto-network-connector-christopher-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "christopher | Welcome to Community Networks",
+      "proposed_name": "christopher | Welcome to Community Networks",
+      "website": "https://communitynets.org/users/christopher"
+    },
+    {
+      "id": "auto-directory-source-digital-inclusion-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "digital inclusion | Welcome to Community Networks",
+      "proposed_name": "digital inclusion | Welcome to Community Networks",
+      "website": "https://communitynets.org/tags/digital-inclusion"
+    },
+    {
+      "id": "auto-network-connector-incumbent-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "incumbent | Welcome to Community Networks",
+      "proposed_name": "incumbent | Welcome to Community Networks",
+      "website": "https://mail.communitynets.org/tags/incumbent"
+    },
+    {
+      "id": "auto-network-connector-anchor-institutions-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "anchor institutions | Welcome to Community Networks",
+      "proposed_name": "anchor institutions | Welcome to Community Networks",
+      "website": "https://communitynets.org/tags/anchor-institutions?page=1"
+    },
+    {
+      "id": "auto-directory-source-land-trust-alliance-membership-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Land Trust Alliance membership - Land Trust Alliance",
+      "proposed_name": "Land Trust Alliance membership - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/membership"
+    },
+    {
+      "id": "auto-directory-source-affiliate-member-directory-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Affiliate Member Directory - Land Trust Alliance",
+      "proposed_name": "Affiliate Member Directory - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/connect/affiliates"
+    },
+    {
+      "id": "auto-directory-source-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Land Trust Alliance",
+      "proposed_name": "Land Trust Alliance",
+      "website": "https://landtrustalliance.org/"
+    },
+    {
+      "id": "auto-directory-source-membership-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Membership - Land Trust Alliance",
+      "proposed_name": "Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/membership/alliance-membership"
+    },
+    {
+      "id": "auto-network-connector-transformations-land-trusts-share-the-alliance-spark-that-led-to-change-land-tru-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Transformations: Land trusts share the Alliance \"spark\" that led to change - Land Trust Alliance",
+      "proposed_name": "Transformations: Land trusts share the Alliance \"spark\" that led to change - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/learn/explore/transformations-land-trusts-share-the-alliance-spark-that-led-to-change"
+    },
+    {
+      "id": "auto-network-connector-connect-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Connect - Land Trust Alliance",
+      "proposed_name": "Connect - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/connect"
+    },
+    {
+      "id": "auto-directory-source-conservation-partners-llc-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Conservation Partners, LLC - Land Trust Alliance",
+      "proposed_name": "Conservation Partners, LLC - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/connect/affiliates/conservation-partners-llc"
+    },
+    {
+      "id": "auto-directory-source-member-benefits-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Member benefits - Land Trust Alliance",
+      "proposed_name": "Member benefits - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/membership/alliance-membership/benefits"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network",
+      "proposed_name": "Global Ecovillage Network",
+      "website": "https://ecovillage.org/"
+    },
+    {
+      "id": "auto-network-connector-region-pages-archive-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Region Pages Archive - Global Ecovillage Network",
+      "proposed_name": "Region Pages Archive - Global Ecovillage Network",
+      "website": "https://ecovillage.org/regions/"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-oceania-asia-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network Oceania & Asia",
+      "proposed_name": "Global Ecovillage Network Oceania & Asia",
+      "website": "https://genoaecovillage.org/"
+    },
+    {
+      "id": "auto-directory-source-north-america-genna-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "North America (GENNA) - Global Ecovillage Network",
+      "proposed_name": "North America (GENNA) - Global Ecovillage Network",
+      "website": "https://ecovillage.org/region/genna/"
+    },
+    {
+      "id": "auto-directory-source-about-the-solution-library-the-directory-of-sustainability-solutions-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "About the Solution Library - the Directory of Sustainability Solutions",
+      "proposed_name": "the Directory of Sustainability Solutions",
+      "website": "https://ecovillage.org/solutions/about/"
+    },
+    {
+      "id": "auto-network-connector-funded-projects-educational-classes-training-tools-it-projects-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Funded Projects - Educational Classes, Training Tools, IT Projects",
+      "proposed_name": "Funded Projects - Educational Classes, Training Tools, IT Projects",
+      "website": "https://ecovillage.org/funded-projects/"
+    },
+    {
+      "id": "auto-network-connector-gen-ambassador-representatives-of-the-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "GEN Ambassador - Representatives of the Global Ecovillage Network",
+      "proposed_name": "GEN Ambassador - Representatives of the Global Ecovillage Network",
+      "website": "https://ecovillage.org/ambassadors/"
+    },
+    {
+      "id": "auto-directory-source-aims-goals-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Aims & Goals",
+      "proposed_name": "Aims & Goals",
+      "website": "https://ecovillage.org/our-work/research-ecovillages/gen-research-aims/"
+    },
+    {
+      "id": "auto-directory-source-home-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Home | Permaculture Association",
+      "proposed_name": "Permaculture Association",
+      "website": "https://www.permaculture.org.uk/"
+    },
+    {
+      "id": "auto-network-connector-our-projects-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Our Projects | Permaculture Association",
+      "proposed_name": "Our Projects | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/our-projects"
+    },
+    {
+      "id": "auto-directory-source-our-partners-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Our Partners | Permaculture Association",
+      "proposed_name": "Our Partners | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/partners"
+    },
+    {
+      "id": "auto-directory-source-membership-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Membership | Permaculture Association",
+      "proposed_name": "Permaculture Association",
+      "website": "https://www.permaculture.org.uk/our-work/membership"
+    },
+    {
+      "id": "auto-directory-source-lifetime-membership-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Lifetime Membership | Permaculture Association",
+      "proposed_name": "Lifetime Membership | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/join/lifetime-membership"
+    },
+    {
+      "id": "auto-network-connector-what-is-permaculture-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "What is Permaculture? | Permaculture Association",
+      "proposed_name": "What is Permaculture? | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/what-is-permaculture?mmfile=whatispermaculture"
+    },
+    {
+      "id": "auto-network-connector-our-track-record-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Our track record | Permaculture Association",
+      "proposed_name": "Our track record | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/our-work/our-track-record"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-disaster-relief-solidarity-not-charity-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Mutual Aid Disaster Relief - Solidarity Not Charity",
+      "proposed_name": "Mutual Aid Disaster Relief - Solidarity Not Charity",
+      "website": "https://mutualaiddisasterrelief.org/"
+    },
+    {
+      "id": "auto-directory-source-about-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "About - Mutual Aid Disaster Relief",
+      "proposed_name": "Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/about/"
+    },
+    {
+      "id": "auto-directory-source-co-conspirators-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Co Conspirators - Mutual Aid Disaster Relief",
+      "proposed_name": "Co Conspirators - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/co-conspirators/"
+    },
+    {
+      "id": "auto-directory-source-collective-care-is-our-best-weapon-against-pandemic-and-endemic-disasters-mutual-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Collective Care Is Our Best Weapon against Pandemic and Endemic Disasters - Mutual Aid Disaster Relief",
+      "proposed_name": "Collective Care Is Our Best Weapon against Pandemic and Endemic Disasters - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/collective-care/"
+    },
+    {
+      "id": "auto-directory-source-join-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Join - Mutual Aid Disaster Relief",
+      "proposed_name": "Join - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/join/"
+    },
+    {
+      "id": "auto-directory-source-california-public-utilities-commission-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "California Public Utilities Commission | Welcome to Community Networks",
+      "proposed_name": "California Public Utilities Commission | Welcome to Community Networks",
+      "website": "https://communitynets.org/tags/tags/california-public-utilities-commission"
+    },
+    {
+      "id": "auto-directory-source-volunteer-in-an-ecovillage-region-or-with-the-international-network-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Volunteer in an Ecovillage, Region, or with the international Network",
+      "proposed_name": "Volunteer in an Ecovillage, Region, or with the international Network",
+      "website": "https://ecovillage.org/get-involved/volunteer/"
+    },
+    {
+      "id": "auto-directory-source-educator-members-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 125,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Educator members | Permaculture Association",
+      "proposed_name": "Educator members | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/education/members"
+    },
+    {
+      "id": "auto-directory-source-zapatista-army-of-national-liberation-wikipedia-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-200e3f34fc76a800",
+      "name": "Zapatista Army of National Liberation - Wikipedia",
+      "country_code": "MX",
+      "website": "https://en.wikipedia.org/"
+    },
+    {
+      "id": "auto-directory-source-words-of-the-ezln-radio-zapatista-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-7bff253407566c64",
+      "name": "Words of the EZLN | Radio Zapatista",
+      "country_code": "MX",
+      "website": "https://radiozapatista.org/"
+    },
+    {
+      "id": "auto-network-connector-zapatista-army-of-national-liberation-ezln-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-128803b95a067ca5",
+      "name": "Zapatista Army of National Liberation (EZLN)",
+      "country_code": "MX",
+      "website": "https://moderninsurgent.org/"
+    },
+    {
+      "id": "auto-network-connector-chiapas-support-committee-home-of-the-compa-ero-manuel-blog-on-zapatistas-mexico-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-81a9a832694abc2a",
+      "name": "Chiapas Support Committee | Home of the Compañero Manuel blog on zapatistas & mexico",
+      "country_code": "MX",
+      "website": "https://chiapas-support.org/"
+    },
+    {
+      "id": "auto-network-connector-from-here-to-autonomy-mexico-s-zapatistas-combine-local-administration-and-natio-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-5982ac21a4e792f2",
+      "name": "From Here to Autonomy: Mexico’s Zapatistas Combine Local Administration and National Politics – Planners Network",
+      "country_code": "MX",
+      "website": "https://plannersnetwork.org/"
+    },
+    {
+      "id": "auto-directory-source-july-2022-openteam-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-f3975d1295ede7e9",
+      "name": "July 2022 – OpenTEAM",
+      "country_code": "MX",
+      "website": "https://openteam.community/"
+    },
+    {
+      "id": "auto-directory-source-a-collaborative-directory-of-the-cooperative-solidarity-new-economy-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-560e86c3b5d523ef",
+      "name": "A collaborative directory of the cooperative + solidarity + new economy",
+      "country_code": "AE",
+      "website": "https://find.coop/"
+    },
+    {
+      "id": "auto-directory-source-member-directory-new-economy-coalition-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-cf1bb8f429953d8f",
+      "name": "Member Directory - New Economy Coalition",
+      "country_code": "AE",
+      "website": "https://neweconomy.net/"
+    },
+    {
+      "id": "auto-directory-source-us-solidarity-economy-mapping-platform-index-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-5d20c90352004cf4",
+      "name": "US Solidarity Economy Mapping Platform: index",
+      "country_code": "AE",
+      "website": "https://solidarityeconomy.us/"
+    },
+    {
+      "id": "auto-directory-source-solidarity-economy-association-supporting-the-growth-of-the-solidarity-economy-m-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-1c2633b495129c76",
+      "name": "Solidarity Economy Association – Supporting the growth of the Solidarity Economy Movement in the UK and beyond.",
+      "country_code": "AE",
+      "website": "https://solidarityeconomy.coop/"
+    },
+    {
+      "id": "auto-directory-source-u-s-solidarity-economy-network-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-63c5d6916c0dc267",
+      "name": "U.S. Solidarity Economy Network",
+      "country_code": "AE",
+      "website": "https://ussen.org/"
+    },
+    {
+      "id": "auto-network-connector-home-national-digital-inclusion-alliance-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-52d922536d7374a5",
+      "name": "National Digital Inclusion Alliance",
+      "country_code": "AE",
+      "website": "https://digitalinclusion.org/"
+    },
+    {
+      "id": "auto-network-connector-ini-augustine-on-mutual-aid-and-community-connectivity-building-for-digital-equi-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-4a1aa09e85eacc39",
+      "name": "Ini Augustine on Mutual Aid and Community Connectivity - Building for Digital Equity Podcast Episode 11 | Welcome to Community Networks",
+      "country_code": "AE",
+      "website": "https://communitynets.org/"
+    },
+    {
+      "id": "auto-network-connector-community-care-during-austerity-mutual-aid-and-online-connection-among-disabled--68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-50990453f16fdd31",
+      "name": "Community Care During Austerity: Mutual Aid and Online Connection Among Disabled Americans",
+      "country_code": "AE",
+      "website": "https://digitalcommons.georgiasouthern.edu/"
+    },
+    {
+      "id": "auto-network-connector-autonomy-of-indigenous-peoples-in-the-federation-of-malaysia-a-tale-of-three-ins-68747470",
+      "action": "would-insert",
+      "score": 120,
+      "dbid": "candidate-65eba4dff20c9ebc",
+      "name": "Autonomy of Indigenous peoples in the Federation of Malaysia: a tale of three institutional settings: Territory, Politics, Governance: Vol 12, No 5",
+      "country_code": "AE",
+      "website": "https://tandfonline.com/"
+    }
+  ]
+}

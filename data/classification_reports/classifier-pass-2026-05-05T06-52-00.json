@@ -1,0 +1,143 @@
+{
+  "generated_at": "2026-05-05T11:52:00+00:00",
+  "dry_run": true,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "AU"
+  ],
+  "scanned_until_limit": 3804,
+  "updated_or_would_update": 990,
+  "by_rule": {
+    "au_animal_welfare": 836,
+    "au_aged_disability_care": 52,
+    "au_public_ancillary_foundation": 19,
+    "au_family_youth_care": 5,
+    "au_neighbourhood_centre": 39,
+    "au_museum_history_arts": 11,
+    "au_rsl_veterans": 16,
+    "au_school_education": 7,
+    "au_emergency_rescue": 5
+  },
+  "sample": [
+    {
+      "id": "rec_9edd34ca9b57e4f1",
+      "name": "The Rescue Collective Inc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_animal_welfare",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_6ae4f601d6b5a8f6",
+      "name": "The Trustee For General Research Account - Psychiatric Services- (Psychiatric Illness And Intellectual Disability Donation Trust Fund)",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_aged_disability_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9fdd18b379275214",
+      "name": "The Trustee For Margaret Rose Hall Bequest-(Psychiatric Illness And Intellectual Disability Donation Trust Fund)",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_aged_disability_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_92d577fddcfe359d",
+      "name": "The Trustee For The Bruce Bowman Pearce Bequest Psychiatric Services-(Psychiatric Illness And Intellectual Disability Donation Trust Fund)",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_aged_disability_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_2d2d791b52e5a829",
+      "name": "The Trustee For Willsmere Trust Fund-(Psychiatric Illness And Intellectual Disability Donation Trust Fund)",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_aged_disability_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_d6f272ee7aa4441a",
+      "name": "Albury Wodonga Animal Rescue Trust",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_animal_welfare",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_c14c8e72011f3e45",
+      "name": "Animal Trust Society",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_animal_welfare",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_060e55af1808caf2",
+      "name": "Hamilton & District Aged Care Trust",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_aged_disability_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_40733726ecf14ce0",
+      "name": "Hervey Bay Disability & Community Assistance Inc.",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_aged_disability_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_b8eee1add8e072a1",
+      "name": "Junction Mountain Sanctuary Trust",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_animal_welfare",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_58f6f3f27ed3a452",
+      "name": "Kibble J And D M Trust Fund",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_animal_welfare",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e2f5cf04aa1550c9",
+      "name": "Kibble M Trust",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "au_animal_welfare",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    }
+  ]
+}

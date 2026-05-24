@@ -1,0 +1,302 @@
+{
+  "version": 1,
+  "sources": {
+    "commonweave-source-discovery-loop": {
+      "found": 0,
+      "inserted": 691,
+      "filtered": 33,
+      "scores": []
+    },
+    "sparql": {
+      "found": 0,
+      "inserted": 2,
+      "runs": 1
+    },
+    "wikipedia_categories": {
+      "found": 137,
+      "inserted": 2,
+      "runs": 1
+    },
+    "wikipedia_search": {
+      "found": 0,
+      "inserted": 2,
+      "runs": 1
+    }
+  },
+  "classes": {
+    "unknown": {
+      "found": 0,
+      "inserted": 691,
+      "filtered": 0,
+      "scores": []
+    }
+  },
+  "countries": {
+    "": {
+      "found": 0,
+      "inserted": 461,
+      "filtered": 19,
+      "scores": []
+    },
+    "AE": {
+      "found": 0,
+      "inserted": 15,
+      "filtered": 0,
+      "scores": []
+    },
+    "AF": {
+      "found": 0,
+      "inserted": 4,
+      "filtered": 0,
+      "scores": []
+    },
+    "BN": {
+      "found": 0,
+      "inserted": 2,
+      "filtered": 0,
+      "scores": []
+    },
+    "DJ": {
+      "found": 0,
+      "inserted": 19,
+      "filtered": 3,
+      "scores": []
+    },
+    "ER": {
+      "found": 0,
+      "inserted": 2,
+      "filtered": 0,
+      "scores": []
+    },
+    "GA": {
+      "found": 0,
+      "inserted": 7,
+      "filtered": 0,
+      "scores": []
+    },
+    "GE": {
+      "found": 0,
+      "inserted": 4,
+      "filtered": 0,
+      "scores": []
+    },
+    "IQ": {
+      "found": 0,
+      "inserted": 29,
+      "filtered": 5,
+      "scores": []
+    },
+    "KW": {
+      "found": 0,
+      "inserted": 17,
+      "filtered": 0,
+      "scores": []
+    },
+    "LA": {
+      "found": 0,
+      "inserted": 17,
+      "filtered": 1,
+      "scores": []
+    },
+    "ME": {
+      "found": 0,
+      "inserted": 2,
+      "filtered": 0,
+      "scores": []
+    },
+    "QA": {
+      "found": 0,
+      "inserted": 2,
+      "filtered": 0,
+      "scores": []
+    },
+    "SA": {
+      "found": 0,
+      "inserted": 5,
+      "filtered": 1,
+      "scores": []
+    },
+    "SD": {
+      "found": 0,
+      "inserted": 3,
+      "filtered": 2,
+      "scores": []
+    },
+    "TJ": {
+      "found": 0,
+      "inserted": 3,
+      "filtered": 1,
+      "scores": []
+    },
+    "UK": {
+      "found": 0,
+      "inserted": 11,
+      "filtered": 0,
+      "scores": []
+    },
+    "AG": {
+      "found": 0,
+      "inserted": 15,
+      "filtered": 0,
+      "scores": []
+    },
+    "AL": {
+      "found": 0,
+      "inserted": 13,
+      "filtered": 0,
+      "scores": []
+    },
+    "KG": {
+      "found": 0,
+      "inserted": 14,
+      "filtered": 0,
+      "scores": []
+    },
+    "MZ": {
+      "found": 0,
+      "inserted": 13,
+      "filtered": 0,
+      "scores": []
+    },
+    "UZ": {
+      "found": 0,
+      "inserted": 13,
+      "filtered": 0,
+      "scores": []
+    },
+    "GW": {
+      "found": 0,
+      "inserted": 10,
+      "filtered": 0,
+      "scores": []
+    },
+    "OM": {
+      "found": 0,
+      "inserted": 10,
+      "filtered": 1,
+      "scores": []
+    },
+    "IN": {
+      "name": "India",
+      "last_run": "2026-05-24T02:52:47.180623+00:00",
+      "total_found": 137,
+      "total_inserted": 6,
+      "by_source": {
+        "sparql": {
+          "found": 0,
+          "inserted": 2
+        },
+        "wikipedia_categories": {
+          "found": 137,
+          "inserted": 2
+        },
+        "wikipedia_search": {
+          "found": 0,
+          "inserted": 2
+        }
+      }
+    }
+  },
+  "patterns": {
+    "high_yield_terms": [],
+    "junk_terms": [],
+    "junk_name_patterns": [
+      "zapatista",
+      "army",
+      "national",
+      "liberation",
+      "wikipedia",
+      "ezln",
+      "community",
+      "networks",
+      "newsletter",
+      "reflections",
+      "path",
+      "inclusive",
+      "prosperity",
+      "capital",
+      "power",
+      "international",
+      "permaculture",
+      "network",
+      "americas",
+      "department",
+      "federation",
+      "sovereign",
+      "indigenous",
+      "nations",
+      "digital",
+      "access",
+      "empowerment",
+      "initiative",
+      "cooperative",
+      "agreement",
+      "between",
+      "tribal",
+      "management",
+      "federal",
+      "lands",
+      "timor",
+      "leste",
+      "8211",
+      "apfp",
+      "fo4a",
+      "coop",
+      "solar",
+      "partnership",
+      "fy2016",
+      "djibouti",
+      "ethiopia",
+      "agree",
+      "boost",
+      "military",
+      "meet",
+      "team",
+      "djiboutian",
+      "passionate",
+      "changemakers",
+      "news",
+      "peoples",
+      "mexico",
+      "minority",
+      "rights",
+      "meaning",
+      "struggle",
+      "radical",
+      "notes",
+      "zapatistas",
+      "8217",
+      "fight",
+      "elections",
+      "schools",
+      "chiapas",
+      "john",
+      "howard",
+      "mending",
+      "iraq",
+      "foreign",
+      "affairs",
+      "ways",
+      "undp",
+      "supporting",
+      "stabilisation",
+      "contribution",
+      "from",
+      "denmark",
+      "supports",
+      "united",
+      "development",
+      "programme",
+      "longstanding",
+      "palestinian",
+      "oregon",
+      "food",
+      "systems"
+    ],
+    "high_yield_countries": [],
+    "zero_yield_countries": [],
+    "high_yield_classes": [],
+    "best_wp_categories": []
+  },
+  "updated_at": "2026-05-24T02:54:02.963774+00:00"
+}

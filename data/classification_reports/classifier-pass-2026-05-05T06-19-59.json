@@ -1,0 +1,275 @@
+{
+  "generated_at": "2026-05-05T11:19:59+00:00",
+  "dry_run": false,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "BR",
+    "AU",
+    "BG"
+  ],
+  "scanned_until_limit": 57625,
+  "updated_or_would_update": 50000,
+  "by_rule": {
+    "education_commons": 4589,
+    "public_benefit": 13406,
+    "culture_commons": 1531,
+    "health_care": 1286,
+    "indigenous_commons": 1170,
+    "ecology": 1405,
+    "commons_civic": 102,
+    "foundation": 20,
+    "br_association": 26491
+  },
+  "sample": [
+    {
+      "id": "rec_62c00e47bd779673",
+      "name": "Grenfell Public School P&C Assn",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_04147093de6e2ab2",
+      "name": "Greystanes High School Parents and Citizens' Association",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_eabc9306e07ea6dd",
+      "name": "Greystanes Primary School Parents And Citizens Association",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9aeaa9bd44ca4c3b",
+      "name": "GriefLink Incorporated",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_bdaf37b92ddd57ae",
+      "name": "Griffin Theatre Company Ltd",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "culture_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "culture_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_856619473ab07a0f",
+      "name": "Griffith East P&C Assoc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_2f963690ca29d94e",
+      "name": "Griffith North P&C Association",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_29c1764979dd760d",
+      "name": "Griffith Pre-School Kindergarten Inc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_929cd291301217e9",
+      "name": "Griffith Prostate Cancer Support Group",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "health_care",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_528692d589f8b3e2",
+      "name": "Griffith University",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_d323658f1b374031",
+      "name": "Griffith University Aviation Association - GUAVA",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_d4d59122c4dc0fff",
+      "name": "Griffith University Gold Coast Student Guild",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_f373e00ac8bd6a6f",
+      "name": "Griffith University Law Society",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9d71ee0b43d7f18b",
+      "name": "Griffith University Law Students' Association Inc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_c9b2f60e666632b8",
+      "name": "Griffith University Soaring Society",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_f43eccd61034a5b5",
+      "name": "Griffith War Memorial Museum Inc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "culture_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "culture_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_a86f71e3ca2cf6e6",
+      "name": "Griffith Wiradjuri Aboriginal Preschool Inc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_974888963b0c738f",
+      "name": "Gringai Aboriginal Corporation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_cfa3425053b4da15",
+      "name": "Grounded Living Inc",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e02e28429541e961",
+      "name": "Groundwater Guitar School Incorporated",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_91eadd36e2b534ee",
+      "name": "Group Disability Supports Incorporated",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "public_benefit",
+      "framework_area": "universal_sufficiency",
+      "model_type": "public_benefit",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e51d551360d9ea21",
+      "name": "Growling Grass Frog",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_af057c4b1c499533",
+      "name": "Guardian Angels Primary School, P & F Association",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_13b51f221b4025d3",
+      "name": "Gubi Gabun Children's  Mobile Service Inc.",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "education_commons",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_c434eaec55b22c0c",
+      "name": "Gudjagang Ngara Li-dhi Aboriginal Corporation",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "indigenous_commons",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "indigenous_commons",
+      "tier": "C"
+    }
+  ]
+}

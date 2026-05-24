@@ -1,0 +1,1187 @@
+{
+  "generated_at": "2026-05-09T17:00:23.962Z",
+  "sources": [
+    {
+      "source": "Field research + Wikidata",
+      "status": "active",
+      "count": 132550,
+      "countries": 137
+    },
+    {
+      "source": "IRS_EO_BMF",
+      "status": "active",
+      "count": 9762,
+      "countries": 1
+    },
+    {
+      "source": "mutual_aid_wiki",
+      "status": "active",
+      "count": 2196,
+      "countries": 2
+    },
+    {
+      "source": "(null)",
+      "status": "active",
+      "count": 1172,
+      "countries": 1
+    },
+    {
+      "source": "mutual_aid_hub",
+      "status": "active",
+      "count": 894,
+      "countries": 2
+    },
+    {
+      "source": "susy_map",
+      "status": "active",
+      "count": 877,
+      "countries": 24
+    },
+    {
+      "source": "transition_network",
+      "status": "active",
+      "count": 792,
+      "countries": 41
+    },
+    {
+      "source": "wikidata_unions",
+      "status": "active",
+      "count": 327,
+      "countries": 34
+    },
+    {
+      "source": "wikidata_land_trusts",
+      "status": "active",
+      "count": 315,
+      "countries": 13
+    },
+    {
+      "source": "ProPublica",
+      "status": "active",
+      "count": 266,
+      "countries": 1
+    },
+    {
+      "source": "uk_charity_commission",
+      "status": "active",
+      "count": 96,
+      "countries": 1
+    },
+    {
+      "source": "habitat_affiliates",
+      "status": "active",
+      "count": 51,
+      "countries": 49
+    },
+    {
+      "source": "wikidata_subregion",
+      "status": "active",
+      "count": 46,
+      "countries": 8
+    },
+    {
+      "source": "ripess_family",
+      "status": "active",
+      "count": 40,
+      "countries": 4
+    },
+    {
+      "source": "construction_coops",
+      "status": "active",
+      "count": 39,
+      "countries": 8
+    },
+    {
+      "source": "ica_directory",
+      "status": "active",
+      "count": 33,
+      "countries": 18
+    },
+    {
+      "source": "Field research",
+      "status": "active",
+      "count": 18,
+      "countries": 18
+    },
+    {
+      "source": "wikidata",
+      "status": "active",
+      "count": 13,
+      "countries": 8
+    },
+    {
+      "source": "grounded_solutions",
+      "status": "active",
+      "count": 9,
+      "countries": 3
+    },
+    {
+      "source": "manual_curation",
+      "status": "active",
+      "count": 7,
+      "countries": 7
+    },
+    {
+      "source": "manual sanity-check seed",
+      "status": "candidate",
+      "count": 2,
+      "countries": 2
+    },
+    {
+      "source": "web_research",
+      "status": "active",
+      "count": 2,
+      "countries": 2
+    },
+    {
+      "source": "commonweave-source-discovery-loop",
+      "status": "candidate",
+      "count": 1,
+      "countries": 1
+    }
+  ],
+  "countrySourceSample": [
+    {
+      "country_code": "AE",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "AF",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "AL",
+      "source": "Field research + Wikidata",
+      "count": 3
+    },
+    {
+      "country_code": "AM",
+      "source": "Field research + Wikidata",
+      "count": 5
+    },
+    {
+      "country_code": "AM",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "AO",
+      "source": "Field research + Wikidata",
+      "count": 3
+    },
+    {
+      "country_code": "AR",
+      "source": "Field research + Wikidata",
+      "count": 22
+    },
+    {
+      "country_code": "AR",
+      "source": "wikidata_unions",
+      "count": 1
+    },
+    {
+      "country_code": "AR",
+      "source": "transition_network",
+      "count": 1
+    },
+    {
+      "country_code": "AR",
+      "source": "ica_directory",
+      "count": 1
+    },
+    {
+      "country_code": "AR",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "AR",
+      "source": "construction_coops",
+      "count": 1
+    },
+    {
+      "country_code": "AT",
+      "source": "Field research + Wikidata",
+      "count": 147
+    },
+    {
+      "country_code": "AT",
+      "source": "susy_map",
+      "count": 124
+    },
+    {
+      "country_code": "AT",
+      "source": "wikidata_unions",
+      "count": 6
+    },
+    {
+      "country_code": "AT",
+      "source": "transition_network",
+      "count": 5
+    },
+    {
+      "country_code": "AT",
+      "source": "wikidata_land_trusts",
+      "count": 3
+    },
+    {
+      "country_code": "AU",
+      "source": "Field research + Wikidata",
+      "count": 48562
+    },
+    {
+      "country_code": "AU",
+      "source": "transition_network",
+      "count": 52
+    },
+    {
+      "country_code": "AU",
+      "source": "wikidata_subregion",
+      "count": 6
+    },
+    {
+      "country_code": "AU",
+      "source": "wikidata_unions",
+      "count": 4
+    },
+    {
+      "country_code": "AU",
+      "source": "wikidata_land_trusts",
+      "count": 2
+    },
+    {
+      "country_code": "AU",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "BA",
+      "source": "Field research + Wikidata",
+      "count": 13
+    },
+    {
+      "country_code": "BD",
+      "source": "Field research + Wikidata",
+      "count": 9
+    },
+    {
+      "country_code": "BD",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "BE",
+      "source": "Field research + Wikidata",
+      "count": 59
+    },
+    {
+      "country_code": "BE",
+      "source": "transition_network",
+      "count": 15
+    },
+    {
+      "country_code": "BE",
+      "source": "wikidata_unions",
+      "count": 6
+    },
+    {
+      "country_code": "BE",
+      "source": "susy_map",
+      "count": 4
+    },
+    {
+      "country_code": "BE",
+      "source": "wikidata_land_trusts",
+      "count": 3
+    },
+    {
+      "country_code": "BE",
+      "source": "construction_coops",
+      "count": 2
+    },
+    {
+      "country_code": "BE",
+      "source": "manual_curation",
+      "count": 1
+    },
+    {
+      "country_code": "BE",
+      "source": "grounded_solutions",
+      "count": 1
+    },
+    {
+      "country_code": "BF",
+      "source": "Field research + Wikidata",
+      "count": 5
+    },
+    {
+      "country_code": "BG",
+      "source": "Field research + Wikidata",
+      "count": 2185
+    },
+    {
+      "country_code": "BG",
+      "source": "susy_map",
+      "count": 8
+    },
+    {
+      "country_code": "BG",
+      "source": "wikidata_unions",
+      "count": 1
+    },
+    {
+      "country_code": "BG",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "BH",
+      "source": "Field research + Wikidata",
+      "count": 2
+    },
+    {
+      "country_code": "BJ",
+      "source": "Field research + Wikidata",
+      "count": 8
+    },
+    {
+      "country_code": "BN",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "BO",
+      "source": "Field research + Wikidata",
+      "count": 23
+    },
+    {
+      "country_code": "BO",
+      "source": "wikidata_unions",
+      "count": 2
+    },
+    {
+      "country_code": "BO",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "BR",
+      "source": "Field research + Wikidata",
+      "count": 64737
+    },
+    {
+      "country_code": "BR",
+      "source": "transition_network",
+      "count": 11
+    },
+    {
+      "country_code": "BR",
+      "source": "wikidata_subregion",
+      "count": 4
+    },
+    {
+      "country_code": "BR",
+      "source": "wikidata_unions",
+      "count": 2
+    },
+    {
+      "country_code": "BR",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "BW",
+      "source": "Field research + Wikidata",
+      "count": 17
+    },
+    {
+      "country_code": "BY",
+      "source": "Field research + Wikidata",
+      "count": 4
+    },
+    {
+      "country_code": "BZ",
+      "source": "Field research + Wikidata",
+      "count": 2
+    },
+    {
+      "country_code": "CA",
+      "source": "Field research + Wikidata",
+      "count": 213
+    },
+    {
+      "country_code": "CA",
+      "source": "transition_network",
+      "count": 34
+    },
+    {
+      "country_code": "CA",
+      "source": "wikidata_unions",
+      "count": 16
+    },
+    {
+      "country_code": "CA",
+      "source": "wikidata_subregion",
+      "count": 12
+    },
+    {
+      "country_code": "CA",
+      "source": "mutual_aid_hub",
+      "count": 11
+    },
+    {
+      "country_code": "CA",
+      "source": "grounded_solutions",
+      "count": 2
+    },
+    {
+      "country_code": "CA",
+      "source": "construction_coops",
+      "count": 2
+    },
+    {
+      "country_code": "CA",
+      "source": "wikidata_land_trusts",
+      "count": 1
+    },
+    {
+      "country_code": "CA",
+      "source": "ripess_family",
+      "count": 1
+    },
+    {
+      "country_code": "CA",
+      "source": "manual_curation",
+      "count": 1
+    },
+    {
+      "country_code": "CA",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "CD",
+      "source": "Field research + Wikidata",
+      "count": 6
+    },
+    {
+      "country_code": "CG",
+      "source": "Field research + Wikidata",
+      "count": 4
+    },
+    {
+      "country_code": "CH",
+      "source": "Field research + Wikidata",
+      "count": 308
+    },
+    {
+      "country_code": "CH",
+      "source": "wikidata_land_trusts",
+      "count": 236
+    },
+    {
+      "country_code": "CH",
+      "source": "transition_network",
+      "count": 39
+    },
+    {
+      "country_code": "CH",
+      "source": "wikidata_unions",
+      "count": 6
+    },
+    {
+      "country_code": "CI",
+      "source": "Field research + Wikidata",
+      "count": 5
+    },
+    {
+      "country_code": "CL",
+      "source": "Field research + Wikidata",
+      "count": 19
+    },
+    {
+      "country_code": "CL",
+      "source": "transition_network",
+      "count": 5
+    },
+    {
+      "country_code": "CL",
+      "source": "wikidata_unions",
+      "count": 1
+    },
+    {
+      "country_code": "CL",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "CM",
+      "source": "Field research + Wikidata",
+      "count": 7
+    },
+    {
+      "country_code": "CN",
+      "source": "Field research + Wikidata",
+      "count": 12
+    },
+    {
+      "country_code": "CN",
+      "source": "wikidata_unions",
+      "count": 1
+    },
+    {
+      "country_code": "CO",
+      "source": "Field research + Wikidata",
+      "count": 35
+    },
+    {
+      "country_code": "CO",
+      "source": "wikidata",
+      "count": 1
+    },
+    {
+      "country_code": "CO",
+      "source": "ripess_family",
+      "count": 1
+    },
+    {
+      "country_code": "CO",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "CR",
+      "source": "Field research + Wikidata",
+      "count": 40
+    },
+    {
+      "country_code": "CR",
+      "source": "ica_directory",
+      "count": 1
+    },
+    {
+      "country_code": "CR",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "CU",
+      "source": "Field research + Wikidata",
+      "count": 2
+    },
+    {
+      "country_code": "CY",
+      "source": "ica_directory",
+      "count": 1
+    },
+    {
+      "country_code": "CY",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "CZ",
+      "source": "Field research + Wikidata",
+      "count": 18
+    },
+    {
+      "country_code": "CZ",
+      "source": "susy_map",
+      "count": 14
+    },
+    {
+      "country_code": "CZ",
+      "source": "ica_directory",
+      "count": 1
+    },
+    {
+      "country_code": "DE",
+      "source": "Field research + Wikidata",
+      "count": 406
+    },
+    {
+      "country_code": "DE",
+      "source": "wikidata_unions",
+      "count": 127
+    },
+    {
+      "country_code": "DE",
+      "source": "susy_map",
+      "count": 123
+    },
+    {
+      "country_code": "DE",
+      "source": "wikidata_land_trusts",
+      "count": 46
+    },
+    {
+      "country_code": "DE",
+      "source": "transition_network",
+      "count": 28
+    },
+    {
+      "country_code": "DE",
+      "source": "wikidata_subregion",
+      "count": 13
+    },
+    {
+      "country_code": "DE",
+      "source": "construction_coops",
+      "count": 5
+    },
+    {
+      "country_code": "DE",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "DJ",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "DK",
+      "source": "Field research + Wikidata",
+      "count": 31
+    },
+    {
+      "country_code": "DK",
+      "source": "wikidata_unions",
+      "count": 16
+    },
+    {
+      "country_code": "DK",
+      "source": "transition_network",
+      "count": 6
+    },
+    {
+      "country_code": "DK",
+      "source": "wikidata_land_trusts",
+      "count": 1
+    },
+    {
+      "country_code": "DO",
+      "source": "Field research + Wikidata",
+      "count": 8
+    },
+    {
+      "country_code": "DO",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "EC",
+      "source": "Field research + Wikidata",
+      "count": 27
+    },
+    {
+      "country_code": "EE",
+      "source": "Field research + Wikidata",
+      "count": 38
+    },
+    {
+      "country_code": "EE",
+      "source": "susy_map",
+      "count": 35
+    },
+    {
+      "country_code": "EE",
+      "source": "transition_network",
+      "count": 1
+    },
+    {
+      "country_code": "EG",
+      "source": "Field research + Wikidata",
+      "count": 8
+    },
+    {
+      "country_code": "EG",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "ER",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "ES",
+      "source": "Field research + Wikidata",
+      "count": 147
+    },
+    {
+      "country_code": "ES",
+      "source": "susy_map",
+      "count": 58
+    },
+    {
+      "country_code": "ES",
+      "source": "wikidata_unions",
+      "count": 23
+    },
+    {
+      "country_code": "ES",
+      "source": "transition_network",
+      "count": 16
+    },
+    {
+      "country_code": "ES",
+      "source": "construction_coops",
+      "count": 10
+    },
+    {
+      "country_code": "ES",
+      "source": "wikidata_subregion",
+      "count": 5
+    },
+    {
+      "country_code": "ES",
+      "source": "wikidata_land_trusts",
+      "count": 1
+    },
+    {
+      "country_code": "ES",
+      "source": "manual_curation",
+      "count": 1
+    },
+    {
+      "country_code": "ET",
+      "source": "Field research + Wikidata",
+      "count": 9
+    },
+    {
+      "country_code": "ET",
+      "source": "ica_directory",
+      "count": 1
+    },
+    {
+      "country_code": "ET",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "FI",
+      "source": "Field research + Wikidata",
+      "count": 40
+    },
+    {
+      "country_code": "FI",
+      "source": "susy_map",
+      "count": 21
+    },
+    {
+      "country_code": "FI",
+      "source": "wikidata_unions",
+      "count": 7
+    },
+    {
+      "country_code": "FI",
+      "source": "transition_network",
+      "count": 3
+    },
+    {
+      "country_code": "FJ",
+      "source": "Field research + Wikidata",
+      "count": 17
+    },
+    {
+      "country_code": "FJ",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "FR",
+      "source": "Field research + Wikidata",
+      "count": 159
+    },
+    {
+      "country_code": "FR",
+      "source": "transition_network",
+      "count": 73
+    },
+    {
+      "country_code": "FR",
+      "source": "susy_map",
+      "count": 30
+    },
+    {
+      "country_code": "FR",
+      "source": "wikidata_unions",
+      "count": 15
+    },
+    {
+      "country_code": "FR",
+      "source": "construction_coops",
+      "count": 6
+    },
+    {
+      "country_code": "FR",
+      "source": "wikidata_subregion",
+      "count": 1
+    },
+    {
+      "country_code": "FR",
+      "source": "manual_curation",
+      "count": 1
+    },
+    {
+      "country_code": "GA",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "GB",
+      "source": "Field research + Wikidata",
+      "count": 13533
+    },
+    {
+      "country_code": "GB",
+      "source": "uk_charity_commission",
+      "count": 96
+    },
+    {
+      "country_code": "GB",
+      "source": "susy_map",
+      "count": 76
+    },
+    {
+      "country_code": "GB",
+      "source": "transition_network",
+      "count": 34
+    },
+    {
+      "country_code": "GB",
+      "source": "wikidata_unions",
+      "count": 12
+    },
+    {
+      "country_code": "GB",
+      "source": "wikidata_land_trusts",
+      "count": 11
+    },
+    {
+      "country_code": "GB",
+      "source": "mutual_aid_wiki",
+      "count": 8
+    },
+    {
+      "country_code": "GB",
+      "source": "construction_coops",
+      "count": 8
+    },
+    {
+      "country_code": "GB",
+      "source": "grounded_solutions",
+      "count": 6
+    },
+    {
+      "country_code": "GB",
+      "source": "habitat_affiliates",
+      "count": 2
+    },
+    {
+      "country_code": "GE",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "GH",
+      "source": "Field research + Wikidata",
+      "count": 6
+    },
+    {
+      "country_code": "GM",
+      "source": "Field research + Wikidata",
+      "count": 12
+    },
+    {
+      "country_code": "GN",
+      "source": "Field research + Wikidata",
+      "count": 5
+    },
+    {
+      "country_code": "GR",
+      "source": "Field research + Wikidata",
+      "count": 53
+    },
+    {
+      "country_code": "GR",
+      "source": "susy_map",
+      "count": 37
+    },
+    {
+      "country_code": "GR",
+      "source": "wikidata_unions",
+      "count": 4
+    },
+    {
+      "country_code": "GR",
+      "source": "transition_network",
+      "count": 1
+    },
+    {
+      "country_code": "GR",
+      "source": "manual_curation",
+      "count": 1
+    },
+    {
+      "country_code": "GT",
+      "source": "Field research + Wikidata",
+      "count": 10
+    },
+    {
+      "country_code": "GT",
+      "source": "wikidata",
+      "count": 1
+    },
+    {
+      "country_code": "GT",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "GW",
+      "source": "Field research + Wikidata",
+      "count": 2
+    },
+    {
+      "country_code": "GY",
+      "source": "Field research + Wikidata",
+      "count": 2
+    },
+    {
+      "country_code": "GY",
+      "source": "wikidata_unions",
+      "count": 1
+    },
+    {
+      "country_code": "HN",
+      "source": "Field research + Wikidata",
+      "count": 12
+    },
+    {
+      "country_code": "HN",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "HR",
+      "source": "Field research + Wikidata",
+      "count": 31
+    },
+    {
+      "country_code": "HR",
+      "source": "susy_map",
+      "count": 24
+    },
+    {
+      "country_code": "HR",
+      "source": "transition_network",
+      "count": 7
+    },
+    {
+      "country_code": "HT",
+      "source": "Field research + Wikidata",
+      "count": 6
+    },
+    {
+      "country_code": "HT",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "HU",
+      "source": "Field research + Wikidata",
+      "count": 39
+    },
+    {
+      "country_code": "HU",
+      "source": "susy_map",
+      "count": 24
+    },
+    {
+      "country_code": "HU",
+      "source": "wikidata_unions",
+      "count": 2
+    },
+    {
+      "country_code": "HU",
+      "source": "transition_network",
+      "count": 2
+    },
+    {
+      "country_code": "HU",
+      "source": "manual_curation",
+      "count": 1
+    },
+    {
+      "country_code": "HU",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "ID",
+      "source": "Field research + Wikidata",
+      "count": 9
+    },
+    {
+      "country_code": "ID",
+      "source": "transition_network",
+      "count": 1
+    },
+    {
+      "country_code": "ID",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "IE",
+      "source": "Field research + Wikidata",
+      "count": 36
+    },
+    {
+      "country_code": "IE",
+      "source": "transition_network",
+      "count": 11
+    },
+    {
+      "country_code": "IE",
+      "source": "susy_map",
+      "count": 9
+    },
+    {
+      "country_code": "IE",
+      "source": "wikidata_unions",
+      "count": 3
+    },
+    {
+      "country_code": "IE",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "IN",
+      "source": "Field research + Wikidata",
+      "count": 71
+    },
+    {
+      "country_code": "IN",
+      "source": "wikidata_subregion",
+      "count": 4
+    },
+    {
+      "country_code": "IN",
+      "source": "wikidata_unions",
+      "count": 2
+    },
+    {
+      "country_code": "IN",
+      "source": "transition_network",
+      "count": 2
+    },
+    {
+      "country_code": "IN",
+      "source": "ica_directory",
+      "count": 1
+    },
+    {
+      "country_code": "IN",
+      "source": "habitat_affiliates",
+      "count": 1
+    },
+    {
+      "country_code": "IQ",
+      "source": "Field research",
+      "count": 1
+    },
+    {
+      "country_code": "IR",
+      "source": "Field research + Wikidata",
+      "count": 8
+    },
+    {
+      "country_code": "IR",
+      "source": "ica_directory",
+      "count": 2
+    },
+    {
+      "country_code": "IS",
+      "source": "Field research + Wikidata",
+      "count": 3
+    },
+    {
+      "country_code": "IT",
+      "source": "Field research + Wikidata",
+      "count": 170
+    },
+    {
+      "country_code": "IT",
+      "source": "susy_map",
+      "count": 131
+    },
+    {
+      "country_code": "IT",
+      "source": "transition_network",
+      "count": 9
+    },
+    {
+      "country_code": "IT",
+      "source": "construction_coops",
+      "count": 5
+    },
+    {
+      "country_code": "IT",
+      "source": "wikidata_unions",
+      "count": 4
+    },
+    {
+      "country_code": "IT",
+      "source": "wikidata_subregion",
+      "count": 1
+    }
+  ],
+  "queuePromotionReports": [
+    {
+      "file": "ingest-candidates-2026-05-06T14-35-55-222Z.json",
+      "dry_run": true,
+      "considered": 347,
+      "wouldInsert": 20,
+      "inserted": 0,
+      "skipped": 69,
+      "duplicates": 5,
+      "minQuality": 110,
+      "promoteDiscovered": true
+    },
+    {
+      "file": "ingest-candidates-2026-05-06T14-37-30-077Z.json",
+      "dry_run": true,
+      "considered": 347,
+      "wouldInsert": 1,
+      "inserted": 0,
+      "skipped": 346,
+      "duplicates": 0,
+      "minQuality": 115,
+      "promoteDiscovered": true
+    },
+    {
+      "file": "ingest-candidates-2026-05-06T14-38-09-544Z.json",
+      "dry_run": false,
+      "considered": 347,
+      "wouldInsert": 1,
+      "inserted": 1,
+      "skipped": 0,
+      "duplicates": 0,
+      "minQuality": 115,
+      "promoteDiscovered": true
+    }
+  ],
+  "lessons": [
+    "Field research + Wikidata is the dominant productive lane by two orders of magnitude; lean into structured graph/source expansion.",
+    "IRS_EO_BMF is productive but US/formal-biased; useful for volume, bad for global coverage repair.",
+    "Mutual aid wiki/hub, SUSY, and Transition Network are productive mid-sized directory lanes and should be refreshed source-by-source.",
+    "Broad web discovery is useful for finding connector pages, but queue promotion was low-yield: latest strict run inserted 1 of 347 considered.",
+    "Thin countries need targeted country + class + connector strategy; scraping generic search results mostly finds pages about orgs, not importable org rows."
+  ]
+}

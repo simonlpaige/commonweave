@@ -1,0 +1,21 @@
+{
+  "generated_at": "2026-05-24T02:51:37.133702+00:00",
+  "apply": true,
+  "drip_mode": false,
+  "countries_attempted": 1,
+  "total_candidates": 137,
+  "total_inserted": 2,
+  "total_queued": 0,
+  "by_country": [
+    {
+      "country_code": "IN",
+      "country_name": "India",
+      "existing_count": 202,
+      "raw_candidates": 137,
+      "unique_new": 2,
+      "inserted": 2,
+      "queued": 0,
+      "would_insert": 0
+    }
+  ]
+}

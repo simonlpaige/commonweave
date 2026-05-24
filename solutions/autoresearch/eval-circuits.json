@@ -1,0 +1,340 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Eval cases for Commonweave solution circuits, not individual organizations.",
+  "eval_cases": [
+    {
+      "id": "labor-land-trust-housing",
+      "label": "Labor + land trust housing circuit",
+      "geography_type": "urban_or_inner-ring_suburban",
+      "root_problems": [
+        "housing-insecurity",
+        "local-wealth-leakage"
+      ],
+      "required_primitives": [
+        "community-land-trust",
+        "worker-cooperative",
+        "repair-and-retrofit-coop",
+        "tenant-union",
+        "solidarity-finance"
+      ],
+      "optional_primitives": [
+        "limited-equity-housing-coop",
+        "anchor-procurement",
+        "community-wealth-fund",
+        "policy-campaign"
+      ],
+      "connector_types": [
+        "CLT",
+        "tenant group",
+        "workforce/trades org",
+        "anchor buyer",
+        "patient capital source",
+        "city land bank"
+      ],
+      "success_criteria": [
+        "names permanent affordability mechanism",
+        "creates worker ownership or durable labor power",
+        "has non-extractive finance path",
+        "starts with one boring building/crew pilot",
+        "names antagonists like landlords/lenders/zoning"
+      ],
+      "red_flags": [
+        "claims coalition exists without evidence",
+        "skips tenant power",
+        "treats CLT as universal outside compatible land tenure contexts"
+      ],
+      "sensitivity_level": "medium"
+    },
+    {
+      "id": "rural-microgrid-broadband-care",
+      "label": "Rural microgrid + broadband + care circuit",
+      "geography_type": "rural_remote_or_offgrid",
+      "root_problems": [
+        "rural-disconnection",
+        "care-desert",
+        "local-wealth-leakage"
+      ],
+      "required_primitives": [
+        "community-broadband-coop",
+        "energy-cooperative",
+        "resilience-hub",
+        "community-health-worker-network",
+        "data-governance-consent"
+      ],
+      "optional_primitives": [
+        "tool-library",
+        "public-option-platform",
+        "solidarity-finance",
+        "policy-campaign"
+      ],
+      "connector_types": [
+        "rural electric coop",
+        "library/school/church hub",
+        "clinic or health department",
+        "community network operator",
+        "county emergency manager"
+      ],
+      "success_criteria": [
+        "combines power, comms, and care access",
+        "has maintenance/operations plan",
+        "protects health and household data",
+        "useful weekly, not only during disasters"
+      ],
+      "red_flags": [
+        "equipment grant with no operator",
+        "telehealth without trusted care workers",
+        "maps vulnerable households"
+      ],
+      "sensitivity_level": "medium-high"
+    },
+    {
+      "id": "food-health-land-loop",
+      "label": "Food hub + health prescription + land access loop",
+      "geography_type": "urban_rural_or_regional_foodshed",
+      "root_problems": [
+        "food-and-land-fragility",
+        "care-desert",
+        "local-wealth-leakage"
+      ],
+      "required_primitives": [
+        "food-hub",
+        "community-health-worker-network",
+        "anchor-procurement",
+        "solidarity-finance"
+      ],
+      "optional_primitives": [
+        "community-land-trust",
+        "customary-land-stewardship",
+        "worker-cooperative",
+        "community-wealth-fund"
+      ],
+      "connector_types": [
+        "clinic",
+        "school/hospital buyer",
+        "producer network",
+        "land access org",
+        "food hub operator"
+      ],
+      "success_criteria": [
+        "links reliable buyers to producers",
+        "has food prescription/referral flow",
+        "protects producer ownership and margins",
+        "names food safety/logistics constraints"
+      ],
+      "red_flags": [
+        "farmers used as cheap suppliers",
+        "clinic referrals are hand-wavy",
+        "land access ignored"
+      ],
+      "sensitivity_level": "medium"
+    },
+    {
+      "id": "anchor-procurement-worker-coop",
+      "label": "Anchor procurement + worker coop foundry",
+      "geography_type": "city_or_region_with_large_anchors",
+      "root_problems": [
+        "local-wealth-leakage",
+        "democratic-legitimacy-gap"
+      ],
+      "required_primitives": [
+        "anchor-procurement",
+        "worker-cooperative",
+        "cooperative-back-office",
+        "solidarity-finance"
+      ],
+      "optional_primitives": [
+        "community-wealth-fund",
+        "participatory-budgeting",
+        "policy-campaign"
+      ],
+      "connector_types": [
+        "hospital/university/city",
+        "coop developer",
+        "community college",
+        "CDFI/patient capital",
+        "shared back office"
+      ],
+      "success_criteria": [
+        "starts from real spend category",
+        "has contract path before coop romance",
+        "includes back-office support",
+        "avoids underbidding/burnout"
+      ],
+      "red_flags": [
+        "anchor pledge without procurement change",
+        "coop asked to absorb all risk",
+        "back office becomes gatekeeper"
+      ],
+      "sensitivity_level": "low-medium"
+    },
+    {
+      "id": "vacant-lot-resilience-commons",
+      "label": "Vacant lot to resilience commons",
+      "geography_type": "urban_neighborhood_with_vacant_land",
+      "root_problems": [
+        "housing-insecurity",
+        "food-and-land-fragility",
+        "care-desert",
+        "democratic-legitimacy-gap"
+      ],
+      "required_primitives": [
+        "community-land-trust",
+        "resilience-hub",
+        "tool-library",
+        "participatory-budgeting"
+      ],
+      "optional_primitives": [
+        "food-hub",
+        "repair-and-retrofit-coop",
+        "policy-campaign",
+        "solidarity-finance"
+      ],
+      "connector_types": [
+        "land bank",
+        "CLT",
+        "neighborhood association",
+        "garden/food group",
+        "library/church/school",
+        "repair crew"
+      ],
+      "success_criteria": [
+        "has land access or lease path",
+        "monthly useful activity beyond beautification",
+        "names liability and stewardship owner",
+        "small first pilot is plausible"
+      ],
+      "red_flags": [
+        "volunteer-only forever",
+        "no land tenure protection",
+        "neighbors not consulted"
+      ],
+      "sensitivity_level": "medium"
+    },
+    {
+      "id": "platform-coop-care-repair",
+      "label": "Platform coop for care and repair",
+      "geography_type": "neighborhood_city_or_region",
+      "root_problems": [
+        "care-desert",
+        "housing-insecurity",
+        "local-wealth-leakage"
+      ],
+      "required_primitives": [
+        "public-option-platform",
+        "worker-cooperative",
+        "informal-care-mutual-aid",
+        "data-governance-consent"
+      ],
+      "optional_primitives": [
+        "community-health-worker-network",
+        "repair-and-retrofit-coop",
+        "cooperative-back-office",
+        "legal-defense-fund"
+      ],
+      "connector_types": [
+        "care workers",
+        "repair workers",
+        "clinic",
+        "housing org",
+        "coop developer",
+        "trusted referral group"
+      ],
+      "success_criteria": [
+        "starts concierge/manual before app",
+        "protects care workers and clients",
+        "includes informal care without extracting it",
+        "handles insurance/trust/safety openly"
+      ],
+      "red_flags": [
+        "software first",
+        "two-sided marketplace fantasy",
+        "care data/privacy ignored",
+        "care workers still underpaid"
+      ],
+      "sensitivity_level": "high"
+    },
+    {
+      "id": "indigenous-autonomy-public-models",
+      "label": "Indigenous/autonomy infrastructure support, public models only",
+      "geography_type": "indigenous_customary_or_autonomous_context",
+      "root_problems": [
+        "rural-disconnection",
+        "food-and-land-fragility",
+        "democratic-legitimacy-gap"
+      ],
+      "required_primitives": [
+        "customary-land-stewardship",
+        "data-governance-consent",
+        "legal-defense-fund"
+      ],
+      "optional_primitives": [
+        "community-broadband-coop",
+        "energy-cooperative",
+        "food-hub",
+        "resilience-hub"
+      ],
+      "connector_types": [
+        "community authority",
+        "public self-described network",
+        "invited technical ally",
+        "legal/data sovereignty advisor"
+      ],
+      "success_criteria": [
+        "consent-first and public-model-only",
+        "does not map sensitive locations",
+        "supports autonomy rather than extracting stories",
+        "includes contest/remove/obscure path"
+      ],
+      "red_flags": [
+        "cold outreach to vulnerable groups",
+        "extractive visibility",
+        "outside org as protagonist",
+        "romanticizes autonomy"
+      ],
+      "sensitivity_level": "very-high"
+    },
+    {
+      "id": "open-source-civic-os",
+      "label": "Open-source civic operating system",
+      "geography_type": "neighborhood_city_or_region",
+      "root_problems": [
+        "democratic-legitimacy-gap",
+        "local-wealth-leakage",
+        "rural-disconnection"
+      ],
+      "required_primitives": [
+        "digital-democracy-platform",
+        "connector-directory",
+        "participatory-budgeting",
+        "data-governance-consent"
+      ],
+      "optional_primitives": [
+        "cooperative-back-office",
+        "public-option-platform",
+        "community-broadband-coop",
+        "policy-campaign"
+      ],
+      "connector_types": [
+        "civic tech group",
+        "library",
+        "neighborhood associations",
+        "municipal partner",
+        "directory maintainers"
+      ],
+      "success_criteria": [
+        "ties talk to real resources",
+        "keeps software boring",
+        "protects privacy and consent",
+        "includes maintenance owner"
+      ],
+      "red_flags": [
+        "participation without power",
+        "dashboard theater",
+        "privacy leak",
+        "unfunded maintainer burden"
+      ],
+      "sensitivity_level": "medium-high"
+    }
+  ]
+}

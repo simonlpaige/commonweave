@@ -1,0 +1,274 @@
+{
+  "generated_at": "2026-05-18T04:48:03.030Z",
+  "dry_run": false,
+  "targets": [
+    {
+      "cc": "AF",
+      "country": "AF",
+      "count": 3
+    },
+    {
+      "cc": "ER",
+      "country": "ER",
+      "count": 3
+    },
+    {
+      "cc": "MW",
+      "country": "MW",
+      "count": 3
+    },
+    {
+      "cc": "SY",
+      "country": "SY",
+      "count": 3
+    },
+    {
+      "cc": "TL",
+      "country": "TL",
+      "count": 3
+    },
+    {
+      "cc": "TT",
+      "country": "TT",
+      "count": 3
+    }
+  ],
+  "maxCountries": 8,
+  "maxExisting": 3,
+  "maxPerQuery": 80,
+  "maxInserts": 300,
+  "queries": [
+    {
+      "country_code": "AF",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 25,
+      "error": null
+    },
+    {
+      "country_code": "ER",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 8,
+      "error": null
+    },
+    {
+      "country_code": "MW",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "timeout"
+    },
+    {
+      "country_code": "SY",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 71,
+      "error": null
+    },
+    {
+      "country_code": "TL",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 16,
+      "error": null
+    },
+    {
+      "country_code": "TT",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 18,
+      "error": null
+    }
+  ],
+  "candidates_found": 138,
+  "duplicate_skips": 2,
+  "would_insert": 136,
+  "inserted": 136,
+  "errors": [
+    {
+      "country_code": "MW",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "timeout"
+    }
+  ],
+  "sample_insertables": [
+    {
+      "name": "Chicken Street",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q108559237"
+    },
+    {
+      "name": "Route 611",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q15040957"
+    },
+    {
+      "name": "Kandahar–Herat Highway",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6361216"
+    },
+    {
+      "name": "AH76",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q4649609"
+    },
+    {
+      "name": "Route 605",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7371490"
+    },
+    {
+      "name": "United Nations Security Council Resolution 1550",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q4121473"
+    },
+    {
+      "name": "AH1",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q494205"
+    },
+    {
+      "name": "Highway 1",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q8477"
+    },
+    {
+      "name": "Grand Trunk Road",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q300701"
+    },
+    {
+      "name": "Route 515",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7371464"
+    },
+    {
+      "name": "M41 highway",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q2048673"
+    },
+    {
+      "name": "Islamic conquest of Afghanistan",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q2509966"
+    },
+    {
+      "name": "Route 522",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7371467"
+    },
+    {
+      "name": "AH71",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q15966543"
+    },
+    {
+      "name": "Afghanistan–Pakistan Confederation",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q116881467"
+    },
+    {
+      "name": "Kabul–Kandahar Highway",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q11979862"
+    },
+    {
+      "name": "AH62",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q12973954"
+    },
+    {
+      "name": "AH7",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q609635"
+    },
+    {
+      "name": "United Nations Security Council Resolution 1426",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q1965246"
+    },
+    {
+      "name": "Jalalabad–Kabul Road",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6125942"
+    },
+    {
+      "name": "Route 606",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7371489"
+    },
+    {
+      "name": "M-17 Peshawar–Kabul–Dushanbe motorway",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25052276"
+    },
+    {
+      "name": "M41 highway",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q118150155"
+    },
+    {
+      "name": "Opportunities For Developing Countries",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q102042596"
+    },
+    {
+      "name": "Route Trident",
+      "country_code": "AF",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7371560"
+    }
+  ]
+}

@@ -1,19 +1,23 @@
 {
   "AE": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T17:41:39.751508Z",
     "country_name": "United Arab Emirates",
     "last_attempted_at": "2026-04-26T17:41:39.751492Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_AE.md",
-    "org_count": 1
+    "org_count": 1,
+    "reset_reason": "thin-country reset: only 18 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "BD": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T18:26:27.698761Z",
     "country_name": "Bangladesh",
     "last_attempted_at": "2026-04-24T18:26:27.698718Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_BD.md",
-    "org_count": 7
+    "org_count": 7,
+    "reset_reason": "thin-country reset: only 17 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "BR": {
     "completed": true,
@@ -24,37 +28,45 @@
     "org_count": 135
   },
   "BY": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T15:39:37.375291Z",
     "country_name": "Belarus",
     "last_attempted_at": "2026-04-26T15:39:37.375277Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_BY.md",
-    "org_count": 4
+    "org_count": 4,
+    "reset_reason": "thin-country reset: only 4 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "CN": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-23T02:14:39.818577Z",
     "country_name": "China",
     "last_attempted_at": "2026-04-23T02:11:29.630081Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_CN.md",
     "note": "Marked complete after 32 failed attempts; 0 orgs found (CN scraping blocked)",
-    "org_count": 0
+    "org_count": 0,
+    "reset_reason": "thin-country reset: only 32 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "CY": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T17:09:29.749296Z",
     "country_name": "Cyprus",
     "last_attempted_at": "2026-04-26T17:09:29.749279Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_CY.md",
-    "org_count": 1
+    "org_count": 1,
+    "reset_reason": "thin-country reset: only 6 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "CZ": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T23:18:29.051450Z",
     "country_name": "Czechia",
     "last_attempted_at": "2026-04-24T23:18:29.051432Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_CZ.md",
-    "org_count": 3
+    "org_count": 3,
+    "reset_reason": "thin-country reset: only 33 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "DE": {
     "completed": true,
@@ -65,12 +77,14 @@
     "org_count": 374
   },
   "EE": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T15:07:14.681850Z",
     "country_name": "Estonia",
     "last_attempted_at": "2026-04-26T15:07:14.681833Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_EE.md",
-    "org_count": 39
+    "org_count": 39,
+    "reset_reason": "thin-country reset: only 74 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "ES": {
     "completed": true,
@@ -97,44 +111,54 @@
     "org_count": 11481
   },
   "HR": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T13:16:37.598253Z",
     "country_name": "Croatia",
     "last_attempted_at": "2026-04-26T13:16:37.598224Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_HR.md",
-    "org_count": 31
+    "org_count": 31,
+    "reset_reason": "thin-country reset: only 62 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "ID": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T21:51:36.839770Z",
     "country_name": "Indonesia",
     "last_attempted_at": "2026-04-24T21:51:36.839755Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_ID.md",
-    "org_count": 24
+    "org_count": 24,
+    "reset_reason": "thin-country reset: only 37 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "IN": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-23T02:16:09.355098Z",
     "country_name": "India",
     "last_attempted_at": "2026-04-23T02:16:09.355083Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_IN.md",
-    "org_count": 29
+    "org_count": 29,
+    "reset_reason": "thin-country reset: only 81 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "IQ": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T18:09:43.968766Z",
     "country_name": "Iraq",
     "last_attempted_at": "2026-04-26T18:09:43.968752Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_IQ.md",
-    "org_count": 1
+    "org_count": 1,
+    "reset_reason": "thin-country reset: only 33 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "IS": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T16:40:24.906159Z",
     "country_name": "Iceland",
     "last_attempted_at": "2026-04-26T16:40:24.906143Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_IS.md",
-    "org_count": 3
+    "org_count": 3,
+    "reset_reason": "thin-country reset: only 5 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "IT": {
     "completed": true,
@@ -145,84 +169,104 @@
     "org_count": 124
   },
   "JP": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T19:56:09.969498Z",
     "country_name": "Japan",
     "last_attempted_at": "2026-04-24T19:56:09.969484Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_JP.md",
-    "org_count": 41
+    "org_count": 41,
+    "reset_reason": "thin-country reset: only 105 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "KR": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T17:22:06.227332Z",
     "country_name": "South Korea",
     "last_attempted_at": "2026-04-24T17:22:06.227318Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_KR.md",
-    "org_count": 2
+    "org_count": 2,
+    "reset_reason": "thin-country reset: only 30 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "KW": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T18:40:59.755467Z",
     "country_name": "Kuwait",
     "last_attempted_at": "2026-04-26T18:40:59.755452Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_KW.md",
-    "org_count": 2
+    "org_count": 2,
+    "reset_reason": "thin-country reset: only 32 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "LT": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T14:21:24.358727Z",
     "country_name": "Lithuania",
     "last_attempted_at": "2026-04-26T14:21:24.358699Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_LT.md",
-    "org_count": 5
+    "org_count": 5,
+    "reset_reason": "thin-country reset: only 12 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "LU": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T17:39:47.482277Z",
     "country_name": "Luxembourg",
     "last_attempted_at": "2026-04-26T17:39:47.482263Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_LU.md",
-    "org_count": 6
+    "org_count": 6,
+    "reset_reason": "thin-country reset: only 16 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "LV": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T14:33:47.153520Z",
     "country_name": "Latvia",
     "last_attempted_at": "2026-04-26T14:33:47.153505Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_LV.md",
-    "org_count": 5
+    "org_count": 5,
+    "reset_reason": "thin-country reset: only 8 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "MD": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T16:10:26.321472Z",
     "country_name": "Moldova",
     "last_attempted_at": "2026-04-26T16:10:26.321456Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_MD.md",
-    "org_count": 2
+    "org_count": 2,
+    "reset_reason": "thin-country reset: only 27 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "ME": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T17:40:04.914059Z",
     "country_name": "Montenegro",
     "last_attempted_at": "2026-04-26T17:40:04.914044Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_ME.md",
-    "org_count": 1
+    "org_count": 1,
+    "reset_reason": "thin-country reset: only 38 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "MT": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T17:39:30.063004Z",
     "country_name": "Malta",
     "last_attempted_at": "2026-04-26T17:39:30.062989Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_MT.md",
-    "org_count": 28
+    "org_count": 28,
+    "reset_reason": "thin-country reset: only 52 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "MX": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T22:25:17.165491Z",
     "country_name": "Mexico",
     "last_attempted_at": "2026-04-24T22:25:17.165473Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_MX.md",
-    "org_count": 122
+    "org_count": 122,
+    "reset_reason": "thin-country reset: only 36 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "OM": {
     "completed": false,
@@ -232,83 +276,103 @@
     "org_count": 0
   },
   "PH": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T22:50:38.370723Z",
     "country_name": "Philippines",
     "last_attempted_at": "2026-04-24T22:50:38.370554Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_PH.md",
-    "org_count": 43
+    "org_count": 43,
+    "reset_reason": "thin-country reset: only 36 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "PK": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T17:50:21.011045Z",
     "country_name": "Pakistan",
     "last_attempted_at": "2026-04-24T17:50:21.010981Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_PK.md",
-    "org_count": 2
+    "org_count": 2,
+    "reset_reason": "thin-country reset: only 26 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "PL": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T18:38:05.664604Z",
     "country_name": "Poland",
     "last_attempted_at": "2026-04-24T18:38:05.664587Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_PL.md",
-    "org_count": 11
+    "org_count": 11,
+    "reset_reason": "thin-country reset: only 38 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "RU": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-23T02:38:32.780268Z",
     "country_name": "Russia",
     "last_attempted_at": "2026-04-23T02:38:32.780254Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_RU.md",
-    "org_count": 1
+    "org_count": 1,
+    "reset_reason": "thin-country reset: only 17 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "SA": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T17:40:22.332351Z",
     "country_name": "Saudi Arabia",
     "last_attempted_at": "2026-04-26T17:40:22.332337Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_SA.md",
-    "org_count": 1
+    "org_count": 1,
+    "reset_reason": "thin-country reset: only 10 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "SI": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-26T13:48:41.685138Z",
     "country_name": "Slovenia",
     "last_attempted_at": "2026-04-26T13:48:41.685122Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_SI.md",
-    "org_count": 23
+    "org_count": 23,
+    "reset_reason": "thin-country reset: only 45 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "SK": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T23:52:07.914930Z",
     "country_name": "Slovakia",
     "last_attempted_at": "2026-04-24T23:52:07.914914Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_SK.md",
-    "org_count": 3
+    "org_count": 3,
+    "reset_reason": "thin-country reset: only 7 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "TR": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T18:29:23.661127Z",
     "country_name": "Turkey",
     "last_attempted_at": "2026-04-24T18:29:23.661112Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_TR.md",
-    "org_count": 103
+    "org_count": 103,
+    "reset_reason": "thin-country reset: only 24 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "UA": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T18:41:52.291419Z",
     "country_name": "Ukraine",
     "last_attempted_at": "2026-04-24T18:41:52.291403Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_UA.md",
-    "org_count": 4
+    "org_count": 4,
+    "reset_reason": "thin-country reset: only 41 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   },
   "VN": {
-    "completed": true,
+    "completed": false,
     "completed_at": "2026-04-24T18:34:25.870555Z",
     "country_name": "Vietnam",
     "last_attempted_at": "2026-04-24T18:34:25.870540Z",
     "markdown_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\regional\\DIRECTORY_VN.md",
-    "org_count": 66
+    "org_count": 66,
+    "reset_reason": "thin-country reset: only 13 orgs in DB",
+    "reset_at": "2026-05-24T00:00:00Z"
   }
 }

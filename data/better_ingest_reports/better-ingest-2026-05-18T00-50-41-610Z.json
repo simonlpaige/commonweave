@@ -1,0 +1,298 @@
+{
+  "generated_at": "2026-05-18T00:48:03.022Z",
+  "dry_run": false,
+  "targets": [
+    {
+      "cc": "GE",
+      "country": "GE",
+      "count": 1
+    },
+    {
+      "cc": "QA",
+      "country": "QA",
+      "count": 1
+    },
+    {
+      "cc": "AZ",
+      "country": "Azerbaijan",
+      "count": 2
+    },
+    {
+      "cc": "DJ",
+      "country": "DJ",
+      "count": 2
+    },
+    {
+      "cc": "KW",
+      "country": "KW",
+      "count": 2
+    },
+    {
+      "cc": "LA",
+      "country": "LA",
+      "count": 2
+    },
+    {
+      "cc": "UZ",
+      "country": "UZ",
+      "count": 2
+    },
+    {
+      "cc": "AF",
+      "country": "AF",
+      "count": 3
+    }
+  ],
+  "maxCountries": 8,
+  "maxExisting": 3,
+  "maxPerQuery": 80,
+  "maxInserts": 300,
+  "queries": [
+    {
+      "country_code": "GE",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 80,
+      "error": null
+    },
+    {
+      "country_code": "QA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 8,
+      "error": null
+    },
+    {
+      "country_code": "AZ",
+      "existing_count": 2,
+      "class": "combined-structured-classes",
+      "results": 80,
+      "error": null
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 2,
+      "class": "combined-structured-classes",
+      "results": 19,
+      "error": null
+    },
+    {
+      "country_code": "KW",
+      "existing_count": 2,
+      "class": "combined-structured-classes",
+      "results": 14,
+      "error": null
+    },
+    {
+      "country_code": "LA",
+      "existing_count": 2,
+      "class": "combined-structured-classes",
+      "results": 18,
+      "error": null
+    },
+    {
+      "country_code": "UZ",
+      "existing_count": 2,
+      "class": "combined-structured-classes",
+      "results": 80,
+      "error": null
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0</center>\r\n</body>\r\n</html>\r\n"
+    }
+  ],
+  "candidates_found": 210,
+  "duplicate_skips": 1,
+  "would_insert": 209,
+  "inserted": 209,
+  "errors": [
+    {
+      "country_code": "AF",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 502: <html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx/1.18.0</center>\r\n</body>\r\n</html>\r\n"
+    }
+  ],
+  "sample_insertables": [
+    {
+      "name": "Zviad Gamsakhurdia Embankment",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55664383"
+    },
+    {
+      "name": "Mikheil Javakhishvili street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q20577830"
+    },
+    {
+      "name": "Limes Orientalis",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q3832489"
+    },
+    {
+      "name": "Dumas Street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q54803214"
+    },
+    {
+      "name": "Kotetishvili street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55590163"
+    },
+    {
+      "name": "Lado Asatiani street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q12866079"
+    },
+    {
+      "name": "Улица Коте Месхи",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55664385"
+    },
+    {
+      "name": "Merab Kostava street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25386690"
+    },
+    {
+      "name": "Baratashvili Street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q52157630"
+    },
+    {
+      "name": "Kojori street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q54516824"
+    },
+    {
+      "name": "Hovhannes Tumanyan Street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q53264564"
+    },
+    {
+      "name": "Griboyedov street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q52713458"
+    },
+    {
+      "name": "Ivane Machabeli Street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q51404849"
+    },
+    {
+      "name": "Shardeni street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q3448534"
+    },
+    {
+      "name": "Botanikuri street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q22001544"
+    },
+    {
+      "name": "Samghebro Street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55066630"
+    },
+    {
+      "name": "Bethlehemi street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q53866638"
+    },
+    {
+      "name": "Dimitri Uznadze Street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q28837272"
+    },
+    {
+      "name": "Gomi Street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55593404"
+    },
+    {
+      "name": "Sioni Street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q53264386"
+    },
+    {
+      "name": "Chakhrukhadze street",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q54859687"
+    },
+    {
+      "name": "Chonkadze street in Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q23844076"
+    },
+    {
+      "name": "Shavteli Street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q52159081"
+    },
+    {
+      "name": "Chekhov street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55664388"
+    },
+    {
+      "name": "Vakhtang Beridze street, Tbilisi",
+      "country_code": "GE",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q55664380"
+    }
+  ]
+}

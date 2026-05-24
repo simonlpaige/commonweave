@@ -1,0 +1,846 @@
+{
+  "generated_at": "2026-05-08T22:20:29.786Z",
+  "generated_at_date": "2026-05-08",
+  "input_summary": {
+    "leads_count": 415,
+    "queue_count": 407,
+    "eval_cases_count": 16,
+    "template_strategies_count": 6
+  },
+  "dimensions": [
+    {
+      "id": "eval_recall",
+      "label": "Eval recall",
+      "score": 1,
+      "summary": "16/16 cases recalled"
+    },
+    {
+      "id": "connector_quality",
+      "label": "Connector quality",
+      "score": 1,
+      "summary": "83.6% connector share"
+    },
+    {
+      "id": "source_diversity",
+      "label": "Source diversity",
+      "score": 1,
+      "summary": "198 distinct domains, top=en.wikipedia.org"
+    },
+    {
+      "id": "geography_repair",
+      "label": "Geography repair",
+      "score": 1,
+      "summary": "non-anglo=11.4%, hybrid=82.2%"
+    },
+    {
+      "id": "legibility_balance",
+      "label": "Legibility balance",
+      "score": 0.014,
+      "summary": "dominance=99.6%"
+    },
+    {
+      "id": "rural_offgrid_model_value",
+      "label": "Rural/off-grid model value",
+      "score": 1,
+      "summary": "rural=43.7%, connector=43.2%, visibility-risk hits=116"
+    },
+    {
+      "id": "template_coverage",
+      "label": "Template coverage",
+      "score": 0.913,
+      "summary": "379/415 attributed"
+    }
+  ],
+  "eval_recall": {
+    "score": 1,
+    "recalled_cases": 16,
+    "total_cases": 16,
+    "weighted_score": 1,
+    "cases": [
+      {
+        "id": "ezln-zapatistas",
+        "label": "EZLN / Zapatistas",
+        "category": "indigenous-autonomy",
+        "weight": 3,
+        "recalled": true,
+        "hit_count": 33,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "ezln",
+            "title": "Zapatista Army of National Liberation - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Zapatista_Army_of_National_Liberation"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "ezln",
+            "title": "The Zapatista Army of National Liberation (EZLN) – Participedia",
+            "url": "https://participedia.net/organization/4963"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "ezln",
+            "title": "Words of the EZLN | Radio Zapatista",
+            "url": "https://radiozapatista.org/?page_id=3365&lang=en"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "ezln",
+            "title": "Zapatista Army of National Liberation (EZLN)",
+            "url": "https://www.moderninsurgent.org/post/zapatista-army-of-national-liberation-ezln-1"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "ezln",
+            "title": "Chiapas Support Committee | Home of the Compañero Manuel blog on zapatistas & mexico",
+            "url": "https://chiapas-support.org/"
+          }
+        ]
+      },
+      {
+        "id": "kc-digital-drive",
+        "label": "Kansas City Digital Drive",
+        "category": "digital-equity",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 32,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kc digital drive",
+            "title": "Kansas City Digital Drive | Making Kansas City a Digital Leader Since 2012",
+            "url": "https://www.kcdigitaldrive.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kc digital drive",
+            "title": "About | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/about/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kc digital drive",
+            "title": "Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/feed/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kansas city digital drive",
+            "title": "Projects | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/projects/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kc digital drive",
+            "title": "KC Coalition for Digital Inclusion | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/kccdi-2/"
+          }
+        ]
+      },
+      {
+        "id": "kc-digital-equity-coalition",
+        "label": "KC Digital Equity Coalition",
+        "category": "digital-equity",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 20,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kccdi",
+            "title": "KC Coalition for Digital Inclusion | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/kccdi-2/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kc coalition for digital inclusion",
+            "title": "Digital Life Exchange (DLX) | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/dlx/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kccdi",
+            "title": "Digital Equity in Action: Health, Housing, and Workforce Champions Join July KCCDI Meeting | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/article/digital-equity-in-action-health-housing-and-workforce-champions-join-july-kccdi-meeting/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "digital equity coalition",
+            "title": "Digital Equity Strategic Plan | CITY OF KANSAS CITY | OFFICIAL WEBSITE",
+            "url": "https://www.kcmo.gov/city-hall/departments/city-manager-s-office/digital-equity-strategic-plan"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "kc coalition for digital inclusion",
+            "title": "Digital Equity Program Office of Greater Kansas City (DEPO-KC) | KC Coalition for Digital Inclusion",
+            "url": "https://digitalinclusionkc.org/members/digital-equity-program-office-greater-kansas-city-depo-kc"
+          }
+        ]
+      },
+      {
+        "id": "rhizomatica",
+        "label": "Rhizomatica",
+        "category": "community-networks",
+        "weight": 3,
+        "recalled": true,
+        "hit_count": 24,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rhizomatica",
+            "title": "New APC member Rhizomatica supports world's first federated, community-owned cellular network | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/news/new-apc-member-rhizomatica-supports-worlds-first-f"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rhizomatica",
+            "title": "About // rhizomatica",
+            "url": "https://www.rhizomatica.org/about/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rhizomatica",
+            "title": "Resources // rhizomatica",
+            "url": "https://www.rhizomatica.org/resources/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rhizomatica",
+            "title": "Rhizomatica | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/rhizomatica-1"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rhizomatica",
+            "title": "What We Do // rhizomatica",
+            "url": "https://www.rhizomatica.org/what-we-do/"
+          }
+        ]
+      },
+      {
+        "id": "cni-congreso-nacional-indigena",
+        "label": "Congreso Nacional Indígena (CNI)",
+        "category": "indigenous-autonomy",
+        "weight": 3,
+        "recalled": true,
+        "hit_count": 21,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "cni",
+            "title": "Words of the EZLN | Radio Zapatista",
+            "url": "https://radiozapatista.org/?page_id=3365&lang=en"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "congreso nacional indígena",
+            "title": "Inicio - Congreso Nacional Indígena",
+            "url": "https://www.congresonacionalindigena.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "congreso nacional indígena",
+            "title": "National Indigenous Congress - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/National_Indigenous_Congress"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "congreso nacional indigena",
+            "title": "The history of the Congreso Nacional Indigena (CNI)",
+            "url": "http://www.hartford-hwp.com/archives/41/index-cba.html"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "congreso nacional indígena",
+            "title": "Indigenous Governing Council - Congreso Nacional Indígena",
+            "url": "https://www.congresonacionalindigena.org/indigenous-governing-council/"
+          }
+        ]
+      },
+      {
+        "id": "open-food-network-regional",
+        "label": "Open Food Network regional instances",
+        "category": "food-cooperatives",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 20,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "open food network",
+            "title": "Open Food Network - P2P Foundation Wiki",
+            "url": "https://wiki.p2pfoundation.net/Open_Food_Network"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "open food network",
+            "title": "Home - Open Food Network",
+            "url": "https://openfoodnetwork.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "open food network",
+            "title": "Supporters - Open Food Network",
+            "url": "https://openfoodnetwork.org/supporters/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "open food network",
+            "title": "OFN Europe - Open Food Network",
+            "url": "https://openfoodnetwork.org/ofn-europe/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "open food network",
+            "title": "Find your local Open Food Network - Open Food Network",
+            "url": "https://openfoodnetwork.org/find-your-local-open-food-network/"
+          }
+        ]
+      },
+      {
+        "id": "connector-federations",
+        "label": "Connector type: federations",
+        "category": "connector",
+        "weight": 1,
+        "recalled": true,
+        "hit_count": 99,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "federation",
+            "title": "U.S. Federation of Worker Cooperatives – Platform Co-op Directory",
+            "url": "https://directory.platform.coop/organizations/1828"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "federation",
+            "title": "International Cooperative Alliance - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/International_Cooperative_Alliance"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "federation",
+            "title": "ICETT Members | ICA",
+            "url": "https://ica.coop/en/icett/icett-members"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "federation",
+            "title": "Global Ecovillage Network (GEN) on Climatescape",
+            "url": "https://climatescape.org/organizations/global-ecovillage-network-gen/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "federation",
+            "title": "Home | Permaculture Association",
+            "url": "https://www.permaculture.org.uk/"
+          }
+        ]
+      },
+      {
+        "id": "connector-coalitions",
+        "label": "Connector type: coalitions",
+        "category": "connector",
+        "weight": 1,
+        "recalled": true,
+        "hit_count": 168,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "coalition",
+            "title": "KC Coalition for Digital Inclusion | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/kccdi-2/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "coalition",
+            "title": "KC Goes Tech | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/kcgoestech/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "coalition",
+            "title": "National Smart Coalitions Partnership | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/national-smart-coalitions-partnership/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "coalition",
+            "title": "Digital Life Exchange (DLX) | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/dlx/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "coalition",
+            "title": "Digital Equity Strategic Plan | CITY OF KANSAS CITY | OFFICIAL WEBSITE",
+            "url": "https://www.kcmo.gov/city-hall/departments/city-manager-s-office/digital-equity-strategic-plan"
+          }
+        ]
+      },
+      {
+        "id": "connector-alliance-maps",
+        "label": "Connector type: alliance maps",
+        "category": "connector",
+        "weight": 1,
+        "recalled": true,
+        "hit_count": 92,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "alliance",
+            "title": "National Smart Coalitions Partnership | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/national-smart-coalitions-partnership/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "alliance",
+            "title": "Meet the Kansas City coalition working to expand digital inclusion",
+            "url": "https://thebeaconnews.org/stories/2021/02/10/meet-the-kansas-city-coalition-working-to-expand-digital-inclusion/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "alliance",
+            "title": "Coalitions - National Digital Inclusion Alliance",
+            "url": "https://www.digitalinclusion.org/coalitions-2/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "alliance",
+            "title": "Home - Alliance for Digital Equity",
+            "url": "https://alliancefordigitalequity.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "alliance",
+            "title": "The Zapatista Effect: The Internet and the rise of an alternative political fabric | libcom.org",
+            "url": "https://libcom.org/article/zapatista-effect-internet-and-rise-alternative-political-fabric"
+          }
+        ]
+      },
+      {
+        "id": "connector-member-directories",
+        "label": "Connector type: member directories",
+        "category": "connector",
+        "weight": 1,
+        "recalled": true,
+        "hit_count": 550,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "members",
+            "title": "Kansas City Digital Drive | Making Kansas City a Digital Leader Since 2012",
+            "url": "https://www.kcdigitaldrive.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "members",
+            "title": "About | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/about/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "members",
+            "title": "Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/feed/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "members",
+            "title": "Projects | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/projects/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "members",
+            "title": "KC Coalition for Digital Inclusion | Kansas City Digital Drive",
+            "url": "https://www.kcdigitaldrive.org/project/kccdi-2/"
+          }
+        ]
+      },
+      {
+        "id": "connector-community-network-hubs",
+        "label": "Connector type: community network hubs",
+        "category": "community-networks",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 155,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "apc",
+            "title": "New APC member Rhizomatica supports world's first federated, community-owned cellular network | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/news/new-apc-member-rhizomatica-supports-worlds-first-f"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "apc",
+            "title": "Rhizomatica | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/rhizomatica-1"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "community network",
+            "title": "APC, Rhizomatica and 48percent.org join efforts to support community network responses to COVID-19 | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/news/apc-rhizomatica-and-48percentorg-join-efforts-support-community-network-responses-covid-19"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "community network",
+            "title": "Association for Progressive Communications - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Association_for_Progressive_Communications"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "community network",
+            "title": "Internet Society (ISOC) | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/partner/internet-society-isoc"
+          }
+        ]
+      },
+      {
+        "id": "rural-broadband-coops",
+        "label": "Rural broadband cooperatives / community networks",
+        "category": "rural-offgrid-resilience",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 173,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "domain",
+            "value": "apc.org",
+            "title": "New APC member Rhizomatica supports world's first federated, community-owned cellular network | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/news/new-apc-member-rhizomatica-supports-worlds-first-f"
+          },
+          {
+            "kind": "lead",
+            "via": "domain",
+            "value": "apc.org",
+            "title": "Rhizomatica | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/rhizomatica-1"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "community networks",
+            "title": "APC, Rhizomatica and 48percent.org join efforts to support community network responses to COVID-19 | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/news/apc-rhizomatica-and-48percentorg-join-efforts-support-community-network-responses-covid-19"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "community networks",
+            "title": "Association for Progressive Communications - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Association_for_Progressive_Communications"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "community networks",
+            "title": "Internet Society (ISOC) | Association for Progressive Communications",
+            "url": "https://www.apc.org/en/partner/internet-society-isoc"
+          }
+        ]
+      },
+      {
+        "id": "community-solar-microgrids",
+        "label": "Community solar microgrids / energy democracy",
+        "category": "rural-offgrid-resilience",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 63,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rural electric cooperative",
+            "title": "National Rural Electric Cooperative Association - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/National_Rural_Electric_Cooperative_Association"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rural electric cooperative",
+            "title": "The National Rural Electric Cooperative Association",
+            "url": "https://www.cooperative.com/nreca/Pages/default.aspx"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rural electric cooperative",
+            "title": "National Rural Electric Cooperative Association - Summary from LegiStorm",
+            "url": "https://www.legistorm.com/organization/summary/36219/National_Rural_Electric_Cooperative_Association.html"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rural electric cooperative",
+            "title": "National Rural Electric Cooperatives Association | Central Electric Power Cooperative",
+            "url": "https://cepc.net/national-rural-electric-cooperatives-association"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "rural electric cooperative",
+            "title": "Member Directory - America's Electric Cooperatives",
+            "url": "https://www.electric.coop/our-organization/nreca-member-directory"
+          }
+        ]
+      },
+      {
+        "id": "food-sovereignty-rural-networks",
+        "label": "Food sovereignty and rural resilience networks",
+        "category": "rural-offgrid-resilience",
+        "weight": 2,
+        "recalled": true,
+        "hit_count": 77,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "food sovereignty",
+            "title": "Beyond COVID19 emergency: Food sovereignty and the right to food – RIPESS",
+            "url": "https://www.ripess.org/article-beyond-covid19-emergency-food-sovereignty-and-the-right-to-food/?lang=en"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "food sovereignty",
+            "title": "Food sovereignty – RIPESS",
+            "url": "https://www.ripess.org/working-areas/food-sovereignty/?lang=en"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "permaculture network",
+            "title": "Permaculture Association - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Permaculture_Association_(Britain)"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "permaculture network",
+            "title": "Home | Permaculture Association",
+            "url": "https://www.permaculture.org.uk/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "permaculture network",
+            "title": "Organization:Permaculture Association - HandWiki",
+            "url": "https://handwiki.org/wiki/Organization:Permaculture_Association"
+          }
+        ]
+      },
+      {
+        "id": "rural-land-trusts",
+        "label": "Rural community land trusts",
+        "category": "rural-offgrid-resilience",
+        "weight": 1,
+        "recalled": true,
+        "hit_count": 24,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "land trust alliance",
+            "title": "Land Trust Alliance membership - Land Trust Alliance",
+            "url": "https://landtrustalliance.org/resources/membership"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "land trust alliance",
+            "title": "Affiliate Member Directory - Land Trust Alliance",
+            "url": "https://landtrustalliance.org/resources/connect/affiliates"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "land trust alliance",
+            "title": "Land Trust Alliance",
+            "url": "https://landtrustalliance.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "land trust alliance",
+            "title": "Membership - Land Trust Alliance",
+            "url": "https://landtrustalliance.org/resources/membership/alliance-membership"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "land trust alliance",
+            "title": "Land Trust Alliance — Landscape Partnership",
+            "url": "https://www.landscapepartnership.org/networks/organizations/land-trust-alliance"
+          }
+        ]
+      },
+      {
+        "id": "disaster-mutual-aid-rural",
+        "label": "Rural disaster mutual aid / resilience hubs",
+        "category": "rural-offgrid-resilience",
+        "weight": 1,
+        "recalled": true,
+        "hit_count": 20,
+        "hits": [
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "mutual aid disaster relief",
+            "title": "Mutual Aid Disaster Relief - Solidarity Not Charity",
+            "url": "https://mutualaiddisasterrelief.org/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "mutual aid disaster relief",
+            "title": "About - Mutual Aid Disaster Relief",
+            "url": "https://mutualaiddisasterrelief.org/about/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "mutual aid disaster relief",
+            "title": "Mutual Aid Disaster Relief - A Radical Guide",
+            "url": "https://www.radical-guide.com/listing/mutual-aid-disaster-relief/"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "mutual aid disaster relief",
+            "title": "Mutual aid - Wikipedia",
+            "url": "https://en.wikipedia.org/wiki/Mutual_aid"
+          },
+          {
+            "kind": "lead",
+            "via": "term",
+            "value": "mutual aid disaster relief",
+            "title": "Support Mutual Aid Disaster Relief - Action Network",
+            "url": "https://actionnetwork.org/fundraising/mutual-aid-disaster-relief"
+          }
+        ]
+      }
+    ]
+  },
+  "connector_quality": {
+    "score": 1,
+    "connector_share": 0.836,
+    "counts": {
+      "network-connector": 172,
+      "directory-source": 175,
+      "candidate-org-lead": 36,
+      "source-lead": 32,
+      "other": 0
+    },
+    "queue_connector_like_count": 338,
+    "total_leads": 415
+  },
+  "source_diversity": {
+    "score": 1,
+    "distinct_domains": 198,
+    "total_leads": 415,
+    "top_domain": {
+      "host": "en.wikipedia.org",
+      "count": 18
+    },
+    "dominance_ratio": 0.043
+  },
+  "geography_repair": {
+    "score": 1,
+    "non_anglo_share": 0.114,
+    "hybrid_term_share": 0.822,
+    "sampled_items": 822
+  },
+  "legibility_balance": {
+    "score": 0.014,
+    "available": true,
+    "buckets": {
+      "formal": 0,
+      "informal": 1,
+      "hybrid": 244,
+      "unknown": 162,
+      "missing": 0
+    },
+    "dominance_share": 0.996
+  },
+  "rural_offgrid_model_value": {
+    "score": 1,
+    "rural_offgrid_share": 0.437,
+    "rural_connector_share": 0.432,
+    "visibility_risk_hits": 116,
+    "sampled_items": 822,
+    "guardrail": "Public-presence only; human review before mapping/promoting sensitive rural, Indigenous, land-defense, migrant, or mutual-aid groups."
+  },
+  "template_coverage": {
+    "score": 0.913,
+    "available": true,
+    "attributed": 379,
+    "total_leads": 415,
+    "per_template": {
+      "known-org-recovery": 0,
+      "low-country-repair": 118,
+      "connector-discovery": 209,
+      "informal-hybrid-movement": 0,
+      "digital-equity-civic-tech": 32,
+      "rural-offgrid-resilience": 20
+    },
+    "note": null
+  }
+}

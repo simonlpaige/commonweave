@@ -1,0 +1,22 @@
+{
+  "generated_at": "2026-05-22T22:37:56.199Z",
+  "canonical_db": {
+    "exists": true,
+    "path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+    "size": 123338752,
+    "last_write": "2026-05-22T22:37:56.080Z"
+  },
+  "legacy_db": {
+    "exists": false,
+    "path": "C:\\Users\\simon\\.openclaw\\workspace\\ecolibrium\\data\\ecolibrium_directory.db"
+  },
+  "status": "db_found",
+  "warnings": [],
+  "active_db_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "org_count": 154480,
+  "country_count": 174,
+  "mapped_count": 29423,
+  "map_only_count": 4774,
+  "newest_updated_at": "2026-05-22T22:37:55Z",
+  "recovery_note": "Rebuilt from public static exports. map_only rows may lack website/description. Original SQLite not found."
+}

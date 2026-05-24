@@ -1,0 +1,1305 @@
+{
+  "generated_at": "2026-05-17T03:30:08.427262+00:00",
+  "apply": true,
+  "countries_attempted": 144,
+  "total_candidates": 1076,
+  "total_inserted": 955,
+  "by_country": [
+    {
+      "country_code": "AD",
+      "country_name": "AD",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BS",
+      "country_name": "BS",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BB",
+      "country_name": "BB",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BT",
+      "country_name": "BT",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BI",
+      "country_name": "Burundi",
+      "existing_count": 0,
+      "raw_candidates": 7,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CV",
+      "country_name": "CV",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CF",
+      "country_name": "Central African Republic",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KM",
+      "country_name": "KM",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "DM",
+      "country_name": "DM",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GQ",
+      "country_name": "GQ",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GD",
+      "country_name": "GD",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "IL",
+      "country_name": "Israel",
+      "existing_count": 0,
+      "raw_candidates": 14,
+      "unique_new": 11,
+      "inserted": 11,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KI",
+      "country_name": "KI",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KP",
+      "country_name": "KP",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LI",
+      "country_name": "LI",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MV",
+      "country_name": "MV",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MH",
+      "country_name": "MH",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MR",
+      "country_name": "Mauritania",
+      "existing_count": 0,
+      "raw_candidates": 4,
+      "unique_new": 4,
+      "inserted": 4,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MU",
+      "country_name": "MU",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "FM",
+      "country_name": "FM",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MC",
+      "country_name": "MC",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "NR",
+      "country_name": "NR",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "OM",
+      "country_name": "OM",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "PW",
+      "country_name": "PW",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KN",
+      "country_name": "KN",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LC",
+      "country_name": "LC",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "VC",
+      "country_name": "VC",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "WS",
+      "country_name": "WS",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SM",
+      "country_name": "SM",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ST",
+      "country_name": "ST",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SC",
+      "country_name": "SC",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SG",
+      "country_name": "SG",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SB",
+      "country_name": "SB",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TO",
+      "country_name": "TO",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TV",
+      "country_name": "TV",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "VU",
+      "country_name": "VU",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "XK",
+      "country_name": "XK",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AF",
+      "country_name": "Afghanistan",
+      "existing_count": 1,
+      "raw_candidates": 4,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AG",
+      "country_name": "AG",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BN",
+      "country_name": "BN",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "DJ",
+      "country_name": "DJ",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ER",
+      "country_name": "ER",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GA",
+      "country_name": "Gabon",
+      "existing_count": 1,
+      "raw_candidates": 12,
+      "unique_new": 10,
+      "inserted": 10,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GE",
+      "country_name": "Georgia",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "IQ",
+      "country_name": "Iraq",
+      "existing_count": 1,
+      "raw_candidates": 3,
+      "unique_new": 3,
+      "inserted": 3,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KW",
+      "country_name": "Kuwait",
+      "existing_count": 1,
+      "raw_candidates": 2,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LA",
+      "country_name": "Laos",
+      "existing_count": 1,
+      "raw_candidates": 2,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ME",
+      "country_name": "ME",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "QA",
+      "country_name": "QA",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SA",
+      "country_name": "SA",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SD",
+      "country_name": "Sudan",
+      "existing_count": 1,
+      "raw_candidates": 5,
+      "unique_new": 5,
+      "inserted": 5,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SY",
+      "country_name": "Syria",
+      "existing_count": 1,
+      "raw_candidates": 2,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TJ",
+      "country_name": "TJ",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AE",
+      "country_name": "AE",
+      "existing_count": 1,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "UZ",
+      "country_name": "Uzbekistan",
+      "existing_count": 1,
+      "raw_candidates": 1,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AZ",
+      "country_name": "Azerbaijan",
+      "existing_count": 2,
+      "raw_candidates": 3,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BH",
+      "country_name": "BH",
+      "existing_count": 2,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BZ",
+      "country_name": "BZ",
+      "existing_count": 2,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CU",
+      "country_name": "Cuba",
+      "existing_count": 2,
+      "raw_candidates": 50,
+      "unique_new": 46,
+      "inserted": 46,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CY",
+      "country_name": "CY",
+      "existing_count": 2,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GW",
+      "country_name": "GW",
+      "existing_count": 2,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LY",
+      "country_name": "Libya",
+      "existing_count": 2,
+      "raw_candidates": 3,
+      "unique_new": 3,
+      "inserted": 3,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MD",
+      "country_name": "Moldova",
+      "existing_count": 2,
+      "raw_candidates": 26,
+      "unique_new": 25,
+      "inserted": 25,
+      "would_insert": 0
+    },
+    {
+      "country_code": "PG",
+      "country_name": "Papua New Guinea",
+      "existing_count": 2,
+      "raw_candidates": 2,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TL",
+      "country_name": "TL",
+      "existing_count": 2,
+      "raw_candidates": 1,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "YE",
+      "country_name": "Yemen",
+      "existing_count": 2,
+      "raw_candidates": 2,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AL",
+      "country_name": "Albania",
+      "existing_count": 3,
+      "raw_candidates": 4,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AO",
+      "country_name": "Angola",
+      "existing_count": 3,
+      "raw_candidates": 20,
+      "unique_new": 19,
+      "inserted": 19,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TD",
+      "country_name": "Chad",
+      "existing_count": 3,
+      "raw_candidates": 4,
+      "unique_new": 4,
+      "inserted": 4,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GY",
+      "country_name": "Guyana",
+      "existing_count": 3,
+      "raw_candidates": 3,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "IS",
+      "country_name": "IS",
+      "existing_count": 3,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KZ",
+      "country_name": "Kazakhstan",
+      "existing_count": 3,
+      "raw_candidates": 4,
+      "unique_new": 4,
+      "inserted": 4,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KG",
+      "country_name": "Kyrgyzstan",
+      "existing_count": 3,
+      "raw_candidates": 1,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LB",
+      "country_name": "Lebanon",
+      "existing_count": 3,
+      "raw_candidates": 1,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LS",
+      "country_name": "LS",
+      "existing_count": 3,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LR",
+      "country_name": "Liberia",
+      "existing_count": 3,
+      "raw_candidates": 6,
+      "unique_new": 6,
+      "inserted": 6,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MW",
+      "country_name": "Malawi",
+      "existing_count": 3,
+      "raw_candidates": 1,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SO",
+      "country_name": "SO",
+      "existing_count": 3,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TT",
+      "country_name": "TT",
+      "existing_count": 3,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BY",
+      "country_name": "BY",
+      "existing_count": 4,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CG",
+      "country_name": "Republic of the Congo",
+      "existing_count": 4,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SV",
+      "country_name": "El Salvador",
+      "existing_count": 4,
+      "raw_candidates": 17,
+      "unique_new": 16,
+      "inserted": 16,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SZ",
+      "country_name": "SZ",
+      "existing_count": 4,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MN",
+      "country_name": "Mongolia",
+      "existing_count": 4,
+      "raw_candidates": 3,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MM",
+      "country_name": "Myanmar",
+      "existing_count": 4,
+      "raw_candidates": 12,
+      "unique_new": 9,
+      "inserted": 9,
+      "would_insert": 0
+    },
+    {
+      "country_code": "NA",
+      "country_name": "Namibia",
+      "existing_count": 4,
+      "raw_candidates": 11,
+      "unique_new": 9,
+      "inserted": 9,
+      "would_insert": 0
+    },
+    {
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "existing_count": 4,
+      "raw_candidates": 27,
+      "unique_new": 22,
+      "inserted": 22,
+      "would_insert": 0
+    },
+    {
+      "country_code": "RS",
+      "country_name": "Serbia",
+      "existing_count": 4,
+      "raw_candidates": 5,
+      "unique_new": 5,
+      "inserted": 5,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TG",
+      "country_name": "Togo",
+      "existing_count": 4,
+      "raw_candidates": 21,
+      "unique_new": 19,
+      "inserted": 19,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TN",
+      "country_name": "Tunisia",
+      "existing_count": 4,
+      "raw_candidates": 2,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "VE",
+      "country_name": "Venezuela",
+      "existing_count": 4,
+      "raw_candidates": 51,
+      "unique_new": 47,
+      "inserted": 47,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BF",
+      "country_name": "Burkina Faso",
+      "existing_count": 5,
+      "raw_candidates": 12,
+      "unique_new": 12,
+      "inserted": 12,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CI",
+      "country_name": "Ivory Coast",
+      "existing_count": 5,
+      "raw_candidates": 6,
+      "unique_new": 6,
+      "inserted": 6,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GN",
+      "country_name": "Guinea",
+      "existing_count": 5,
+      "raw_candidates": 3,
+      "unique_new": 3,
+      "inserted": 3,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LT",
+      "country_name": "Lithuania",
+      "existing_count": 5,
+      "raw_candidates": 10,
+      "unique_new": 7,
+      "inserted": 7,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MG",
+      "country_name": "Madagascar",
+      "existing_count": 5,
+      "raw_candidates": 18,
+      "unique_new": 16,
+      "inserted": 16,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MZ",
+      "country_name": "Mozambique",
+      "existing_count": 5,
+      "raw_candidates": 1,
+      "unique_new": 1,
+      "inserted": 1,
+      "would_insert": 0
+    },
+    {
+      "country_code": "NE",
+      "country_name": "Niger",
+      "existing_count": 5,
+      "raw_candidates": 19,
+      "unique_new": 16,
+      "inserted": 16,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MK",
+      "country_name": "MK",
+      "existing_count": 5,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "AM",
+      "country_name": "Armenia",
+      "existing_count": 6,
+      "raw_candidates": 3,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CD",
+      "country_name": "CD",
+      "existing_count": 6,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GH",
+      "country_name": "Ghana",
+      "existing_count": 6,
+      "raw_candidates": 24,
+      "unique_new": 24,
+      "inserted": 24,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MA",
+      "country_name": "Morocco",
+      "existing_count": 6,
+      "raw_candidates": 20,
+      "unique_new": 20,
+      "inserted": 20,
+      "would_insert": 0
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "existing_count": 6,
+      "raw_candidates": 12,
+      "unique_new": 11,
+      "inserted": 11,
+      "would_insert": 0
+    },
+    {
+      "country_code": "RW",
+      "country_name": "Rwanda",
+      "existing_count": 6,
+      "raw_candidates": 10,
+      "unique_new": 10,
+      "inserted": 10,
+      "would_insert": 0
+    },
+    {
+      "country_code": "UY",
+      "country_name": "Uruguay",
+      "existing_count": 6,
+      "raw_candidates": 109,
+      "unique_new": 100,
+      "inserted": 100,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KH",
+      "country_name": "Cambodia",
+      "existing_count": 7,
+      "raw_candidates": 13,
+      "unique_new": 12,
+      "inserted": 12,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CM",
+      "country_name": "Cameroon",
+      "existing_count": 7,
+      "raw_candidates": 5,
+      "unique_new": 5,
+      "inserted": 5,
+      "would_insert": 0
+    },
+    {
+      "country_code": "HT",
+      "country_name": "Haiti",
+      "existing_count": 7,
+      "raw_candidates": 5,
+      "unique_new": 4,
+      "inserted": 4,
+      "would_insert": 0
+    },
+    {
+      "country_code": "JO",
+      "country_name": "Jordan",
+      "existing_count": 7,
+      "raw_candidates": 5,
+      "unique_new": 4,
+      "inserted": 4,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LU",
+      "country_name": "LU",
+      "existing_count": 7,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SK",
+      "country_name": "SK",
+      "existing_count": 7,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "UA",
+      "country_name": "Ukraine",
+      "existing_count": 7,
+      "raw_candidates": 35,
+      "unique_new": 34,
+      "inserted": 34,
+      "would_insert": 0
+    },
+    {
+      "country_code": "VN",
+      "country_name": "Vietnam",
+      "existing_count": 7,
+      "raw_candidates": 6,
+      "unique_new": 6,
+      "inserted": 6,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BJ",
+      "country_name": "Benin",
+      "existing_count": 8,
+      "raw_candidates": 6,
+      "unique_new": 5,
+      "inserted": 5,
+      "would_insert": 0
+    },
+    {
+      "country_code": "JM",
+      "country_name": "Jamaica",
+      "existing_count": 8,
+      "raw_candidates": 11,
+      "unique_new": 11,
+      "inserted": 11,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LV",
+      "country_name": "Latvia",
+      "existing_count": 8,
+      "raw_candidates": 1,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "MY",
+      "country_name": "Malaysia",
+      "existing_count": 8,
+      "raw_candidates": 35,
+      "unique_new": 32,
+      "inserted": 32,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TZ",
+      "country_name": "Tanzania",
+      "existing_count": 8,
+      "raw_candidates": 23,
+      "unique_new": 22,
+      "inserted": 22,
+      "would_insert": 0
+    },
+    {
+      "country_code": "DO",
+      "country_name": "Dominican Republic",
+      "existing_count": 9,
+      "raw_candidates": 23,
+      "unique_new": 23,
+      "inserted": 23,
+      "would_insert": 0
+    },
+    {
+      "country_code": "EG",
+      "country_name": "Egypt",
+      "existing_count": 9,
+      "raw_candidates": 6,
+      "unique_new": 5,
+      "inserted": 5,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "existing_count": 10,
+      "raw_candidates": 8,
+      "unique_new": 7,
+      "inserted": 7,
+      "would_insert": 0
+    },
+    {
+      "country_code": "IR",
+      "country_name": "IR",
+      "existing_count": 10,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SR",
+      "country_name": "Suriname",
+      "existing_count": 10,
+      "raw_candidates": 19,
+      "unique_new": 19,
+      "inserted": 19,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ET",
+      "country_name": "Ethiopia",
+      "existing_count": 11,
+      "raw_candidates": 4,
+      "unique_new": 3,
+      "inserted": 3,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ID",
+      "country_name": "Indonesia",
+      "existing_count": 11,
+      "raw_candidates": 27,
+      "unique_new": 26,
+      "inserted": 26,
+      "would_insert": 0
+    },
+    {
+      "country_code": "NI",
+      "country_name": "Nicaragua",
+      "existing_count": 11,
+      "raw_candidates": 37,
+      "unique_new": 26,
+      "inserted": 26,
+      "would_insert": 0
+    },
+    {
+      "country_code": "TM",
+      "country_name": "Turkmenistan",
+      "existing_count": 11,
+      "raw_candidates": 2,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GM",
+      "country_name": "GM",
+      "existing_count": 12,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "GT",
+      "country_name": "Guatemala",
+      "existing_count": 12,
+      "raw_candidates": 33,
+      "unique_new": 30,
+      "inserted": 30,
+      "would_insert": 0
+    },
+    {
+      "country_code": "KR",
+      "country_name": "South Korea",
+      "existing_count": 12,
+      "raw_candidates": 22,
+      "unique_new": 18,
+      "inserted": 18,
+      "would_insert": 0
+    },
+    {
+      "country_code": "LK",
+      "country_name": "Sri Lanka",
+      "existing_count": 12,
+      "raw_candidates": 11,
+      "unique_new": 7,
+      "inserted": 7,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ZM",
+      "country_name": "Zambia",
+      "existing_count": 12,
+      "raw_candidates": 7,
+      "unique_new": 6,
+      "inserted": 6,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BA",
+      "country_name": "Bosnia and Herzegovina",
+      "existing_count": 13,
+      "raw_candidates": 3,
+      "unique_new": 3,
+      "inserted": 3,
+      "would_insert": 0
+    },
+    {
+      "country_code": "CN",
+      "country_name": "China",
+      "existing_count": 13,
+      "raw_candidates": 24,
+      "unique_new": 19,
+      "inserted": 19,
+      "would_insert": 0
+    },
+    {
+      "country_code": "HN",
+      "country_name": "Honduras",
+      "existing_count": 13,
+      "raw_candidates": 24,
+      "unique_new": 22,
+      "inserted": 22,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ML",
+      "country_name": "Mali",
+      "existing_count": 14,
+      "raw_candidates": 20,
+      "unique_new": 15,
+      "inserted": 15,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SS",
+      "country_name": "South Sudan",
+      "existing_count": 14,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "PA",
+      "country_name": "Panama",
+      "existing_count": 15,
+      "raw_candidates": 21,
+      "unique_new": 20,
+      "inserted": 20,
+      "would_insert": 0
+    },
+    {
+      "country_code": "SL",
+      "country_name": "Sierra Leone",
+      "existing_count": 16,
+      "raw_candidates": 4,
+      "unique_new": 2,
+      "inserted": 2,
+      "would_insert": 0
+    },
+    {
+      "country_code": "BW",
+      "country_name": "BW",
+      "existing_count": 17,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "FJ",
+      "country_name": "FJ",
+      "existing_count": 18,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    },
+    {
+      "country_code": "PY",
+      "country_name": "Paraguay",
+      "existing_count": 18,
+      "raw_candidates": 48,
+      "unique_new": 45,
+      "inserted": 45,
+      "would_insert": 0
+    },
+    {
+      "country_code": "ZW",
+      "country_name": "Zimbabwe",
+      "existing_count": 18,
+      "raw_candidates": 5,
+      "unique_new": 4,
+      "inserted": 4,
+      "would_insert": 0
+    }
+  ]
+}

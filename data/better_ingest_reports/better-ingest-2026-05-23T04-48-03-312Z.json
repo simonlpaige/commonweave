@@ -1,0 +1,16 @@
+{
+  "generated_at": "2026-05-23T04:48:03.312Z",
+  "dry_run": false,
+  "targets": [],
+  "maxCountries": 8,
+  "maxExisting": 3,
+  "maxPerQuery": 80,
+  "maxInserts": 300,
+  "queries": [],
+  "candidates_found": 0,
+  "duplicate_skips": 0,
+  "would_insert": 0,
+  "inserted": 0,
+  "errors": [],
+  "sample_insertables": []
+}

@@ -1,0 +1,210 @@
+{
+  "generated_at": "2026-05-09T16:58:19.065Z",
+  "dry_run": true,
+  "targets": [
+    {
+      "cc": "AF",
+      "country": "AF",
+      "count": 1
+    },
+    {
+      "cc": "BN",
+      "country": "BN",
+      "count": 1
+    },
+    {
+      "cc": "DJ",
+      "country": "DJ",
+      "count": 1
+    },
+    {
+      "cc": "ER",
+      "country": "ER",
+      "count": 1
+    },
+    {
+      "cc": "GA",
+      "country": "GA",
+      "count": 1
+    },
+    {
+      "cc": "GE",
+      "country": "GE",
+      "count": 1
+    },
+    {
+      "cc": "IQ",
+      "country": "IQ",
+      "count": 1
+    },
+    {
+      "cc": "KW",
+      "country": "KW",
+      "count": 1
+    },
+    {
+      "cc": "LA",
+      "country": "LA",
+      "count": 1
+    },
+    {
+      "cc": "QA",
+      "country": "QA",
+      "count": 1
+    }
+  ],
+  "maxCountries": 10,
+  "maxPerQuery": 50,
+  "maxInserts": 250,
+  "queries": [
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "ER",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "GA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "GE",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "IQ",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "KW",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "LA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "QA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    }
+  ],
+  "candidates_found": 0,
+  "duplicate_skips": 0,
+  "would_insert": 0,
+  "inserted": 0,
+  "errors": [
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "ER",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "GA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "GE",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "IQ",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "KW",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "LA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "QA",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    }
+  ],
+  "sample_insertables": [],
+  "web_review_tasks_added": 24,
+  "queue_length": 435
+}

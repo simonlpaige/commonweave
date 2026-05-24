@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-17T03:18:42.599280+00:00",
+  "apply": false,
+  "countries_attempted": 1,
+  "total_candidates": 370,
+  "total_inserted": 10,
+  "by_country": [
+    {
+      "country_code": "KE",
+      "country_name": "Kenya",
+      "existing_count": 87,
+      "raw_candidates": 370,
+      "unique_new": 357,
+      "inserted": 0,
+      "would_insert": 10
+    }
+  ]
+}

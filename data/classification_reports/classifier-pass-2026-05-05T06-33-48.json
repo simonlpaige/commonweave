@@ -1,0 +1,219 @@
+{
+  "generated_at": "2026-05-05T11:33:48+00:00",
+  "dry_run": false,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "BR"
+  ],
+  "scanned_until_limit": 25247,
+  "updated_or_would_update": 24984,
+  "by_rule": {
+    "br_ipea_education": 7423,
+    "br_ipea_social_assistance": 12817,
+    "br_ipea_culture": 664,
+    "br_ipea_rights": 278,
+    "br_ipea_health": 3802
+  },
+  "sample": [
+    {
+      "id": "rec_1f0e92e4dce4323e",
+      "name": "ASSOC PEQ PROD RURAIS DA REG PARADA NASC E QUILOMBO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_education",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_48eae35a4a4992b3",
+      "name": "CECAPQUILOMBO-CENTRO EDUCACIONAL DE CAPOEIRA QUILOMBO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_education",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_01e6fc24678ba6f4",
+      "name": "CENTRO CULTURAL QUILOMBO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_55a14e08cd706814",
+      "name": "CENTRO DE AGROECOLOGIA NO SEMI-ARIDO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_4b3c228a923500a3",
+      "name": "CENTRO DE FORMACAO EM AGROECOLOGIA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_education",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_022000e15db1b1e9",
+      "name": "CLUBE DE MAES NOVA ESPERANCA DO QUILOMBO CACHOEIRA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_culture",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "culture_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_6f3a82af373ef349",
+      "name": "CONSELHO DE DESENVOLVIMENTO COMUNITARIO DO QUILOMBO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_51880e84526dfb8a",
+      "name": "EMPRESA JUNIOR DE AGROECOLOGIA - CONCRIZ",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_education",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_f24ad6ac9a708241",
+      "name": "ESPACO EDUCACIONAL CULTURAL E ESPORTIVO QUILOMBO GUARANI",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_5dc6a2131079fbc8",
+      "name": "GRUPO ESCOTEIRO QUILOMBO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_e1f9fb74fc7187ee",
+      "name": "GRUPO VERDE DE AGROECOLOGIA E ABELHAS",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_education",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_3e8d0486c82e58f2",
+      "name": "QUILOMBO - ORGANIZACAO SOCIAL DAS COMUNIDADES NEGRAS E AFRODESCENDENTES DO PARQUE NACIONAL GRANDE SERTAO VEREDAS E REGIAO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_culture",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "culture_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_07eb8ed072545ed0",
+      "name": "REDE DE AGROECOLOGIA E AGRICULTURA FAMILIAR DE BOM DESPACHO (MG) E REGIAO - RAAFA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_rights",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_5d462bdf6a32ac68",
+      "name": "REDE FEMININA DE COMBATE AO CANCER DE QUILOMBO/SC",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_health",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_db16285466189f7e",
+      "name": "MENTAL HEALTH",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_6df9be002de8dc42",
+      "name": "2P HEALTH CARE INTERLAR SISTEMA MEDICO DE HOSPITALIZACAO DOMICILIAR",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_2fa7245a0b602cfe",
+      "name": "BEBEDOURO ARTS",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_culture",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "culture_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_f65415867c625c03",
+      "name": "BRAZIL FOOD FOR THE HUNGRY INTERNATIONAL",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_54660565be28d194",
+      "name": "BRAZIL REFUGEE SPORTS CR FEDERATION",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_social_assistance",
+      "framework_area": "universal_sufficiency",
+      "model_type": "care_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_740b9fcf10890994",
+      "name": "BRAZILIAN YOUTH ACADEMY",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_ipea_education",
+      "framework_area": "transparency_by_default",
+      "model_type": "education_commons",
+      "tier": "C"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "generated_at": "2026-05-05T11:10:56+00:00",
+  "dry_run": true,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "BR",
+    "AU",
+    "BG"
+  ],
+  "scanned_until_limit": 29083,
+  "updated_or_would_update": 1000,
+  "by_rule": {
+    "commons_civic": 313,
+    "cooperative": 301,
+    "health_care": 44,
+    "housing_commons": 25,
+    "food_security": 14,
+    "ecology": 143,
+    "credit_union": 2,
+    "open_knowledge": 154,
+    "union": 4
+  },
+  "sample": [
+    {
+      "id": "rec_f578e18a7717415f",
+      "name": "Australia Civil Society Network",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "commons_civic",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_8088a901e0dd2358",
+      "name": "AUSTRALIAN INSTITUTE OF ECOLOGICAL AGRICULTURE CO-OPERATIVE LTD",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_a0aac16e8cd1c5c7",
+      "name": "Abis Community Co-Op Society",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_9f611d67d62eaec7",
+      "name": "Albury Wodonga Community Radio Co-operative Society Ltd",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_8fca43c8bb250382",
+      "name": "Australian Milling Museum Co-operative Limited",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_53984a3056b27bcf",
+      "name": "BALLARAT COMMUNITY FM RADIO CO-OPERATIVE LIMITED",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_237ec97b62853844",
+      "name": "BUNURONG SCHOOL CO-OPERATIVE LIMITED",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_7425521826b48933",
+      "name": "Bendigo And District Aboriginal Co-Operative Ltd",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_03d23ad4974ab150",
+      "name": "Business Council of Co-operatives and Mutuals (BCCM)",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    },
+    {
+      "id": "rec_f8ab2f3797898c93",
+      "name": "Caboolture Community Work Co-operative Ltd",
+      "country_code": "AU",
+      "source_file": "AU.json",
+      "rule": "cooperative",
+      "framework_area": "economic_democracy",
+      "model_type": "cooperative",
+      "tier": "C"
+    }
+  ]
+}

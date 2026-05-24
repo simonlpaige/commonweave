@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-05-05T11:32:51+00:00",
+  "dry_run": false,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "BR"
+  ],
+  "scanned_until_limit": 37939,
+  "updated_or_would_update": 12692,
+  "by_rule": {
+    "br_association": 12667,
+    "foundation": 6,
+    "indigenous_commons": 19
+  },
+  "sample": [
+    {
+      "id": "rec_dc85d41bacd290ce",
+      "name": "CAPOEIRA GUERREIROS",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_39414de29240bb17",
+      "name": "CARE NATIONS INTERNATIONAL FOUNDATION SUPORTE A VIDA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "foundation",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "foundation",
+      "tier": "C"
+    },
+    {
+      "id": "rec_b75c11faa25b6e84",
+      "name": "CASA ASSISTENCIAL NOSSO LAR AMIGOS DO BEM",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_d62b551176c586ac",
+      "name": "CASA AZUL - ASSOCIACAO DE ASSISTENCIA E APOIO AS PESSOAS CARENTES",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_3cd262f1a304584a",
+      "name": "CASA CATTANI - INSTITUTO BRASILEIRO DE ASSISTENCIA, APOIO, HUMANIZACAO E DESENVOLVIMENTO SOCIAL",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_a69bd783f1568387",
+      "name": "CASA DA CRIANCA JOAQUIM OTAVIANO DE ALMEIDA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_dc15673e62dbffd4",
+      "name": "CASA DA CRIANCA RUTH WIRTH E ASSOCIACAO JOVEM APRENDIZ DE OSVALDO CRUZ",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_a3ea333a9fc2a715",
+      "name": "CASA DA INFANCIA ASSOCIACAO BENEFICENTE",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_d056fb237f9aa0dd",
+      "name": "CASA DA MULHER ASSOCIACAO DE ATENDIMENTO ESTUDO E PESQUISA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_f377c9e1901a635e",
+      "name": "CASA DA PEQUENA IVETE ASSOCIACAO ASSISTENCIAL",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_bc72a717698141d2",
+      "name": "CASA DA SOPA ASSOCIACAO BENEFICENTE DO NUCLEO RESIDENCIAL JARDIM PARAISO DE VIRACOPOS",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_bdefb4607225a68c",
+      "name": "CASA DE ACOLHIMENTO AGAPE",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_1a1b6151c12baba3",
+      "name": "CASA DE AMPARO AMOR E VIDA A PESSOAS COM CANCER - CAVIPEC",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_ffd651c366858c69",
+      "name": "CASA DE APOIO PARA DEPENDENTES QUIMICO DESAFIO JOVEM MAO DO ANJO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_7fc5f4a21b45929d",
+      "name": "CASA DE APOIO RENASCER - CAAPRE - ASSOCIACAO DE AMPARO AOS PACIENTES EM TRATAMENTO ONCOLOGICO DE PERDOES E REGIAO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_88022a089da098a8",
+      "name": "CASA DE CULTO A ANCESTRALIDADE AFRO BRASILEIRA E INDIGENA N'ZO MAZA KOKUETO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_5120db329c2aeb67",
+      "name": "CASA DE CULTURA AFRO-BRASILEIRA ILE AXE EFON ODE OJU OKAN",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_14a0bb1bb74e7056",
+      "name": "CASA DE JERONIMO - ASSOCIACAO DE APOIO E ASSISTENCIA",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_d8656ed3cd10136d",
+      "name": "CASA DE MARIA NOSSA SENHORA DAS GRACAS",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    },
+    {
+      "id": "rec_3911bce4dd536a33",
+      "name": "CASA DE RECUPERACAO - ONG DEUS MISERICORDIOSO",
+      "country_code": "BR",
+      "source_file": "BR.json",
+      "rule": "br_association",
+      "framework_area": "democratic_sovereignty",
+      "model_type": "civic_commons",
+      "tier": "C"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "generated_at": "2026-05-17T22:34:23.397Z",
+  "dry_run": false,
+  "targets": [
+    {
+      "cc": "BN",
+      "country": "BN",
+      "count": 1
+    },
+    {
+      "cc": "DJ",
+      "country": "DJ",
+      "count": 1
+    }
+  ],
+  "maxCountries": 2,
+  "maxExisting": 3,
+  "maxPerQuery": 80,
+  "maxInserts": 10,
+  "queries": [
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 9,
+      "error": null
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "combined-structured-classes",
+      "results": 19,
+      "error": null
+    }
+  ],
+  "candidates_found": 28,
+  "duplicate_skips": 0,
+  "would_insert": 10,
+  "inserted": 10,
+  "errors": [],
+  "sample_insertables": [
+    {
+      "name": "Pan Borneo Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q4202293"
+    },
+    {
+      "name": "Sultan Hassanal Bolkiah Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7636662"
+    },
+    {
+      "name": "Jalan Utama Berakas",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6126613"
+    },
+    {
+      "name": "Muara–Tutong Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q12695771"
+    },
+    {
+      "name": "Tutong–Telisai Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q47089855"
+    },
+    {
+      "name": "Kuala Belait Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6440972"
+    },
+    {
+      "name": "Tungku Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7853051"
+    },
+    {
+      "name": "Telisai–Lumut Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q7697333"
+    },
+    {
+      "name": "Brunei Pan-Borneo Highway",
+      "country_code": "BN",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q47089921"
+    },
+    {
+      "name": "National Highway 2",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6973216"
+    },
+    {
+      "name": "National Highway 8",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q56294049"
+    },
+    {
+      "name": "National Highway 10",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q56294047"
+    },
+    {
+      "name": "National Highway 12",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25394827"
+    },
+    {
+      "name": "National Highway 6",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q16249490"
+    },
+    {
+      "name": "National Highway 7",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25394785"
+    },
+    {
+      "name": "National Highway 16",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q56294050"
+    },
+    {
+      "name": "National Highway 4",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6973253"
+    },
+    {
+      "name": "National Highway 11",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25394826"
+    },
+    {
+      "name": "National Highway 13",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q56294048"
+    },
+    {
+      "name": "National Highway 3",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6973234"
+    },
+    {
+      "name": "National Highway 5",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6973270"
+    },
+    {
+      "name": "National Highway 8",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q65049120"
+    },
+    {
+      "name": "National Highway 14",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25394824"
+    },
+    {
+      "name": "National Highway 1",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q6973159"
+    },
+    {
+      "name": "National Highway 9",
+      "country_code": "DJ",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q25394823"
+    }
+  ]
+}

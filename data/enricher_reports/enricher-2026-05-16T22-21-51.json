@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-05-17T03:21:37.875651+00:00",
+  "apply": false,
+  "phase": "filter",
+  "results": {
+    "filter": {
+      "kept": 45,
+      "archived": 5,
+      "llm_calls": 33
+    }
+  }
+}

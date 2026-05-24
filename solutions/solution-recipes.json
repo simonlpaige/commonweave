@@ -1,0 +1,543 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Composable solution recipes. Each recipe strings multiple tools/org models together so one coalition can solve multiple root causes at once.",
+  "recipes": [
+    {
+      "id": "labor-land-trust-housing-engine",
+      "label": "Labor + land trust housing engine",
+      "wildness": "medium",
+      "root_problems": [
+        "housing-insecurity",
+        "local-wealth-leakage"
+      ],
+      "primitives": [
+        "community-land-trust",
+        "worker-cooperative",
+        "repair-and-retrofit-coop",
+        "limited-equity-housing-coop",
+        "anchor-procurement",
+        "community-wealth-fund",
+        "tenant-union",
+        "solidarity-finance",
+        "policy-campaign"
+      ],
+      "coalition": [
+        "community land trust",
+        "building trades / workforce program",
+        "tenant group",
+        "anchor institution",
+        "patient capital fund",
+        "city land bank"
+      ],
+      "logic": [
+        "Move land into a CLT so speculation cannot eat the gains.",
+        "Create or convert a worker-owned repair/retrofit company so housing dollars become local wages and ownership.",
+        "Use anchor procurement and CLT maintenance contracts to give the coop stable demand.",
+        "Put savings from lower energy/maintenance into reserves and affordability, not landlord profit.",
+        "Use the wealth fund to acquire the next property, training the next worker-owner cohort as it grows."
+      ],
+      "solves_at_once": [
+        "permanent affordability",
+        "good jobs",
+        "skills pipeline",
+        "energy burden",
+        "housing quality",
+        "local wealth retention"
+      ],
+      "first_pilot": "One 4-12 unit building or small CLT home cluster plus one repair crew; 12-month maintenance/retrofit contract; publish before/after affordability and energy numbers.",
+      "eval": {
+        "promise": 9,
+        "feasibility": 7,
+        "risk": 5,
+        "time_to_pilot_months": 6,
+        "capital_intensity": "medium-high"
+      },
+      "failure_modes": [
+        "coop lacks management capacity",
+        "land acquisition too expensive",
+        "anchor promises demand but does not contract",
+        "maintenance reserve underfunded"
+      ],
+      "directory_queries": [
+        "community land trust workforce cooperative retrofit",
+        "limited equity housing cooperative repair cooperative",
+        "city land bank community land trust workforce"
+      ],
+      "context_preconditions": [
+        "private land market or transferable public/abandoned land",
+        "CLT or equivalent stewardship vehicle is legal",
+        "repair/retrofit demand exists",
+        "anti-displacement lock-in is possible"
+      ],
+      "antagonists": [
+        "speculative landlords",
+        "NIMBY zoning opponents",
+        "lenders hostile to shared-equity models",
+        "anchors that prefer incumbent vendors"
+      ],
+      "consent_visibility": "public facts only; human review before promotion"
+    },
+    {
+      "id": "rural-microgrid-broadband-care-stack",
+      "label": "Rural microgrid + broadband + care stack",
+      "wildness": "high",
+      "root_problems": [
+        "rural-disconnection",
+        "care-desert",
+        "local-wealth-leakage"
+      ],
+      "primitives": [
+        "community-broadband-coop",
+        "energy-cooperative",
+        "resilience-hub",
+        "community-health-worker-network",
+        "public-option-platform",
+        "tool-library",
+        "solidarity-finance",
+        "policy-campaign",
+        "data-governance-consent"
+      ],
+      "coalition": [
+        "rural electric coop",
+        "community broadband group",
+        "clinic/health department",
+        "library/school/church",
+        "local repair crew",
+        "county emergency management"
+      ],
+      "logic": [
+        "Use the trusted rural anchor site as a resilience hub.",
+        "Install solar/storage or microgrid backup so the hub stays alive during outages.",
+        "Layer community broadband on the same site/rights-of-way so communications are locally governed.",
+        "Train community health workers who use broadband for telehealth, medication navigation, and home visits.",
+        "Add a tool library/repair crew so the hub is useful weekly, not only during disasters."
+      ],
+      "solves_at_once": [
+        "emergency resilience",
+        "broadband access",
+        "telehealth access",
+        "local jobs",
+        "social isolation",
+        "repair capacity"
+      ],
+      "first_pilot": "One rural hub with backup power, public Wi-Fi, telehealth room, CHW cohort, and tool library. Measure uptime, visits, avoided trips, and member participation.",
+      "eval": {
+        "promise": 10,
+        "feasibility": 6,
+        "risk": 6,
+        "time_to_pilot_months": 9,
+        "capital_intensity": "high"
+      },
+      "failure_modes": [
+        "technical operator missing",
+        "grant-funded equipment with no maintenance budget",
+        "privacy failures in health data",
+        "hub captured by one institution"
+      ],
+      "directory_queries": [
+        "rural electric cooperative broadband telehealth resilience hub",
+        "community broadband cooperative rural health worker",
+        "rural microgrid resilience hub telehealth"
+      ],
+      "context_preconditions": [],
+      "antagonists": [
+        "incumbent telecoms",
+        "utility interconnection gatekeepers",
+        "grant programs that fund equipment but not maintenance",
+        "health-data privacy failures"
+      ],
+      "consent_visibility": "public facts only; human review before promotion"
+    },
+    {
+      "id": "food-health-land-prescription-loop",
+      "label": "Food + health + land prescription loop",
+      "wildness": "medium-high",
+      "root_problems": [
+        "food-and-land-fragility",
+        "care-desert",
+        "housing-insecurity"
+      ],
+      "primitives": [
+        "food-hub",
+        "community-land-trust",
+        "community-health-worker-network",
+        "anchor-procurement",
+        "worker-cooperative",
+        "community-wealth-fund",
+        "solidarity-finance",
+        "customary-land-stewardship"
+      ],
+      "coalition": [
+        "CLT or land access org",
+        "local farmers",
+        "clinic/CHWs",
+        "school/hospital buyer",
+        "food hub",
+        "community kitchen"
+      ],
+      "logic": [
+        "Secure land for food production or aggregation through a CLT/land commons so farm gains are not displaced.",
+        "Build a cooperative food hub with cold storage and logistics.",
+        "Use schools/hospitals as guaranteed buyers to stabilize demand.",
+        "Let health workers prescribe produce and cooking support through the same hub.",
+        "Reinvest surplus into land access, farm tools, and community kitchens."
+      ],
+      "solves_at_once": [
+        "food access",
+        "farmer income",
+        "preventive health",
+        "land access",
+        "local procurement",
+        "community education"
+      ],
+      "first_pilot": "One clinic, one anchor buyer, 5-10 producers, one pickup/cold-storage node, and 100 food-prescription households.",
+      "eval": {
+        "promise": 9,
+        "feasibility": 7,
+        "risk": 5,
+        "time_to_pilot_months": 6,
+        "capital_intensity": "medium"
+      },
+      "failure_modes": [
+        "logistics margins too thin",
+        "food safety compliance ignored",
+        "clinic referral flow weak",
+        "farmers used as cheap suppliers instead of owners"
+      ],
+      "directory_queries": [
+        "food prescription cooperative food hub community land trust",
+        "farm to hospital local procurement cooperative",
+        "food sovereignty clinic community health workers"
+      ],
+      "context_preconditions": [],
+      "antagonists": [],
+      "consent_visibility": "public facts only; human review before promotion"
+    },
+    {
+      "id": "anchor-procurement-coop-foundry",
+      "label": "Anchor procurement cooperative foundry",
+      "wildness": "medium",
+      "root_problems": [
+        "local-wealth-leakage",
+        "democratic-legitimacy-gap"
+      ],
+      "primitives": [
+        "anchor-procurement",
+        "worker-cooperative",
+        "cooperative-back-office",
+        "community-wealth-fund",
+        "participatory-budgeting",
+        "solidarity-finance",
+        "policy-campaign"
+      ],
+      "coalition": [
+        "hospital/university/city",
+        "coop developer",
+        "community college",
+        "CDFI",
+        "neighborhood assembly",
+        "shared back office"
+      ],
+      "logic": [
+        "Start with what anchors already buy: cleaning, food, landscaping, care, repair, transport, admin.",
+        "Pick one spend category and form a worker coop around a real contract, not a dream.",
+        "Give every new coop shared bookkeeping, payroll, legal templates, and governance training.",
+        "Use participatory budgeting to pick the next spend category so residents see the pipeline.",
+        "Feed a community wealth fund from contract surplus, rebates, or anchor contributions."
+      ],
+      "solves_at_once": [
+        "stable demand",
+        "worker ownership",
+        "skills",
+        "local wealth",
+        "democratic legitimacy",
+        "small org admin burden"
+      ],
+      "first_pilot": "One anchor contract carved out for a new or converted worker coop, with shared back-office support and public scorecard.",
+      "eval": {
+        "promise": 8,
+        "feasibility": 8,
+        "risk": 4,
+        "time_to_pilot_months": 4,
+        "capital_intensity": "medium"
+      },
+      "failure_modes": [
+        "anchor procurement office resists",
+        "coop underbids and burns out",
+        "back office becomes gatekeeper",
+        "political branding beats worker control"
+      ],
+      "directory_queries": [
+        "anchor procurement worker cooperative community wealth building",
+        "Preston model worker cooperatives procurement",
+        "Cleveland evergreen cooperatives anchor procurement"
+      ],
+      "context_preconditions": [],
+      "antagonists": [],
+      "consent_visibility": "public facts only; human review before promotion"
+    },
+    {
+      "id": "vacant-lot-to-resilience-commons",
+      "label": "Vacant lot to resilience commons",
+      "wildness": "medium-high",
+      "root_problems": [
+        "housing-insecurity",
+        "food-and-land-fragility",
+        "democratic-legitimacy-gap",
+        "care-desert"
+      ],
+      "primitives": [
+        "community-land-trust",
+        "resilience-hub",
+        "food-hub",
+        "tool-library",
+        "participatory-budgeting",
+        "repair-and-retrofit-coop",
+        "policy-campaign",
+        "solidarity-finance"
+      ],
+      "coalition": [
+        "land bank",
+        "CLT",
+        "neighborhood association",
+        "garden/food group",
+        "repair coop",
+        "library/church/school"
+      ],
+      "logic": [
+        "Transfer vacant/tax-delinquent land into a CLT or public commons lease.",
+        "Use participatory budgeting to choose the site mix: garden, workshop, cooling center, tiny storage, outdoor classroom.",
+        "Put a tool library and repair days on-site so it becomes a practical commons, not just a beautification project.",
+        "Connect produce, cooling, emergency supplies, and repair help through a resilience hub operator.",
+        "Use success to justify the next land transfer before speculation returns."
+      ],
+      "solves_at_once": [
+        "vacancy",
+        "food access",
+        "heat resilience",
+        "repair access",
+        "civic trust",
+        "land stewardship"
+      ],
+      "first_pilot": "One vacant parcel with public land agreement, small tool shed/library, garden beds, cooling/event canopy, and monthly repair/food days.",
+      "eval": {
+        "promise": 8,
+        "feasibility": 8,
+        "risk": 5,
+        "time_to_pilot_months": 3,
+        "capital_intensity": "low-medium"
+      },
+      "failure_modes": [
+        "city blocks land transfer",
+        "site becomes volunteer-dependent",
+        "neighbors disagree on use",
+        "liability panic kills workshop use"
+      ],
+      "directory_queries": [
+        "vacant lot community land trust resilience hub tool library",
+        "land bank community garden tool library",
+        "resilience hub community land trust"
+      ],
+      "context_preconditions": [],
+      "antagonists": [],
+      "consent_visibility": "public facts only; human review before promotion"
+    },
+    {
+      "id": "platform-coop-for-care-and-repair",
+      "label": "Platform coop for care and repair",
+      "wildness": "high",
+      "root_problems": [
+        "care-desert",
+        "housing-insecurity",
+        "local-wealth-leakage"
+      ],
+      "primitives": [
+        "public-option-platform",
+        "worker-cooperative",
+        "community-health-worker-network",
+        "repair-and-retrofit-coop",
+        "cooperative-back-office",
+        "community-wealth-fund",
+        "informal-care-mutual-aid",
+        "data-governance-consent",
+        "legal-defense-fund"
+      ],
+      "coalition": [
+        "care workers",
+        "repair workers",
+        "coop developer",
+        "clinic",
+        "CLT/housing coop",
+        "local funder"
+      ],
+      "logic": [
+        "Build a local marketplace owned by care/repair workers and users, not a VC platform.",
+        "Bundle small home repair, accessibility modification, wellness checks, rides, and meal support.",
+        "Use CHWs and housing orgs as trusted referral channels.",
+        "Shared back office handles scheduling, payments, insurance, training, and quality review.",
+        "Surplus funds worker ownership and subsidized visits for low-income members."
+      ],
+      "solves_at_once": [
+        "care access",
+        "home safety",
+        "aging in place",
+        "worker ownership",
+        "platform rent extraction",
+        "service coordination"
+      ],
+      "first_pilot": "Concierge-like pilot with 20 workers, 100 households, one housing partner, one clinic partner; no app until workflows work on paper/spreadsheets.",
+      "eval": {
+        "promise": 9,
+        "feasibility": 5,
+        "risk": 7,
+        "time_to_pilot_months": 9,
+        "capital_intensity": "medium"
+      },
+      "failure_modes": [
+        "trust and safety failures",
+        "insurance complexity",
+        "software before operations",
+        "care workers still underpaid",
+        "two-sided marketplace cold start"
+      ],
+      "directory_queries": [
+        "platform cooperative home care repair",
+        "care worker cooperative aging in place home repair",
+        "community health worker home repair cooperative"
+      ],
+      "context_preconditions": [],
+      "antagonists": [],
+      "consent_visibility": "public facts only; human review before promotion"
+    },
+    {
+      "id": "indigenous-autonomy-infrastructure-shield",
+      "label": "Indigenous autonomy infrastructure shield",
+      "wildness": "very-high",
+      "root_problems": [
+        "rural-disconnection",
+        "food-and-land-fragility",
+        "democratic-legitimacy-gap"
+      ],
+      "primitives": [
+        "community-broadband-coop",
+        "energy-cooperative",
+        "food-hub",
+        "resilience-hub",
+        "public-option-platform",
+        "customary-land-stewardship",
+        "data-governance-consent",
+        "legal-defense-fund"
+      ],
+      "coalition": [
+        "Indigenous governance body",
+        "community network operator",
+        "food sovereignty network",
+        "energy democracy partner",
+        "legal/data sovereignty advisor"
+      ],
+      "logic": [
+        "Start from self-determination: the community decides what is visible, mapped, or shared.",
+        "Support communications, energy, food, and emergency infrastructure that reduces dependence on hostile or extractive institutions.",
+        "Use outside orgs only as invited technical allies, not owners or spokespeople.",
+        "Keep data local-first and publish only public-facing, consented facts.",
+        "Measure success by autonomy, redundancy, and reduced extraction, not outside growth metrics."
+      ],
+      "solves_at_once": [
+        "infrastructure dependence",
+        "data extraction",
+        "food/energy fragility",
+        "emergency vulnerability",
+        "political invisibility without forced exposure"
+      ],
+      "first_pilot": "Not for Commonweave to initiate cold. Only document public models and offer tooling if invited. Pilot must be community-led and consent-governed.",
+      "eval": {
+        "promise": 10,
+        "feasibility": 3,
+        "risk": 9,
+        "time_to_pilot_months": 18,
+        "capital_intensity": "variable"
+      },
+      "failure_modes": [
+        "extractive visibility",
+        "outsider agenda",
+        "security risk",
+        "romanticizing autonomy",
+        "legal conflict over telecom/energy/land"
+      ],
+      "directory_queries": [
+        "indigenous community network energy sovereignty food sovereignty",
+        "redes comunitarias autonomía indígena energía",
+        "indigenous data sovereignty community broadband"
+      ],
+      "context_preconditions": [],
+      "antagonists": [],
+      "consent_visibility": "consent-first; do not map or tag beyond public self-description; community authority to contest/remove/obscure"
+    },
+    {
+      "id": "open-source-civic-operating-system",
+      "label": "Open-source civic operating system",
+      "wildness": "high",
+      "root_problems": [
+        "democratic-legitimacy-gap",
+        "local-wealth-leakage",
+        "rural-disconnection"
+      ],
+      "primitives": [
+        "digital-democracy-platform",
+        "cooperative-back-office",
+        "public-option-platform",
+        "connector-directory",
+        "participatory-budgeting",
+        "community-broadband-coop",
+        "data-governance-consent",
+        "policy-campaign"
+      ],
+      "coalition": [
+        "civic tech group",
+        "library",
+        "neighborhood associations",
+        "municipal partner",
+        "coop back office",
+        "directory maintainers"
+      ],
+      "logic": [
+        "Use an open-source stack to list local problems, assets, orgs, budgets, and working groups.",
+        "Tie discussion to real resources through participatory budgeting and anchor commitments.",
+        "Expose Commonweave directory matches: who has solved this elsewhere?",
+        "Let local orgs request shared services: bookkeeping, websites, volunteer routing, procurement matching.",
+        "Treat the software as boring infrastructure, not the movement."
+      ],
+      "solves_at_once": [
+        "coordination cost",
+        "civic legitimacy",
+        "org discovery",
+        "shared admin",
+        "replication of proven models"
+      ],
+      "first_pilot": "One neighborhood/city dashboard with 3 root problems, 20 local assets, 5 outside Commonweave models, and one funded participatory-budget cycle.",
+      "eval": {
+        "promise": 8,
+        "feasibility": 6,
+        "risk": 6,
+        "time_to_pilot_months": 6,
+        "capital_intensity": "low-medium"
+      },
+      "failure_modes": [
+        "software theater",
+        "participation without power",
+        "privacy leak",
+        "maintainer burnout",
+        "AI-generated slop pollutes directory"
+      ],
+      "directory_queries": [
+        "open source participatory budgeting cooperative back office",
+        "civic tech community wealth building platform",
+        "digital democracy local commons platform"
+      ],
+      "context_preconditions": [],
+      "antagonists": [],
+      "consent_visibility": "public facts only; human review before promotion"
+    }
+  ]
+}

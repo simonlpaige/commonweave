@@ -1,0 +1,790 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Commonweave solution primitives: reusable tools, org models, policy levers, and infrastructure patterns that can be composed to attack root problems instead of symptoms.",
+  "evaluation_axes": [
+    "root_cause_fit",
+    "multi_problem_leverage",
+    "institutional_feasibility",
+    "capital_intensity",
+    "time_to_pilot",
+    "democratic_control",
+    "equity_and_visibility_risk",
+    "ecological_fit",
+    "replicability",
+    "failure_modes"
+  ],
+  "primitives": [
+    {
+      "id": "community-land-trust",
+      "label": "Community land trust",
+      "type": "ownership",
+      "framework_areas": [
+        "housing",
+        "land",
+        "democracy"
+      ],
+      "solves": [
+        "land_speculation",
+        "displacement",
+        "permanent_affordability",
+        "local_stewardship"
+      ],
+      "needs": [
+        "land_acquisition",
+        "stewardship_governance",
+        "legal_entity",
+        "patient_capital"
+      ],
+      "pairs_well_with": [
+        "worker-cooperative",
+        "community-wealth-fund",
+        "anchor-procurement",
+        "municipal-land-bank",
+        "limited-equity-housing-coop",
+        "repair-and-retrofit-coop"
+      ],
+      "watchouts": [
+        "not enough supply alone",
+        "can become gatekept",
+        "requires long-term governance competence"
+      ]
+    },
+    {
+      "id": "worker-cooperative",
+      "label": "Worker cooperative",
+      "type": "enterprise",
+      "framework_areas": [
+        "cooperatives",
+        "labor",
+        "wealth"
+      ],
+      "solves": [
+        "labor_extraction",
+        "precarious_work",
+        "local_wealth_leakage",
+        "skills_pipeline"
+      ],
+      "needs": [
+        "market_demand",
+        "startup_capital",
+        "coop_training",
+        "bookkeeping"
+      ],
+      "pairs_well_with": [
+        "community-land-trust",
+        "anchor-procurement",
+        "marcora-buyout",
+        "public-option-platform",
+        "cooperative-back-office"
+      ],
+      "watchouts": [
+        "market pressure can erode coop principles",
+        "management skill still matters",
+        "capital access bottleneck"
+      ]
+    },
+    {
+      "id": "limited-equity-housing-coop",
+      "label": "Limited-equity housing cooperative",
+      "type": "ownership",
+      "framework_areas": [
+        "housing",
+        "cooperatives"
+      ],
+      "solves": [
+        "tenant_powerlessness",
+        "rent_instability",
+        "speculation",
+        "maintenance_neglect"
+      ],
+      "needs": [
+        "building_acquisition",
+        "member_governance",
+        "financing",
+        "maintenance_reserves"
+      ],
+      "pairs_well_with": [
+        "community-land-trust",
+        "repair-and-retrofit-coop",
+        "community-wealth-fund",
+        "tenant-union"
+      ],
+      "watchouts": [
+        "member conflict",
+        "underfunded maintenance",
+        "financing complexity"
+      ]
+    },
+    {
+      "id": "repair-and-retrofit-coop",
+      "label": "Repair and retrofit cooperative",
+      "type": "enterprise",
+      "framework_areas": [
+        "housing",
+        "energy",
+        "labor"
+      ],
+      "solves": [
+        "deferred_maintenance",
+        "energy_burden",
+        "local_jobs",
+        "aging_housing_stock"
+      ],
+      "needs": [
+        "skilled_labor",
+        "training_pipeline",
+        "tool_library",
+        "insurance",
+        "trusted_demand"
+      ],
+      "pairs_well_with": [
+        "community-land-trust",
+        "limited-equity-housing-coop",
+        "energy-cooperative",
+        "workforce-training",
+        "tool-library"
+      ],
+      "watchouts": [
+        "liability",
+        "quality control",
+        "seasonal demand"
+      ]
+    },
+    {
+      "id": "energy-cooperative",
+      "label": "Community energy cooperative / microgrid",
+      "type": "infrastructure",
+      "framework_areas": [
+        "energy",
+        "ecology",
+        "wealth"
+      ],
+      "solves": [
+        "energy_burden",
+        "grid_fragility",
+        "carbon_emissions",
+        "utility_extraction"
+      ],
+      "needs": [
+        "interconnection",
+        "technical_operator",
+        "capital",
+        "site_control",
+        "maintenance"
+      ],
+      "pairs_well_with": [
+        "community-land-trust",
+        "rural-electric-coop",
+        "community-wealth-fund",
+        "resilience-hub"
+      ],
+      "watchouts": [
+        "regulatory friction",
+        "upfront capital",
+        "technical maintenance"
+      ]
+    },
+    {
+      "id": "community-broadband-coop",
+      "label": "Community broadband cooperative",
+      "type": "infrastructure",
+      "framework_areas": [
+        "digital",
+        "education",
+        "democracy"
+      ],
+      "solves": [
+        "digital_exclusion",
+        "rural_isolation",
+        "platform_dependency",
+        "education_access"
+      ],
+      "needs": [
+        "rights_of_way",
+        "network_operator",
+        "capital",
+        "member_base"
+      ],
+      "pairs_well_with": [
+        "digital-equity-coalition",
+        "library-anchor",
+        "municipal-utility",
+        "workforce-training",
+        "telehealth-platform"
+      ],
+      "watchouts": [
+        "incumbent telecom opposition",
+        "operations burden",
+        "maintenance complexity"
+      ]
+    },
+    {
+      "id": "community-wealth-fund",
+      "label": "Community wealth fund",
+      "type": "finance",
+      "framework_areas": [
+        "wealth",
+        "democracy"
+      ],
+      "solves": [
+        "capital_access",
+        "wealth_extraction",
+        "project_continuity",
+        "local_public_goods"
+      ],
+      "needs": [
+        "revenue_source",
+        "democratic_governance",
+        "investment_policy",
+        "anti_capture_rules"
+      ],
+      "pairs_well_with": [
+        "land-value-capture",
+        "anchor-procurement",
+        "participatory-budgeting",
+        "community-land-trust",
+        "energy-cooperative"
+      ],
+      "watchouts": [
+        "capture by local elites",
+        "bad investments",
+        "slow accumulation"
+      ]
+    },
+    {
+      "id": "anchor-procurement",
+      "label": "Anchor procurement compact",
+      "type": "policy",
+      "framework_areas": [
+        "wealth",
+        "labor",
+        "food",
+        "housing"
+      ],
+      "solves": [
+        "unstable_demand",
+        "local_wealth_leakage",
+        "coop_market_access"
+      ],
+      "needs": [
+        "anchor_institutions",
+        "procurement_policy",
+        "vendor_capacity",
+        "accountability"
+      ],
+      "pairs_well_with": [
+        "worker-cooperative",
+        "food-hub",
+        "repair-and-retrofit-coop",
+        "cooperative-back-office"
+      ],
+      "watchouts": [
+        "paper commitments without contracts",
+        "vendor capacity gap",
+        "political churn"
+      ]
+    },
+    {
+      "id": "participatory-budgeting",
+      "label": "Participatory budgeting",
+      "type": "governance",
+      "framework_areas": [
+        "democracy",
+        "wealth"
+      ],
+      "solves": [
+        "legitimacy_gap",
+        "misallocated_public_money",
+        "civic_disempowerment"
+      ],
+      "needs": [
+        "real_budget",
+        "facilitation",
+        "transparent_rules",
+        "implementation_capacity"
+      ],
+      "pairs_well_with": [
+        "community-wealth-fund",
+        "resilience-hub",
+        "digital-democracy-platform",
+        "neighborhood-assembly"
+      ],
+      "watchouts": [
+        "consultation theater",
+        "low participation",
+        "organized capture"
+      ]
+    },
+    {
+      "id": "resilience-hub",
+      "label": "Resilience hub",
+      "type": "place-based infrastructure",
+      "framework_areas": [
+        "health",
+        "food",
+        "energy",
+        "democracy"
+      ],
+      "solves": [
+        "disaster_vulnerability",
+        "social_isolation",
+        "service_fragmentation",
+        "heat_cold_risk"
+      ],
+      "needs": [
+        "trusted_site",
+        "local_operator",
+        "backup_power",
+        "supplies",
+        "communications"
+      ],
+      "pairs_well_with": [
+        "energy-cooperative",
+        "community-broadband-coop",
+        "mutual-aid-network",
+        "community-health-worker-network",
+        "food-hub"
+      ],
+      "watchouts": [
+        "volunteer burnout",
+        "visibility risk",
+        "mission creep"
+      ]
+    },
+    {
+      "id": "community-health-worker-network",
+      "label": "Community health worker network",
+      "type": "care",
+      "framework_areas": [
+        "health",
+        "labor"
+      ],
+      "solves": [
+        "preventable_illness",
+        "care_access",
+        "medical_mistrust",
+        "loneliness"
+      ],
+      "needs": [
+        "training",
+        "clinical_supervision",
+        "data_privacy",
+        "funding",
+        "referral_paths"
+      ],
+      "pairs_well_with": [
+        "resilience-hub",
+        "telehealth-platform",
+        "community-broadband-coop",
+        "food-prescription-program"
+      ],
+      "watchouts": [
+        "underpaid feminized labor",
+        "privacy",
+        "scope creep"
+      ]
+    },
+    {
+      "id": "food-hub",
+      "label": "Cooperative food hub / food sovereignty network",
+      "type": "infrastructure",
+      "framework_areas": [
+        "food",
+        "ecology",
+        "wealth"
+      ],
+      "solves": [
+        "food_insecurity",
+        "farmer_market_access",
+        "supply_fragility",
+        "nutrition_gap"
+      ],
+      "needs": [
+        "farm_network",
+        "cold_storage",
+        "logistics",
+        "buyer_commitments",
+        "food_safety"
+      ],
+      "pairs_well_with": [
+        "anchor-procurement",
+        "community-kitchen",
+        "land-access-program",
+        "worker-cooperative"
+      ],
+      "watchouts": [
+        "thin margins",
+        "logistics complexity",
+        "food safety compliance"
+      ]
+    },
+    {
+      "id": "tool-library",
+      "label": "Tool library / repair commons",
+      "type": "commons service",
+      "framework_areas": [
+        "housing",
+        "ecology",
+        "education"
+      ],
+      "solves": [
+        "high_repair_costs",
+        "waste",
+        "skill_gap",
+        "low_household_resilience"
+      ],
+      "needs": [
+        "inventory",
+        "space",
+        "maintenance",
+        "training",
+        "liability_policy"
+      ],
+      "pairs_well_with": [
+        "repair-and-retrofit-coop",
+        "maker-space",
+        "resilience-hub",
+        "workforce-training"
+      ],
+      "watchouts": [
+        "lost tools",
+        "insurance",
+        "uneven access"
+      ]
+    },
+    {
+      "id": "cooperative-back-office",
+      "label": "Shared cooperative back office",
+      "type": "platform",
+      "framework_areas": [
+        "cooperatives",
+        "digital",
+        "wealth"
+      ],
+      "solves": [
+        "admin_burden",
+        "compliance_gap",
+        "bookkeeping_failure",
+        "small_org_fragility"
+      ],
+      "needs": [
+        "software",
+        "bookkeeping",
+        "legal_templates",
+        "training",
+        "privacy"
+      ],
+      "pairs_well_with": [
+        "worker-cooperative",
+        "community-wealth-fund",
+        "anchor-procurement",
+        "public-option-platform"
+      ],
+      "watchouts": [
+        "platform capture",
+        "data privacy",
+        "one-size-fits-none"
+      ]
+    },
+    {
+      "id": "public-option-platform",
+      "label": "Public/cooperative digital platform",
+      "type": "platform",
+      "framework_areas": [
+        "digital",
+        "labor",
+        "wealth"
+      ],
+      "solves": [
+        "platform_rent_extraction",
+        "market_access",
+        "coordination_cost",
+        "data_capture"
+      ],
+      "needs": [
+        "software",
+        "governance",
+        "trust_and_safety",
+        "payments",
+        "support"
+      ],
+      "pairs_well_with": [
+        "worker-cooperative",
+        "cooperative-back-office",
+        "digital-equity-coalition",
+        "community-wealth-fund"
+      ],
+      "watchouts": [
+        "cold start",
+        "moderation",
+        "maintenance funding"
+      ]
+    },
+    {
+      "id": "data-governance-consent",
+      "label": "Data governance and consent infrastructure",
+      "type": "governance",
+      "framework_areas": [
+        "digital",
+        "democracy",
+        "safety"
+      ],
+      "solves": [
+        "surveillance_risk",
+        "extractive_visibility",
+        "data_capture",
+        "misclassification",
+        "community_consent_gap"
+      ],
+      "needs": [
+        "contestability_process",
+        "visibility_tiers",
+        "community_review",
+        "data_minimization",
+        "appeals"
+      ],
+      "pairs_well_with": [
+        "connector-directory",
+        "public-option-platform",
+        "digital-democracy-platform",
+        "indigenous-autonomy-infrastructure-shield"
+      ],
+      "context_preconditions": [
+        "Any mapped/tagged directory, civic OS, Indigenous/rural/mutual-aid data, or public asset map"
+      ],
+      "watchouts": [
+        "policy note without technical enforcement",
+        "public information can still be harmful",
+        "community consent is not one email from one person"
+      ]
+    },
+    {
+      "id": "tenant-union",
+      "label": "Tenant union / renter power organization",
+      "type": "power-building",
+      "framework_areas": [
+        "housing",
+        "democracy"
+      ],
+      "solves": [
+        "weak_tenant_power",
+        "eviction_pressure",
+        "rent_instability",
+        "landlord_retaliation",
+        "policy_inertia"
+      ],
+      "needs": [
+        "organizers",
+        "legal_support",
+        "anti_retaliation_strategy",
+        "member_base"
+      ],
+      "pairs_well_with": [
+        "community-land-trust",
+        "limited-equity-housing-coop",
+        "policy-campaign",
+        "legal-defense-fund"
+      ],
+      "context_preconditions": [
+        "Renters face displacement or landlord neglect; organizing is legally and physically safe enough to attempt"
+      ],
+      "watchouts": [
+        "retaliation risk",
+        "organizer burnout",
+        "wins can be absorbed into reform without ownership change"
+      ]
+    },
+    {
+      "id": "policy-campaign",
+      "label": "Policy campaign / regulatory unlock",
+      "type": "power-building",
+      "framework_areas": [
+        "democracy",
+        "housing",
+        "energy",
+        "digital",
+        "wealth"
+      ],
+      "solves": [
+        "zoning_barriers",
+        "procurement_barriers",
+        "rights_of_way",
+        "incumbent_capture",
+        "legal_infeasibility"
+      ],
+      "needs": [
+        "organizing_base",
+        "legal_analysis",
+        "public_narrative",
+        "champion_inside_institution",
+        "opposition_map"
+      ],
+      "pairs_well_with": [
+        "anchor-procurement",
+        "community-land-trust",
+        "community-broadband-coop",
+        "energy-cooperative",
+        "participatory-budgeting"
+      ],
+      "context_preconditions": [
+        "The desired circuit is blocked by law, procurement rules, utility regulation, licensing, or zoning"
+      ],
+      "watchouts": [
+        "policy win without implementation budget",
+        "elite capture",
+        "multi-year timeline"
+      ]
+    },
+    {
+      "id": "legal-defense-fund",
+      "label": "Legal defense and rights protection fund",
+      "type": "safety",
+      "framework_areas": [
+        "democracy",
+        "housing",
+        "land",
+        "labor"
+      ],
+      "solves": [
+        "retaliation_risk",
+        "state_or_corporate_pressure",
+        "eviction_pressure",
+        "criminalization_of_mutual_aid"
+      ],
+      "needs": [
+        "trusted_attorneys",
+        "rapid_response_protocol",
+        "funding",
+        "confidentiality"
+      ],
+      "pairs_well_with": [
+        "tenant-union",
+        "indigenous-autonomy-infrastructure-shield",
+        "mutual-aid-network",
+        "policy-campaign"
+      ],
+      "context_preconditions": [
+        "Circuit challenges landlords, employers, state agencies, extractive industries, or criminalized survival work"
+      ],
+      "watchouts": [
+        "legalism can displace organizing",
+        "confidentiality failures",
+        "cost spiral"
+      ]
+    },
+    {
+      "id": "solidarity-finance",
+      "label": "Solidarity finance / non-extractive patient capital",
+      "type": "finance",
+      "framework_areas": [
+        "wealth",
+        "cooperatives",
+        "housing",
+        "land"
+      ],
+      "solves": [
+        "capital_access",
+        "debt_extraction",
+        "grant_dependency",
+        "asset_acquisition_gap",
+        "class_filter"
+      ],
+      "needs": [
+        "patient_capital_pool",
+        "underwriting_for_commons",
+        "governance_rules",
+        "loss_reserve"
+      ],
+      "pairs_well_with": [
+        "community-land-trust",
+        "worker-cooperative",
+        "community-wealth-fund",
+        "food-hub",
+        "energy-cooperative"
+      ],
+      "context_preconditions": [
+        "Circuit needs upfront capital but should not be disciplined by venture returns or extractive debt"
+      ],
+      "watchouts": [
+        "soft money still has power",
+        "default risk",
+        "philanthropy can steer priorities"
+      ]
+    },
+    {
+      "id": "customary-land-stewardship",
+      "label": "Customary / communal land stewardship",
+      "type": "ownership",
+      "framework_areas": [
+        "land",
+        "democracy",
+        "ecology"
+      ],
+      "solves": [
+        "land_speculation",
+        "state_expropriation",
+        "cultural_erasure",
+        "ecological_degradation"
+      ],
+      "needs": [
+        "community_authority",
+        "customary_law_recognition",
+        "conflict_resolution",
+        "external_rights_protection"
+      ],
+      "pairs_well_with": [
+        "data-governance-consent",
+        "legal-defense-fund",
+        "indigenous-autonomy-infrastructure-shield",
+        "food-hub"
+      ],
+      "context_preconditions": [
+        "Land is governed by customary, communal, Indigenous, or non-market tenure; CLT framing may be wrong or offensive"
+      ],
+      "watchouts": [
+        "outsider misclassification",
+        "internal exclusion can be hidden by tradition language",
+        "state recognition may be partial or hostile"
+      ]
+    },
+    {
+      "id": "informal-care-mutual-aid",
+      "label": "Informal care and mutual-aid mesh",
+      "type": "care",
+      "framework_areas": [
+        "health",
+        "care",
+        "democracy"
+      ],
+      "solves": [
+        "care_access",
+        "loneliness",
+        "service_fragmentation",
+        "survival_gap",
+        "trust_gap"
+      ],
+      "needs": [
+        "trust",
+        "reciprocity_norms",
+        "burnout_support",
+        "privacy_boundaries",
+        "resource_backstop"
+      ],
+      "pairs_well_with": [
+        "community-health-worker-network",
+        "resilience-hub",
+        "legal-defense-fund",
+        "data-governance-consent"
+      ],
+      "context_preconditions": [
+        "Care already happens through informal, relational, family, disability, neighbor, migrant, or religious networks"
+      ],
+      "watchouts": [
+        "formalization can kill trust",
+        "unpaid feminized labor exploitation",
+        "visibility can endanger members"
+      ]
+    }
+  ]
+}

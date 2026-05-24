@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-17T03:28:35.677035+00:00",
+  "apply": false,
+  "countries_attempted": 1,
+  "total_candidates": 0,
+  "total_inserted": 0,
+  "by_country": [
+    {
+      "country_code": "AD",
+      "country_name": "AD",
+      "existing_count": 0,
+      "raw_candidates": 0,
+      "unique_new": 0,
+      "inserted": 0,
+      "would_insert": 0
+    }
+  ]
+}

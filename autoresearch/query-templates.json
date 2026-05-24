@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Reusable search-query templates for the discovery loop. The autoresearch layer uses these to evaluate which strategies actually surface eval cases over time. Variables are substituted in {curly_braces}. target_eval_categories are matched against eval-cases.json:cases[].category to attribute recall.",
+  "strategies": [
+    {
+      "id": "known-org-recovery",
+      "label": "Known-org recovery",
+      "intent": "Recover specific known-missing organisations by name + connector context, in their native language when applicable.",
+      "templates": [
+        "{org_name} official site about partners",
+        "{org_name} {country_native_name} red federación coalición",
+        "{org_name} member organisations directory",
+        "site:{seed_domain} {org_name}"
+      ],
+      "variables": [
+        "org_name",
+        "country_native_name",
+        "seed_domain"
+      ],
+      "target_eval_categories": [
+        "indigenous-autonomy",
+        "digital-equity",
+        "community-networks",
+        "food-cooperatives"
+      ],
+      "risk_notes": "Cheap and high-precision when org_name is unambiguous. Risk: drowns in news/blog noise for famous movements (e.g. Zapatistas) - prefer pairing with a connector term."
+    },
+    {
+      "id": "low-country-repair",
+      "label": "Low-country repair",
+      "intent": "Add coverage to under-represented countries by combining country code with native-language commons vocabulary.",
+      "templates": [
+        "{country_native_name} cooperativa solidaria red directorio",
+        "{country_native_name} community network indigenous federation map",
+        "{country_native_name} mutual aid ecosystem members",
+        "{country_code} solidarity economy directory"
+      ],
+      "variables": [
+        "country_native_name",
+        "country_code"
+      ],
+      "target_eval_categories": [
+        "indigenous-autonomy",
+        "community-networks",
+        "food-cooperatives",
+        "connector"
+      ],
+      "risk_notes": "Quality depends on translating commons vocabulary into the local language. Pure {country_code} queries return weak results; pair with native_name + a connector noun."
+    },
+    {
+      "id": "connector-discovery",
+      "label": "Connector discovery",
+      "intent": "Find federations, coalitions, alliance maps, and member directories that themselves point at many member orgs.",
+      "templates": [
+        "{topic} federation members directory site list",
+        "{topic} coalition partners ecosystem map",
+        "{topic} alliance \"member organisations\" OR \"member organizations\"",
+        "{topic} hub directory community map"
+      ],
+      "variables": [
+        "topic"
+      ],
+      "target_eval_categories": [
+        "connector",
+        "digital-equity",
+        "community-networks"
+      ],
+      "risk_notes": "Highest leverage per query (one hit -> many candidates). Risk: marketing-coalition spam. The classifier in source-discovery-loop.js downgrades unless 'official|members|directory' appears."
+    },
+    {
+      "id": "informal-hybrid-movement",
+      "label": "Informal / hybrid movement discovery",
+      "intent": "Reach indigenous, autonomous, and informally-organised movements that NGO ontologies miss. Avoid forcing them into 501c3 framing.",
+      "templates": [
+        "{region} indigenous autonomy commons assembly council",
+        "{region} autonomous movement caracoles juntas territory",
+        "{region} comunalidad asamblea pueblos originarios",
+        "{region} cooperative federation without legal incorporation"
+      ],
+      "variables": [
+        "region"
+      ],
+      "target_eval_categories": [
+        "indigenous-autonomy",
+        "community-networks"
+      ],
+      "risk_notes": "Cultural sensitivity matters. Output requires human review before any DB promotion - many of these movements explicitly resist directory-style enumeration."
+    },
+    {
+      "id": "digital-equity-civic-tech",
+      "label": "Digital equity / civic-tech discovery",
+      "intent": "Find local and regional digital-equity coalitions, civic-tech hubs, and broadband-justice networks.",
+      "templates": [
+        "{region} digital equity coalition members organizations",
+        "{region} civic tech network partners",
+        "{region} broadband equity community access map",
+        "{region} digital inclusion alliance directory"
+      ],
+      "variables": [
+        "region"
+      ],
+      "target_eval_categories": [
+        "digital-equity",
+        "connector"
+      ],
+      "risk_notes": "US-heavy bias unless region is non-anglophone. Pair with low-country-repair for non-US digital-equity coverage."
+    },
+    {
+      "id": "rural-offgrid-resilience",
+      "label": "Rural / off-grid resilience discovery",
+      "intent": "Find rural, remote, off-grid, low-infrastructure, and land-based commons projects whose best models are often hidden from formal NGO datasets.",
+      "templates": [
+        "rural cooperative network members directory",
+        "off grid community resilience project partners",
+        "remote village solar cooperative microgrid members",
+        "community broadband cooperative rural directory",
+        "indigenous community energy cooperative network",
+        "appropriate technology rural federation members",
+        "permaculture village network directory",
+        "rural mutual aid disaster recovery network",
+        "food sovereignty rural coalition members",
+        "rural maker repair collective community workshop"
+      ],
+      "variables": [],
+      "target_eval_categories": [
+        "rural-offgrid-resilience",
+        "community-networks",
+        "food-cooperatives",
+        "connector"
+      ],
+      "risk_notes": "High model value but higher visibility risk. Public-presence only; human review before mapping or promotion, especially for Indigenous, land-defense, migrant, or mutual-aid groups."
+    }
+  ]
+}

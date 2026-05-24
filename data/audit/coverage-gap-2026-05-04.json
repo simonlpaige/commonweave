@@ -1,0 +1,896 @@
+{
+  "generated_at": "2026-05-04T23:30:06.813Z",
+  "database": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "totals": {
+    "organizations": 149507,
+    "candidates": 2,
+    "countries": 158,
+    "low_country_count": 18,
+    "source_registry_entries": 23
+  },
+  "low_countries": [
+    {
+      "country_code": "AE",
+      "country": "AE",
+      "count": 1
+    },
+    {
+      "country_code": "AF",
+      "country": "AF",
+      "count": 1
+    },
+    {
+      "country_code": "BN",
+      "country": "BN",
+      "count": 1
+    },
+    {
+      "country_code": "DJ",
+      "country": "DJ",
+      "count": 1
+    },
+    {
+      "country_code": "ER",
+      "country": "ER",
+      "count": 1
+    },
+    {
+      "country_code": "GA",
+      "country": "GA",
+      "count": 1
+    },
+    {
+      "country_code": "GE",
+      "country": "GE",
+      "count": 1
+    },
+    {
+      "country_code": "IQ",
+      "country": "IQ",
+      "count": 1
+    },
+    {
+      "country_code": "KW",
+      "country": "KW",
+      "count": 1
+    },
+    {
+      "country_code": "LA",
+      "country": "LA",
+      "count": 1
+    },
+    {
+      "country_code": "ME",
+      "country": "ME",
+      "count": 1
+    },
+    {
+      "country_code": "QA",
+      "country": "QA",
+      "count": 1
+    },
+    {
+      "country_code": "SA",
+      "country": "SA",
+      "count": 1
+    },
+    {
+      "country_code": "SD",
+      "country": "SD",
+      "count": 1
+    },
+    {
+      "country_code": "SY",
+      "country": "SY",
+      "count": 1
+    },
+    {
+      "country_code": "TJ",
+      "country": "TJ",
+      "count": 1
+    },
+    {
+      "country_code": "UK",
+      "country": "UK",
+      "count": 1
+    },
+    {
+      "country_code": "UZ",
+      "country": "UZ",
+      "count": 1
+    }
+  ],
+  "us_states_low_first": [
+    {
+      "state_province": "AA",
+      "count": 1
+    },
+    {
+      "state_province": "AMATLAN DE QUETZACOATL",
+      "count": 1
+    },
+    {
+      "state_province": "AS",
+      "count": 1
+    },
+    {
+      "state_province": "BAS",
+      "count": 1
+    },
+    {
+      "state_province": "BERNE",
+      "count": 1
+    },
+    {
+      "state_province": "BIR",
+      "count": 1
+    },
+    {
+      "state_province": "BST",
+      "count": 1
+    },
+    {
+      "state_province": "CAITHNESS",
+      "count": 1
+    },
+    {
+      "state_province": "CAM",
+      "count": 1
+    },
+    {
+      "state_province": "CEREDIGION",
+      "count": 1
+    },
+    {
+      "state_province": "CHESHIRE EAST",
+      "count": 1
+    },
+    {
+      "state_province": "COV",
+      "count": 1
+    },
+    {
+      "state_province": "CRF",
+      "count": 1
+    },
+    {
+      "state_province": "CT14 7DD",
+      "count": 1
+    },
+    {
+      "state_province": "DUMFRIES AND GALLOWAY",
+      "count": 1
+    },
+    {
+      "state_province": "DUMFRIESSHIRE",
+      "count": 1
+    },
+    {
+      "state_province": "EAST AFRICA",
+      "count": 1
+    },
+    {
+      "state_province": "ENGLAND",
+      "count": 1
+    },
+    {
+      "state_province": "ESS",
+      "count": 1
+    },
+    {
+      "state_province": "ESSEX",
+      "count": 1
+    },
+    {
+      "state_province": "ESX",
+      "count": 1
+    },
+    {
+      "state_province": "EX17 1DS",
+      "count": 1
+    },
+    {
+      "state_province": "FIFE",
+      "count": 1
+    },
+    {
+      "state_province": "FLN",
+      "count": 1
+    },
+    {
+      "state_province": "GLASGOW",
+      "count": 1
+    },
+    {
+      "state_province": "GLOS",
+      "count": 1
+    },
+    {
+      "state_province": "GREATER LONDON",
+      "count": 1
+    },
+    {
+      "state_province": "GREATER MANCHESTER",
+      "count": 1
+    },
+    {
+      "state_province": "GU",
+      "count": 1
+    },
+    {
+      "state_province": "GUAIRA'",
+      "count": 1
+    },
+    {
+      "state_province": "HLD",
+      "count": 1
+    },
+    {
+      "state_province": "HRT",
+      "count": 1
+    },
+    {
+      "state_province": "ISLE OF WIGHT",
+      "count": 1
+    },
+    {
+      "state_province": "ISLES OF SCILLY",
+      "count": 1
+    },
+    {
+      "state_province": "JSY",
+      "count": 1
+    },
+    {
+      "state_province": "KA",
+      "count": 1
+    },
+    {
+      "state_province": "KANAGAWA-KEN",
+      "count": 1
+    },
+    {
+      "state_province": "KIGOMA",
+      "count": 1
+    },
+    {
+      "state_province": "LANCASHIRE",
+      "count": 1
+    },
+    {
+      "state_province": "LANCS",
+      "count": 1
+    },
+    {
+      "state_province": "LEICESTERSHIRE",
+      "count": 1
+    },
+    {
+      "state_province": "LIN",
+      "count": 1
+    },
+    {
+      "state_province": "LINCOLNSHIRE",
+      "count": 1
+    },
+    {
+      "state_province": "LIVERPOOL CITY REGION",
+      "count": 1
+    },
+    {
+      "state_province": "MON",
+      "count": 1
+    },
+    {
+      "state_province": "Missouri",
+      "count": 1
+    },
+    {
+      "state_province": "NBL",
+      "count": 1
+    },
+    {
+      "state_province": "NFK",
+      "count": 1
+    },
+    {
+      "state_province": "NONE",
+      "count": 1
+    },
+    {
+      "state_province": "NORTH SOMERSET",
+      "count": 1
+    },
+    {
+      "state_province": "NORTH STAFFS",
+      "count": 1
+    },
+    {
+      "state_province": "NORTH YORKSHIRE",
+      "count": 1
+    },
+    {
+      "state_province": "NSM",
+      "count": 1
+    },
+    {
+      "state_province": "OXON",
+      "count": 1
+    },
+    {
+      "state_province": "OXON.",
+      "count": 1
+    },
+    {
+      "state_province": "PEM",
+      "count": 1
+    },
+    {
+      "state_province": "PEMBS",
+      "count": 1
+    },
+    {
+      "state_province": "PLEASE SELECT A REGION, STATE OR PROVINCE.",
+      "count": 1
+    },
+    {
+      "state_province": "PLEASE SELECT A STATE",
+      "count": 1
+    },
+    {
+      "state_province": "POWYS",
+      "count": 1
+    },
+    {
+      "state_province": "RH12",
+      "count": 1
+    },
+    {
+      "state_province": "SCB",
+      "count": 1
+    },
+    {
+      "state_province": "SGC",
+      "count": 1
+    },
+    {
+      "state_province": "SOUTH YORKSHIRE",
+      "count": 1
+    },
+    {
+      "state_province": "SUFFOLK",
+      "count": 1
+    },
+    {
+      "state_province": "TOTNES, SOUTH HAMS",
+      "count": 1
+    },
+    {
+      "state_province": "TYNE AND WEAR",
+      "count": 1
+    },
+    {
+      "state_province": "VOJ",
+      "count": 1
+    },
+    {
+      "state_province": "WAR",
+      "count": 1
+    },
+    {
+      "state_province": "WIL",
+      "count": 1
+    },
+    {
+      "state_province": "WILTS",
+      "count": 1
+    },
+    {
+      "state_province": "WNM",
+      "count": 1
+    },
+    {
+      "state_province": "WOR",
+      "count": 1
+    },
+    {
+      "state_province": "WSX",
+      "count": 1
+    },
+    {
+      "state_province": "BERKSHIRE",
+      "count": 2
+    },
+    {
+      "state_province": "BUCKINGHAMSHIRE",
+      "count": 2
+    },
+    {
+      "state_province": "CHS",
+      "count": 2
+    },
+    {
+      "state_province": "CMA",
+      "count": 2
+    },
+    {
+      "state_province": "CON",
+      "count": 2
+    },
+    {
+      "state_province": "FM",
+      "count": 2
+    },
+    {
+      "state_province": "GLOUCESTERSHIRE",
+      "count": 2
+    },
+    {
+      "state_province": "GLS",
+      "count": 2
+    },
+    {
+      "state_province": "HERTS",
+      "count": 2
+    },
+    {
+      "state_province": "KENT",
+      "count": 2
+    },
+    {
+      "state_province": "LND",
+      "count": 2
+    },
+    {
+      "state_province": "LONDON",
+      "count": 2
+    },
+    {
+      "state_province": "MERSEYSIDE",
+      "count": 2
+    },
+    {
+      "state_province": "NTH",
+      "count": 2
+    },
+    {
+      "state_province": "SFK",
+      "count": 2
+    },
+    {
+      "state_province": "SHROPSHIRE",
+      "count": 2
+    },
+    {
+      "state_province": "SURREY",
+      "count": 2
+    },
+    {
+      "state_province": "VI",
+      "count": 2
+    },
+    {
+      "state_province": "WEST SUSSEX",
+      "count": 2
+    },
+    {
+      "state_province": "WILTSHIRE",
+      "count": 2
+    },
+    {
+      "state_province": "WORCESTERSHIRE",
+      "count": 2
+    },
+    {
+      "state_province": "BKM",
+      "count": 3
+    },
+    {
+      "state_province": "CUMBRIA",
+      "count": 3
+    },
+    {
+      "state_province": "DBY",
+      "count": 3
+    },
+    {
+      "state_province": "DOR",
+      "count": 3
+    },
+    {
+      "state_province": "LEC",
+      "count": 3
+    },
+    {
+      "state_province": "OXF",
+      "count": 3
+    },
+    {
+      "state_province": "OXFORDSHIRE",
+      "count": 3
+    },
+    {
+      "state_province": "SOMERSET",
+      "count": 3
+    },
+    {
+      "state_province": "SRY",
+      "count": 3
+    },
+    {
+      "state_province": "WEST YORKSHIRE",
+      "count": 3
+    },
+    {
+      "state_province": "DERBYSHIRE",
+      "count": 4
+    },
+    {
+      "state_province": "DEV",
+      "count": 4
+    },
+    {
+      "state_province": "EAST SUSSEX",
+      "count": 4
+    },
+    {
+      "state_province": "SOM",
+      "count": 4
+    },
+    {
+      "state_province": "CORNWALL",
+      "count": 5
+    },
+    {
+      "state_province": "DEVON",
+      "count": 5
+    },
+    {
+      "state_province": "DORSET",
+      "count": 5
+    },
+    {
+      "state_province": "CHESHIRE",
+      "count": 6
+    },
+    {
+      "state_province": "HAMPSHIRE",
+      "count": 6
+    },
+    {
+      "state_province": "PR",
+      "count": 17
+    },
+    {
+      "state_province": "AP",
+      "count": 30
+    },
+    {
+      "state_province": "SD",
+      "count": 34
+    },
+    {
+      "state_province": "AE",
+      "count": 38
+    },
+    {
+      "state_province": "MP",
+      "count": 42
+    },
+    {
+      "state_province": "WY",
+      "count": 43
+    },
+    {
+      "state_province": "DE",
+      "count": 50
+    },
+    {
+      "state_province": "RI",
+      "count": 60
+    },
+    {
+      "state_province": "ND",
+      "count": 62
+    },
+    {
+      "state_province": "AK",
+      "count": 65
+    },
+    {
+      "state_province": "NE",
+      "count": 70
+    },
+    {
+      "state_province": "HI",
+      "count": 79
+    },
+    {
+      "state_province": "MS",
+      "count": 80
+    },
+    {
+      "state_province": "NV",
+      "count": 83
+    },
+    {
+      "state_province": "WV",
+      "count": 84
+    },
+    {
+      "state_province": "NH",
+      "count": 87
+    },
+    {
+      "state_province": "AR",
+      "count": 92
+    },
+    {
+      "state_province": "ID",
+      "count": 93
+    },
+    {
+      "state_province": "UT",
+      "count": 99
+    },
+    {
+      "state_province": "KS",
+      "count": 109
+    },
+    {
+      "state_province": "LA",
+      "count": 109
+    },
+    {
+      "state_province": "NM",
+      "count": 109
+    },
+    {
+      "state_province": "MT",
+      "count": 125
+    },
+    {
+      "state_province": "CT",
+      "count": 128
+    },
+    {
+      "state_province": "AL",
+      "count": 129
+    },
+    {
+      "state_province": "KY",
+      "count": 130
+    },
+    {
+      "state_province": "DC",
+      "count": 132
+    },
+    {
+      "state_province": "SC",
+      "count": 132
+    },
+    {
+      "state_province": "ME",
+      "count": 152
+    },
+    {
+      "state_province": "VT",
+      "count": 155
+    },
+    {
+      "state_province": "IA",
+      "count": 158
+    },
+    {
+      "state_province": "TN",
+      "count": 185
+    },
+    {
+      "state_province": "AZ",
+      "count": 206
+    },
+    {
+      "state_province": "MO",
+      "count": 229
+    },
+    {
+      "state_province": "IN",
+      "count": 247
+    },
+    {
+      "state_province": "NJ",
+      "count": 254
+    },
+    {
+      "state_province": "CO",
+      "count": 258
+    },
+    {
+      "state_province": "OR",
+      "count": 258
+    },
+    {
+      "state_province": "MD",
+      "count": 261
+    },
+    {
+      "state_province": "GA",
+      "count": 271
+    },
+    {
+      "state_province": "MN",
+      "count": 302
+    },
+    {
+      "state_province": "VA",
+      "count": 306
+    },
+    {
+      "state_province": "WI",
+      "count": 311
+    },
+    {
+      "state_province": "OH",
+      "count": 335
+    },
+    {
+      "state_province": "OK",
+      "count": 359
+    },
+    {
+      "state_province": "NC",
+      "count": 365
+    },
+    {
+      "state_province": "WA",
+      "count": 381
+    },
+    {
+      "state_province": "MI",
+      "count": 394
+    },
+    {
+      "state_province": "PA",
+      "count": 418
+    },
+    {
+      "state_province": "MA",
+      "count": 440
+    },
+    {
+      "state_province": "IL",
+      "count": 462
+    },
+    {
+      "state_province": "FL",
+      "count": 521
+    },
+    {
+      "state_province": "TX",
+      "count": 567
+    },
+    {
+      "state_province": "NY",
+      "count": 757
+    },
+    {
+      "state_province": "CA",
+      "count": 1306
+    },
+    {
+      "state_province": "",
+      "count": 2372
+    }
+  ],
+  "framework_counts": [
+    {
+      "framework_area": null,
+      "count": 120083
+    },
+    {
+      "framework_area": "democracy",
+      "count": 8698
+    },
+    {
+      "framework_area": "healthcare",
+      "count": 6072
+    },
+    {
+      "framework_area": "education",
+      "count": 3867
+    },
+    {
+      "framework_area": "food",
+      "count": 3518
+    },
+    {
+      "framework_area": "housing_land",
+      "count": 2642
+    },
+    {
+      "framework_area": "ecology",
+      "count": 2274
+    },
+    {
+      "framework_area": "cooperatives",
+      "count": 1264
+    },
+    {
+      "framework_area": "conflict",
+      "count": 885
+    },
+    {
+      "framework_area": "recreation_arts",
+      "count": 127
+    },
+    {
+      "framework_area": "energy_digital",
+      "count": 75
+    },
+    {
+      "framework_area": "democratic sovereignty",
+      "count": 1
+    },
+    {
+      "framework_area": "participation",
+      "count": 1
+    }
+  ],
+  "known_missing_checks": {
+    "zapatistas_ezln": [
+      {
+        "id": "candidate-550411932b3299a9",
+        "name": "EZLN / Zapatistas",
+        "country_code": "MX",
+        "state_province": "Chiapas",
+        "city": "",
+        "website": "https://enlacezapatista.ezln.org.mx/",
+        "status": "candidate",
+        "legibility": "informal"
+      }
+    ],
+    "kansas_city_digital_drive": [
+      {
+        "id": "candidate-4bca61f06dc70f08",
+        "name": "Kansas City Digital Drive",
+        "country_code": "US",
+        "state_province": "Missouri",
+        "city": "Kansas City",
+        "website": "https://www.kcdigitaldrive.org/",
+        "status": "candidate",
+        "legibility": "hybrid"
+      }
+    ]
+  },
+  "source_registry_summary": {
+    "status": {
+      "seeded": 2,
+      "lead": 21
+    },
+    "category": {
+      "digital equity / civic tech / community infrastructure": 1,
+      "digital equity coalition": 1,
+      "regional planning / digital inclusion": 1,
+      "civic tech": 1,
+      "Indigenous autonomy / mutual aid / democratic sovereignty": 1,
+      "Indigenous governance network": 1,
+      "community networks / telecom commons": 1,
+      "solidarity economy network": 1,
+      "platform cooperatives": 1,
+      "cooperative federations": 1,
+      "food commons / platform cooperative infrastructure": 1,
+      "local resilience / transition towns": 1,
+      "community networks / internet commons": 1,
+      "structured entity discovery": 1,
+      "rural electric cooperatives / energy commons": 1,
+      "community broadband / local infrastructure commons": 1,
+      "community solar / energy democracy": 1,
+      "land trusts / land commons": 1,
+      "ecovillages / resilience settlements": 1,
+      "permaculture / rural resilience": 1,
+      "disaster mutual aid / resilience hubs": 1,
+      "food sovereignty / peasant movements": 1,
+      "open agriculture infrastructure / farm commons": 1
+    }
+  }
+}

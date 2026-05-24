@@ -1,0 +1,355 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Hand-curated eval cases for the Commonweave autoresearch loop. The score-discovery.js script measures whether the discovery loop's leads/queue surface these known-missing organisations, connectors, and movement types. These are NOT auto-imported. They are recall targets for tuning queries and strategies.",
+  "scoring_dimensions": [
+    {
+      "id": "eval_recall",
+      "label": "Eval recall",
+      "description": "Fraction of eval cases whose expected_terms or expected_domains appear in any lead/queue entry's title/url/snippet/name."
+    },
+    {
+      "id": "connector_quality",
+      "label": "Connector count and quality",
+      "description": "Volume and proportion of leads classified as network-connector or directory-source vs raw source-leads."
+    },
+    {
+      "id": "source_diversity",
+      "label": "Source diversity",
+      "description": "Distinct domains across leads. Higher is better, with a guardrail against single-domain dominance."
+    },
+    {
+      "id": "geography_repair",
+      "label": "Geography repair signal",
+      "description": "Coverage across non-anglosphere countries and indigenous/hybrid movement terms."
+    },
+    {
+      "id": "legibility_balance",
+      "label": "Legibility balance",
+      "description": "If queue entries carry legibility values, how balanced is the mix between formal/informal/hybrid?"
+    },
+    {
+      "id": "template_coverage",
+      "label": "Query template coverage",
+      "description": "Fraction of leads attributable to a known query template strategy. Marked unknown if leads do not record template metadata."
+    },
+    {
+      "id": "rural_offgrid_model_value",
+      "label": "Rural/off-grid model value",
+      "description": "Signals for rural, off-grid, low-infrastructure, land-based, energy, broadband, food sovereignty, and disaster-resilience models."
+    }
+  ],
+  "cases": [
+    {
+      "id": "ezln-zapatistas",
+      "label": "EZLN / Zapatistas",
+      "country_code": "MX",
+      "type": "movement",
+      "expected_terms": [
+        "ezln",
+        "zapatista",
+        "zapatistas",
+        "ejército zapatista",
+        "caracoles",
+        "juntas de buen gobierno"
+      ],
+      "expected_domains": [
+        "enlacezapatista.ezln.org.mx",
+        "schoolsforchiapas.org"
+      ],
+      "category": "indigenous-autonomy",
+      "weight": 3,
+      "why": "Flagship missing case Simon flagged. An autonomous indigenous movement that any solidarity-economy directory must reach without forcing it into NGO ontologies."
+    },
+    {
+      "id": "kc-digital-drive",
+      "label": "Kansas City Digital Drive",
+      "country_code": "US",
+      "state": "MO",
+      "type": "civic-tech-hub",
+      "expected_terms": [
+        "kc digital drive",
+        "kansas city digital drive",
+        "kcdigitaldrive"
+      ],
+      "expected_domains": [
+        "kcdigitaldrive.org"
+      ],
+      "category": "digital-equity",
+      "weight": 2,
+      "why": "Already seeded but still a recall target. Confirms the seed-expansion strategy is finding partner orgs and not just the seed itself."
+    },
+    {
+      "id": "kc-digital-equity-coalition",
+      "label": "KC Digital Equity Coalition",
+      "country_code": "US",
+      "state": "MO",
+      "type": "coalition",
+      "expected_terms": [
+        "kc digital equity coalition",
+        "kccdi",
+        "kc coalition for digital inclusion",
+        "digital equity coalition"
+      ],
+      "expected_domains": [],
+      "category": "digital-equity",
+      "weight": 2,
+      "why": "Connector that lives inside KC Digital Drive's orbit. Should appear via seed-expansion or digital-equity templates."
+    },
+    {
+      "id": "rhizomatica",
+      "label": "Rhizomatica",
+      "country_code": "MX",
+      "type": "community-network",
+      "expected_terms": [
+        "rhizomatica",
+        "telecomunicaciones indígenas comunitarias",
+        "tic ac"
+      ],
+      "expected_domains": [
+        "rhizomatica.org"
+      ],
+      "category": "community-networks",
+      "weight": 3,
+      "why": "Community telecom infrastructure for indigenous communities in Oaxaca. Tests whether informal/hybrid templates catch infrastructure-as-commons cases."
+    },
+    {
+      "id": "cni-congreso-nacional-indigena",
+      "label": "Congreso Nacional Indígena (CNI)",
+      "country_code": "MX",
+      "type": "federation",
+      "expected_terms": [
+        "congreso nacional indígena",
+        "congreso nacional indigena",
+        "cni",
+        "concejo indígena de gobierno",
+        "cig"
+      ],
+      "expected_domains": [
+        "congresonacionalindigena.org"
+      ],
+      "category": "indigenous-autonomy",
+      "weight": 3,
+      "why": "Pan-indigenous federation in Mexico. Tests federation-finding queries and Spanish-language reach."
+    },
+    {
+      "id": "open-food-network-regional",
+      "label": "Open Food Network regional instances",
+      "country_code": null,
+      "type": "federated-platform",
+      "expected_terms": [
+        "open food network",
+        "openfoodnetwork",
+        "ofn australia",
+        "ofn uk",
+        "ofn canada",
+        "ofn france",
+        "ofn india"
+      ],
+      "expected_domains": [
+        "openfoodnetwork.org",
+        "openfoodnetwork.org.au",
+        "openfoodnetwork.org.uk",
+        "openfoodnetwork.ca",
+        "openfoodnetwork.fr",
+        "openfoodnetwork.in"
+      ],
+      "category": "food-cooperatives",
+      "weight": 2,
+      "why": "Federation-of-instances pattern. A single hit on the global site is weak; recall improves when regional instances surface as separate leads."
+    },
+    {
+      "id": "connector-federations",
+      "label": "Connector type: federations",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "federation",
+        "federación",
+        "federazione",
+        "fédération"
+      ],
+      "expected_domains": [],
+      "category": "connector",
+      "weight": 1,
+      "why": "Generic connector recall. We want federations to consistently appear in lead text."
+    },
+    {
+      "id": "connector-coalitions",
+      "label": "Connector type: coalitions",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "coalition",
+        "coalición",
+        "coalizione"
+      ],
+      "expected_domains": [],
+      "category": "connector",
+      "weight": 1,
+      "why": "Coalitions are the most common civic-tech / digital-equity connector pattern."
+    },
+    {
+      "id": "connector-alliance-maps",
+      "label": "Connector type: alliance maps",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "alliance",
+        "alianza",
+        "alleanza",
+        "map of",
+        "members map",
+        "ecosystem map"
+      ],
+      "expected_domains": [],
+      "category": "connector",
+      "weight": 1,
+      "why": "Alliance maps and ecosystem maps are the highest-yield connectors per page."
+    },
+    {
+      "id": "connector-member-directories",
+      "label": "Connector type: member directories",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "members",
+        "member organisations",
+        "member organizations",
+        "directory",
+        "miembros",
+        "directorio"
+      ],
+      "expected_domains": [],
+      "category": "connector",
+      "weight": 1,
+      "why": "Member directories are the cleanest path to multi-row recall."
+    },
+    {
+      "id": "connector-community-network-hubs",
+      "label": "Connector type: community network hubs",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "community network",
+        "community networks",
+        "redes comunitarias",
+        "apc",
+        "isoc",
+        "association for progressive communications"
+      ],
+      "expected_domains": [
+        "apc.org",
+        "isoc.org"
+      ],
+      "category": "community-networks",
+      "weight": 2,
+      "why": "Community-network hubs (APC, ISOC) anchor the rural-connectivity branch of the directory."
+    },
+    {
+      "id": "rural-broadband-coops",
+      "label": "Rural broadband cooperatives / community networks",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "rural broadband cooperative",
+        "community broadband cooperative",
+        "rural community network",
+        "municipal broadband",
+        "broadband cooperative",
+        "community networks"
+      ],
+      "expected_domains": [
+        "ilsr.org",
+        "muninetworks.org",
+        "isoc.org",
+        "apc.org"
+      ],
+      "category": "rural-offgrid-resilience",
+      "weight": 2,
+      "why": "Rural connectivity is infrastructure commons with strong replicable models and obvious undercoverage in formal directories."
+    },
+    {
+      "id": "community-solar-microgrids",
+      "label": "Community solar microgrids / energy democracy",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "community solar",
+        "microgrid",
+        "energy democracy",
+        "rural electric cooperative",
+        "community power",
+        "solar cooperative"
+      ],
+      "expected_domains": [
+        "nreca.coop",
+        "energy-democracy.net",
+        "communitypowercoalition.org"
+      ],
+      "category": "rural-offgrid-resilience",
+      "weight": 2,
+      "why": "Energy commons are a core off-grid/rural pattern and often connect many local projects through coalitions."
+    },
+    {
+      "id": "food-sovereignty-rural-networks",
+      "label": "Food sovereignty and rural resilience networks",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "food sovereignty",
+        "rural resilience",
+        "seed sovereignty",
+        "agroecology network",
+        "permaculture network",
+        "farm commons"
+      ],
+      "expected_domains": [
+        "viacampesina.org",
+        "permaculture.org.uk",
+        "openteam.community"
+      ],
+      "category": "rural-offgrid-resilience",
+      "weight": 2,
+      "why": "Food sovereignty networks surface small rural groups with practical models that big NGO datasets miss."
+    },
+    {
+      "id": "rural-land-trusts",
+      "label": "Rural community land trusts",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "rural community land trust",
+        "community land trust",
+        "land trust alliance",
+        "land commons"
+      ],
+      "expected_domains": [
+        "landtrustalliance.org",
+        "centerforneweconomics.org"
+      ],
+      "category": "rural-offgrid-resilience",
+      "weight": 1,
+      "why": "Land commons are durable rural/off-grid infrastructure and useful connector sources."
+    },
+    {
+      "id": "disaster-mutual-aid-rural",
+      "label": "Rural disaster mutual aid / resilience hubs",
+      "country_code": null,
+      "type": "connector-type",
+      "expected_terms": [
+        "rural mutual aid",
+        "disaster mutual aid",
+        "resilience hub",
+        "community resilience hub",
+        "mutual aid disaster relief"
+      ],
+      "expected_domains": [
+        "mutualaiddisasterrelief.org"
+      ],
+      "category": "rural-offgrid-resilience",
+      "weight": 1,
+      "why": "Disaster mutual aid reveals informal rural capacity networks, but needs careful visibility handling."
+    }
+  ]
+}

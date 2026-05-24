@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-05-09T17:00:12.387Z",
+  "dry_run": true,
+  "skip_wikidata": true,
+  "targets": [
+    {
+      "cc": "AF",
+      "country": "AF",
+      "count": 1
+    },
+    {
+      "cc": "BN",
+      "country": "BN",
+      "count": 1
+    },
+    {
+      "cc": "DJ",
+      "country": "DJ",
+      "count": 1
+    },
+    {
+      "cc": "ER",
+      "country": "ER",
+      "count": 1
+    },
+    {
+      "cc": "GA",
+      "country": "GA",
+      "count": 1
+    },
+    {
+      "cc": "GE",
+      "country": "GE",
+      "count": 1
+    },
+    {
+      "cc": "IQ",
+      "country": "IQ",
+      "count": 1
+    },
+    {
+      "cc": "KW",
+      "country": "KW",
+      "count": 1
+    },
+    {
+      "cc": "LA",
+      "country": "LA",
+      "count": 1
+    },
+    {
+      "cc": "QA",
+      "country": "QA",
+      "count": 1
+    },
+    {
+      "cc": "SD",
+      "country": "SD",
+      "count": 1
+    },
+    {
+      "cc": "SY",
+      "country": "SY",
+      "count": 1
+    }
+  ],
+  "maxCountries": 12,
+  "maxExisting": 3,
+  "web_review_tasks_added": 0,
+  "queue_length": 435
+}

@@ -1,0 +1,24 @@
+{
+  "dry_run": false,
+  "explicitOnly": false,
+  "promoteDiscovered": true,
+  "minQuality": 115,
+  "limit": 1,
+  "considered": 347,
+  "reviewed": 347,
+  "wouldInsert": 1,
+  "inserted": 1,
+  "skipped": 0,
+  "duplicates": 0,
+  "report": [
+    {
+      "id": "auto-candidate-org-lead-what-is-the-cni-congreso-nacional-ind-gena-68747470",
+      "action": "inserted",
+      "score": 125,
+      "dbid": "candidate-20a33f92476fea42",
+      "name": "Congreso Nacional Indígena",
+      "country_code": "MX",
+      "website": "https://congresonacionalindigena.org/"
+    }
+  ]
+}

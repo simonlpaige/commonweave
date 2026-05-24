@@ -1,0 +1,362 @@
+{
+  "generated_at": "2026-05-09T16:55:42.345Z",
+  "dry_run": true,
+  "targets": [
+    {
+      "cc": "AF",
+      "country": "AF",
+      "count": 1
+    },
+    {
+      "cc": "BN",
+      "country": "BN",
+      "count": 1
+    },
+    {
+      "cc": "DJ",
+      "country": "DJ",
+      "count": 1
+    }
+  ],
+  "maxCountries": 3,
+  "maxPerQuery": 20,
+  "maxInserts": 250,
+  "queries": [
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "cooperative",
+      "results": 0,
+      "error": "timeout"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "credit union",
+      "results": 0,
+      "error": null
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "mutual aid society",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "worker cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "housing cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "agricultural cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "community land trust",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "social enterprise",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "credit union",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "mutual aid society",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "worker cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "housing cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "agricultural cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "community land trust",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "social enterprise",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "credit union",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "mutual aid society",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "worker cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "housing cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "agricultural cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "community land trust",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "social enterprise",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    }
+  ],
+  "candidates_found": 0,
+  "duplicate_skips": 0,
+  "would_insert": 0,
+  "inserted": 0,
+  "errors": [
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "cooperative",
+      "results": 0,
+      "error": "timeout"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "mutual aid society",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "worker cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "housing cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "agricultural cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "community land trust",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "AF",
+      "existing_count": 1,
+      "class": "social enterprise",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "credit union",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "mutual aid society",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "worker cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "housing cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "agricultural cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "community land trust",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "BN",
+      "existing_count": 1,
+      "class": "social enterprise",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "credit union",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "mutual aid society",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "worker cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "housing cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "agricultural cooperative",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "community land trust",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    },
+    {
+      "country_code": "DJ",
+      "existing_count": 1,
+      "class": "social enterprise",
+      "results": 0,
+      "error": "HTTP 429: <!DOCTYPE html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Wikimedia Error</title>\n<style>\n* { margin: 0; padding: 0; }\nbody { background: #fff; font: 15px/1.6 sans-serif; colo"
+    }
+  ],
+  "sample_insertables": []
+}

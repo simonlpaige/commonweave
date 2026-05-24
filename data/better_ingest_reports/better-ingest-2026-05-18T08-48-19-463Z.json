@@ -1,0 +1,73 @@
+{
+  "generated_at": "2026-05-18T08:48:03.060Z",
+  "dry_run": false,
+  "targets": [
+    {
+      "cc": "MW",
+      "country": "MW",
+      "count": 3
+    }
+  ],
+  "maxCountries": 8,
+  "maxExisting": 3,
+  "maxPerQuery": 80,
+  "maxInserts": 300,
+  "queries": [
+    {
+      "country_code": "MW",
+      "existing_count": 3,
+      "class": "combined-structured-classes",
+      "results": 6,
+      "error": null
+    }
+  ],
+  "candidates_found": 6,
+  "duplicate_skips": 0,
+  "would_insert": 6,
+  "inserted": 6,
+  "errors": [],
+  "sample_insertables": [
+    {
+      "name": "M5 road",
+      "country_code": "MW",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q127698825"
+    },
+    {
+      "name": "Malawi Slave Routes and Dr. David Livingstone Trail",
+      "country_code": "MW",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q65921486"
+    },
+    {
+      "name": "Muloza–Chiringa Road",
+      "country_code": "MW",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q65068681"
+    },
+    {
+      "name": "M11 road",
+      "country_code": "MW",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q128005637"
+    },
+    {
+      "name": "M1 road",
+      "country_code": "MW",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q124968241"
+    },
+    {
+      "name": "Lirangwe–Chingale–Machinga Road",
+      "country_code": "MW",
+      "website": "",
+      "class": "community land trust",
+      "source_file": "https://www.wikidata.org/wiki/Q106609952"
+    }
+  ]
+}

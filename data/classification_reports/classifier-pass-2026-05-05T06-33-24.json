@@ -1,0 +1,12 @@
+{
+  "generated_at": "2026-05-05T11:33:24+00:00",
+  "dry_run": false,
+  "db": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "country_filter": [
+    "BR"
+  ],
+  "scanned_until_limit": 25247,
+  "updated_or_would_update": 0,
+  "by_rule": {},
+  "sample": []
+}

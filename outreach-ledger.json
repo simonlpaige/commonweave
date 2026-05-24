@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-05-04T01:43:40.715Z",
+  "note": "Canonical Commonweave outreach ledger. Markdown logs should be generated from this, not hand-maintained in parallel.",
+  "records": [
+    {
+      "id": "moltbook:fe996813-8663-4d5b-8be9-f891aafa3309",
+      "project": "Moltbook",
+      "platform": "moltbook",
+      "url": null,
+      "kind": "manual_post",
+      "status": "posted_unverified",
+      "created_at": "2026-04-12",
+      "last_checked_at": "2026-05-04",
+      "next_action": "verify_if_needed",
+      "notes": "Intro post logged locally. Response not checked in this pass."
+    },
+    {
+      "id": "github:decidim/decidim:16554",
+      "project": "Decidim",
+      "platform": "github",
+      "url": "https://github.com/decidim/decidim/issues/16554",
+      "kind": "manual_issue",
+      "status": "closed_no_response",
+      "created_at": "2026-04-12",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "none",
+      "notes": "GitHub issue closed, 0 comments. Original title was pitch-shaped: Invitation to collaborate."
+    },
+    {
+      "id": "github:openfoodfoundation/openfoodnetwork:14155",
+      "project": "Open Food Network",
+      "platform": "github",
+      "url": "https://github.com/openfoodfoundation/openfoodnetwork/issues/14155",
+      "kind": "manual_issue",
+      "status": "closed_with_comments_review_needed",
+      "created_at": "2026-04-12",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "review_comments",
+      "notes": "GitHub issue closed with 6 comments. Needs human/context review before classifying learning."
+    },
+    {
+      "id": "github:Election-Tech-Initiative/electionguard:361",
+      "project": "ElectionGuard",
+      "platform": "github",
+      "url": "https://github.com/Election-Tech-Initiative/electionguard/issues/361",
+      "kind": "manual_issue",
+      "status": "open_no_response",
+      "created_at": "2026-04-12",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "none",
+      "notes": "Open, 0 comments, no follow-up recommended unless there is a concrete patch."
+    },
+    {
+      "id": "github:OpenSourceEcology/LifeTrac:79",
+      "project": "Open Source Ecology",
+      "platform": "github",
+      "url": "https://github.com/OpenSourceEcology/LifeTrac/issues/79",
+      "kind": "manual_issue",
+      "status": "open_no_response",
+      "created_at": "2026-04-12",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "none",
+      "notes": "Open, 0 comments, no follow-up recommended unless there is a concrete patch."
+    },
+    {
+      "id": "draft:2026-04-21-microsoft-electionguard-135.md",
+      "project": "ElectionGuard",
+      "platform": "github",
+      "url": "https://github.com/microsoft/electionguard/issues/135",
+      "kind": "alphaworm_draft",
+      "status": "posted_file_unverified",
+      "created_at": "2026-04-21",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "verify_posted_comment_before_reuse",
+      "notes": "File exists in drafts/posted but no live comment verification was performed: 2026-04-21-microsoft-electionguard-135.md",
+      "file": "C:\\Users\\simon\\.openclaw\\workspace\\tools\\mycelial-outreach\\drafts\\posted\\2026-04-21-microsoft-electionguard-135.md"
+    },
+    {
+      "id": "draft:2026-04-21-microsoft-electionguard-141.md",
+      "project": "ElectionGuard",
+      "platform": "github",
+      "url": "https://github.com/microsoft/electionguard/issues/141",
+      "kind": "alphaworm_draft",
+      "status": "posted_file_unverified",
+      "created_at": "2026-04-21",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "verify_posted_comment_before_reuse",
+      "notes": "File exists in drafts/posted but no live comment verification was performed: 2026-04-21-microsoft-electionguard-141.md",
+      "file": "C:\\Users\\simon\\.openclaw\\workspace\\tools\\mycelial-outreach\\drafts\\posted\\2026-04-21-microsoft-electionguard-141.md"
+    },
+    {
+      "id": "draft:2026-04-21-microsoft-electionguard-209.md",
+      "project": "ElectionGuard",
+      "platform": "github",
+      "url": "https://github.com/microsoft/electionguard/issues/209",
+      "kind": "alphaworm_draft",
+      "status": "posted_file_unverified",
+      "created_at": "2026-04-21",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "verify_posted_comment_before_reuse",
+      "notes": "File exists in drafts/posted but no live comment verification was performed: 2026-04-21-microsoft-electionguard-209.md",
+      "file": "C:\\Users\\simon\\.openclaw\\workspace\\tools\\mycelial-outreach\\drafts\\posted\\2026-04-21-microsoft-electionguard-209.md"
+    },
+    {
+      "id": "draft:2026-04-21-microsoft-electionguard-217.md",
+      "project": "ElectionGuard",
+      "platform": "github",
+      "url": "https://github.com/microsoft/electionguard/issues/217",
+      "kind": "alphaworm_draft",
+      "status": "posted_file_unverified",
+      "created_at": "2026-04-21",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "verify_posted_comment_before_reuse",
+      "notes": "File exists in drafts/posted but no live comment verification was performed: 2026-04-21-microsoft-electionguard-217.md",
+      "file": "C:\\Users\\simon\\.openclaw\\workspace\\tools\\mycelial-outreach\\drafts\\posted\\2026-04-21-microsoft-electionguard-217.md"
+    },
+    {
+      "id": "draft:2026-04-21-microsoft-electionguard-223.md",
+      "project": "ElectionGuard",
+      "platform": "github",
+      "url": "https://github.com/microsoft/electionguard/issues/223",
+      "kind": "alphaworm_draft",
+      "status": "posted_file_unverified",
+      "created_at": "2026-04-21",
+      "last_checked_at": "2026-05-04T01:43:40.715Z",
+      "next_action": "verify_posted_comment_before_reuse",
+      "notes": "File exists in drafts/posted but no live comment verification was performed: 2026-04-21-microsoft-electionguard-223.md",
+      "file": "C:\\Users\\simon\\.openclaw\\workspace\\tools\\mycelial-outreach\\drafts\\posted\\2026-04-21-microsoft-electionguard-223.md"
+    }
+  ]
+}

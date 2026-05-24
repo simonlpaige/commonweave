@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-05-17T03:21:59.078426+00:00",
+  "apply": true,
+  "phase": "legibility",
+  "results": {
+    "legibility": {
+      "updated": 49998,
+      "skipped": 2
+    }
+  }
+}

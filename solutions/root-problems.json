@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Root-problem maps for composing Commonweave primitives into multi-issue solutions.",
+  "problems": [
+    {
+      "id": "housing-insecurity",
+      "label": "Housing insecurity and displacement",
+      "symptoms": ["rent burden", "homelessness", "evictions", "deferred maintenance", "neighborhood displacement"],
+      "root_causes": ["land_speculation", "wage_stagnation", "financing_gap", "maintenance_cost", "weak_tenant_power", "energy_burden"],
+      "useful_primitives": ["community-land-trust", "limited-equity-housing-coop", "worker-cooperative", "repair-and-retrofit-coop", "energy-cooperative", "community-wealth-fund", "anchor-procurement", "tenant-union"],
+      "evaluation_note": "Best bundles remove land from speculation, create income/skills, lower operating costs, and add democratic control. Rent subsidy alone is symptom treatment. Useful, but not root-level."
+    },
+    {
+      "id": "rural-disconnection",
+      "label": "Rural/off-grid disconnection",
+      "symptoms": ["poor broadband", "service deserts", "outmigration", "emergency vulnerability", "weak markets"],
+      "root_causes": ["low_density_infrastructure_economics", "extractive_utilities", "capital_gap", "distance_from_services", "centralized_platforms"],
+      "useful_primitives": ["community-broadband-coop", "energy-cooperative", "resilience-hub", "food-hub", "community-health-worker-network", "public-option-platform", "tool-library"],
+      "evaluation_note": "The trick is stacking infrastructure: broadband makes telehealth, education, coop marketplaces, and emergency coordination possible. Energy keeps the stack alive."
+    },
+    {
+      "id": "care-desert",
+      "label": "Care deserts and preventable illness",
+      "symptoms": ["late treatment", "medical debt", "elder isolation", "mental health crisis", "caregiver burnout"],
+      "root_causes": ["clinic_distance", "insurance_gatekeeping", "underpaid_care_work", "transport_gap", "digital_exclusion", "food_insecurity"],
+      "useful_primitives": ["community-health-worker-network", "resilience-hub", "community-broadband-coop", "food-hub", "worker-cooperative", "community-wealth-fund"],
+      "evaluation_note": "Care improves when trusted local people, communications infrastructure, food access, and referral paths are one system instead of five forms."
+    },
+    {
+      "id": "local-wealth-leakage",
+      "label": "Local wealth leakage",
+      "symptoms": ["low wages", "business churn", "outside landlords", "public money leaves town", "few career ladders"],
+      "root_causes": ["absentee_ownership", "procurement_leakage", "capital_access", "platform_rent_extraction", "weak_coop_ecosystem"],
+      "useful_primitives": ["worker-cooperative", "anchor-procurement", "community-wealth-fund", "cooperative-back-office", "public-option-platform", "community-land-trust"],
+      "evaluation_note": "The root move is to redirect demand and ownership together. Training people without buyer commitments just makes frustrated graduates."
+    },
+    {
+      "id": "food-and-land-fragility",
+      "label": "Food system fragility and land access",
+      "symptoms": ["food insecurity", "farmer precarity", "vacant lots", "diet-related illness", "supply shocks"],
+      "root_causes": ["land_access", "logistics_gap", "consolidated_buyers", "cold_storage_gap", "low_margin_farming", "nutrition_access"],
+      "useful_primitives": ["food-hub", "community-land-trust", "anchor-procurement", "community-kitchen", "community-health-worker-network", "worker-cooperative", "tool-library"],
+      "evaluation_note": "Food sovereignty needs land, logistics, buyers, and health integration. A garden is lovely. A garden plus school procurement plus cold storage is a system."
+    },
+    {
+      "id": "democratic-legitimacy-gap",
+      "label": "Democratic legitimacy and coordination gap",
+      "symptoms": ["low trust", "fragmented orgs", "meetings with no power", "duplicated programs", "elite capture"],
+      "root_causes": ["no_binding_budget", "opaque_decisions", "weak_connector_orgs", "coordination_cost", "lack_of_feedback_loops"],
+      "useful_primitives": ["participatory-budgeting", "community-wealth-fund", "digital-democracy-platform", "neighborhood-assembly", "connector-directory", "cooperative-back-office"],
+      "evaluation_note": "People show up when decisions control real resources. Otherwise it is civic theater in a folding chair costume."
+    }
+  ]
+}

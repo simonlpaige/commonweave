@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-05-17T03:19:16.857952+00:00",
+  "apply": false,
+  "countries_attempted": 1,
+  "total_candidates": 105,
+  "total_inserted": 10,
+  "by_country": [
+    {
+      "country_code": "SE",
+      "country_name": "Sweden",
+      "existing_count": 114,
+      "raw_candidates": 105,
+      "unique_new": 96,
+      "inserted": 0,
+      "would_insert": 10
+    }
+  ]
+}

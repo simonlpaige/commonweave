@@ -1,0 +1,147 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-04",
+  "purpose": "Search and mutation strategies for improving solution circuits.",
+  "strategies": [
+    {
+      "id": "known-model-recovery",
+      "label": "Known model recovery",
+      "intent": "Find proven examples of a named circuit and compare primitives against recipes.",
+      "query_templates": [
+        "\"{recipe}\" case study cooperative commons",
+        "\"{primitive}\" \"{root_problem}\" model example",
+        "\"{connector}\" \"{primitive}\" community wealth"
+      ],
+      "mutation_rules": [
+        "swap US terms for local equivalents",
+        "search in Spanish/French/Portuguese for global cases",
+        "add \"member directory\" or \"case study\""
+      ],
+      "risks": [
+        "overfits to famous Western examples",
+        "copies surface form without context"
+      ],
+      "when_to_use": "When a recipe exists but lacks documented examples."
+    },
+    {
+      "id": "missing-primitive-search",
+      "label": "Missing primitive search",
+      "intent": "Given a geography/problem, find the absent building block instead of more of what is already visible.",
+      "query_templates": [
+        "\"{geography}\" \"{missing_primitive}\"",
+        "\"{root_problem}\" \"{missing_primitive}\" \"{geography}\"",
+        "\"{geography}\" \"tenant union\" OR \"solidarity finance\""
+      ],
+      "mutation_rules": [
+        "replace formal primitive with informal equivalent",
+        "search adjacent sector directories",
+        "query for antagonist plus counter-organization"
+      ],
+      "risks": [
+        "may find advocacy orgs instead of operators",
+        "formal names miss informal practice"
+      ],
+      "when_to_use": "When local actors exist but the circuit has a clear gap."
+    },
+    {
+      "id": "connector-first-search",
+      "label": "Connector-first search",
+      "intent": "Find federations, coalitions, alliance maps, and member directories before isolated orgs.",
+      "query_templates": [
+        "\"{primitive}\" federation members",
+        "\"{root_problem}\" coalition directory",
+        "\"{geography}\" alliance map \"{root_problem}\""
+      ],
+      "mutation_rules": [
+        "prefer directories, networks, and maps",
+        "downrank single service-provider pages",
+        "follow member pages recursively later"
+      ],
+      "risks": [
+        "network pages can be stale",
+        "large coalitions hide grassroots groups"
+      ],
+      "when_to_use": "Default for deeper discovery."
+    },
+    {
+      "id": "antagonist-aware-search",
+      "label": "Antagonist-aware search",
+      "intent": "Find who blocks a circuit and what counter-power exists.",
+      "query_templates": [
+        "\"{geography}\" \"tenant organizing\" eviction landlord",
+        "\"{geography}\" broadband monopoly community network",
+        "\"{root_problem}\" campaign coalition policy"
+      ],
+      "mutation_rules": [
+        "search for lawsuits, campaigns, hearings, and opposition terms",
+        "add policy and legal-defense primitives"
+      ],
+      "risks": [
+        "can pull noisy political articles",
+        "may expose sensitive groups"
+      ],
+      "when_to_use": "Before recommending any circuit that touches land, utilities, labor, or state power."
+    },
+    {
+      "id": "low-capital-pilot-search",
+      "label": "Low-capital pilot search",
+      "intent": "Force a boring first pilot that tests trust and operations before big capital.",
+      "query_templates": [
+        "\"{recipe}\" pilot neighborhood",
+        "\"{primitive}\" pop-up pilot community",
+        "\"{root_problem}\" mutual aid pilot tool library"
+      ],
+      "mutation_rules": [
+        "prefer 90-day, one-site, one-contract examples",
+        "penalize capital-first plans",
+        "look for manual/concierge precedents"
+      ],
+      "risks": [
+        "undervalues deep capital needs",
+        "can bias toward tiny projects"
+      ],
+      "when_to_use": "When a recipe is too grand or grant-shaped."
+    },
+    {
+      "id": "rural-offgrid-lens",
+      "label": "Rural/off-grid lens",
+      "intent": "Surface low-infrastructure, rural, remote, and off-grid models that formal databases miss.",
+      "query_templates": [
+        "rural cooperative \"{primitive}\"",
+        "off grid community resilience \"{root_problem}\"",
+        "indigenous rural \"{primitive}\" public model"
+      ],
+      "mutation_rules": [
+        "include community networks, microgrids, food sovereignty, repair, disaster mutual aid",
+        "avoid mapping sensitive sites",
+        "search connectors first"
+      ],
+      "risks": [
+        "visibility risk",
+        "romanticizes rural constraint",
+        "weak web presence"
+      ],
+      "when_to_use": "For rural/off-grid repair and under-covered geographies."
+    },
+    {
+      "id": "consent-sensitive-public-model-only",
+      "label": "Consent-sensitive public-model-only search",
+      "intent": "For sensitive communities, only use public self-description and avoid location exposure.",
+      "query_templates": [
+        "site:*.org \"{primitive}\" \"public\" \"community-led\"",
+        "\"{root_problem}\" \"data sovereignty\" \"community\"",
+        "\"{connector}\" \"public statement\" \"{primitive}\""
+      ],
+      "mutation_rules": [
+        "strip precise location if not already prominently public",
+        "flag human review",
+        "prefer community-authored pages over third-party writeups"
+      ],
+      "risks": [
+        "misses important informal work",
+        "public pages may still be unsafe to amplify"
+      ],
+      "when_to_use": "Indigenous, migrant, land-defense, mutual-aid, autonomous, or off-grid contexts."
+    }
+  ]
+}

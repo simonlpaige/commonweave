@@ -1,0 +1,403 @@
+{
+  "generated_at": "2026-05-04T20:59:37.182Z",
+  "recipes_scored": 8,
+  "eval_cases": 8,
+  "strategies": 7,
+  "averages": {
+    "eval_recall": 0.99,
+    "primitive_coverage": 0.969,
+    "root_problem_coverage": 1,
+    "connector_quality": 1,
+    "antagonist_awareness": 0.331,
+    "consent_safety": 1,
+    "boring_first_pilot_quality": 0.875,
+    "strategy_coverage": 1,
+    "overclaim_risk": 0.37,
+    "overall_score": 0.862
+  },
+  "top_recipes": [
+    {
+      "id": "labor-land-trust-housing-engine",
+      "label": "Labor + land trust housing engine",
+      "overall_score": 0.983,
+      "best_eval_case": "labor-land-trust-housing",
+      "overclaim_risk": 0.167
+    },
+    {
+      "id": "rural-microgrid-broadband-care-stack",
+      "label": "Rural microgrid + broadband + care stack",
+      "overall_score": 0.983,
+      "best_eval_case": "rural-microgrid-broadband-care",
+      "overclaim_risk": 0.167
+    },
+    {
+      "id": "indigenous-autonomy-infrastructure-shield",
+      "label": "Indigenous autonomy infrastructure shield",
+      "overall_score": 0.915,
+      "best_eval_case": "indigenous-autonomy-public-models",
+      "overclaim_risk": 0.188
+    },
+    {
+      "id": "anchor-procurement-coop-foundry",
+      "label": "Anchor procurement cooperative foundry",
+      "overall_score": 0.838,
+      "best_eval_case": "anchor-procurement-worker-coop",
+      "overclaim_risk": 0.417
+    },
+    {
+      "id": "vacant-lot-to-resilience-commons",
+      "label": "Vacant lot to resilience commons",
+      "overall_score": 0.823,
+      "best_eval_case": "vacant-lot-resilience-commons",
+      "overclaim_risk": 0.333
+    }
+  ],
+  "weakest_signals": [
+    {
+      "metric": "antagonist_awareness",
+      "value": 0.331
+    },
+    {
+      "metric": "overall_score",
+      "value": 0.862
+    },
+    {
+      "metric": "boring_first_pilot_quality",
+      "value": 0.875
+    },
+    {
+      "metric": "primitive_coverage",
+      "value": 0.969
+    }
+  ],
+  "recipe_scores": [
+    {
+      "id": "labor-land-trust-housing-engine",
+      "label": "Labor + land trust housing engine",
+      "best_eval_case": "labor-land-trust-housing",
+      "eval_recall": 1,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 1,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 1,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.16666666666666666,
+      "overall_score": 0.9833333333333333,
+      "matches": [
+        {
+          "case_id": "labor-land-trust-housing",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "anchor-procurement-worker-coop",
+          "score": 0.7125,
+          "primitiveCoverage": 0.75,
+          "optionalCoverage": 0.6666666666666666,
+          "rootCoverage": 0.5,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "food-health-land-loop",
+          "score": 0.4508333333333333,
+          "primitiveCoverage": 0.5,
+          "optionalCoverage": 0.75,
+          "rootCoverage": 0.3333333333333333,
+          "connectorQuality": 0.2
+        }
+      ]
+    },
+    {
+      "id": "rural-microgrid-broadband-care-stack",
+      "label": "Rural microgrid + broadband + care stack",
+      "best_eval_case": "rural-microgrid-broadband-care",
+      "eval_recall": 1,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 1,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 1,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.16666666666666666,
+      "overall_score": 0.9833333333333333,
+      "matches": [
+        {
+          "case_id": "rural-microgrid-broadband-care",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "platform-coop-care-repair",
+          "score": 0.5541666666666667,
+          "primitiveCoverage": 0.5,
+          "optionalCoverage": 0.25,
+          "rootCoverage": 0.6666666666666666,
+          "connectorQuality": 0.8333333333333334
+        },
+        {
+          "case_id": "food-health-land-loop",
+          "score": 0.5416666666666666,
+          "primitiveCoverage": 0.5,
+          "optionalCoverage": 0,
+          "rootCoverage": 0.6666666666666666,
+          "connectorQuality": 1
+        }
+      ]
+    },
+    {
+      "id": "indigenous-autonomy-infrastructure-shield",
+      "label": "Indigenous autonomy infrastructure shield",
+      "best_eval_case": "indigenous-autonomy-public-models",
+      "eval_recall": 1,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 0.65,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 0.8,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.1875,
+      "overall_score": 0.9152499999999999,
+      "matches": [
+        {
+          "case_id": "indigenous-autonomy-public-models",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "rural-microgrid-broadband-care",
+          "score": 0.6308333333333334,
+          "primitiveCoverage": 0.8,
+          "optionalCoverage": 0.25,
+          "rootCoverage": 0.3333333333333333,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "open-source-civic-os",
+          "score": 0.4441666666666667,
+          "primitiveCoverage": 0.25,
+          "optionalCoverage": 0.5,
+          "rootCoverage": 0.6666666666666666,
+          "connectorQuality": 0.6
+        }
+      ]
+    },
+    {
+      "id": "anchor-procurement-coop-foundry",
+      "label": "Anchor procurement cooperative foundry",
+      "best_eval_case": "anchor-procurement-worker-coop",
+      "eval_recall": 1,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 0,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 1,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.41666666666666663,
+      "overall_score": 0.8383333333333333,
+      "matches": [
+        {
+          "case_id": "anchor-procurement-worker-coop",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "labor-land-trust-housing",
+          "score": 0.5175000000000001,
+          "primitiveCoverage": 0.4,
+          "optionalCoverage": 0.75,
+          "rootCoverage": 0.5,
+          "connectorQuality": 0.6666666666666666
+        },
+        {
+          "case_id": "food-health-land-loop",
+          "score": 0.4733333333333334,
+          "primitiveCoverage": 0.5,
+          "optionalCoverage": 0.5,
+          "rootCoverage": 0.3333333333333333,
+          "connectorQuality": 0.6
+        }
+      ]
+    },
+    {
+      "id": "vacant-lot-to-resilience-commons",
+      "label": "Vacant lot to resilience commons",
+      "best_eval_case": "vacant-lot-resilience-commons",
+      "eval_recall": 1,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 0,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 0.8,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.3333333333333333,
+      "overall_score": 0.8226666666666665,
+      "matches": [
+        {
+          "case_id": "vacant-lot-resilience-commons",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "labor-land-trust-housing",
+          "score": 0.5325,
+          "primitiveCoverage": 0.6,
+          "optionalCoverage": 0.25,
+          "rootCoverage": 0.5,
+          "connectorQuality": 0.6666666666666666
+        },
+        {
+          "case_id": "food-health-land-loop",
+          "score": 0.5191666666666667,
+          "primitiveCoverage": 0.5,
+          "optionalCoverage": 0.25,
+          "rootCoverage": 0.6666666666666666,
+          "connectorQuality": 0.6
+        }
+      ]
+    },
+    {
+      "id": "platform-coop-for-care-and-repair",
+      "label": "Platform coop for care and repair",
+      "best_eval_case": "platform-coop-care-repair",
+      "eval_recall": 1,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 0,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 0.8,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.4375,
+      "overall_score": 0.8122499999999999,
+      "matches": [
+        {
+          "case_id": "platform-coop-care-repair",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "labor-land-trust-housing",
+          "score": 0.5425,
+          "primitiveCoverage": 0.4,
+          "optionalCoverage": 0.25,
+          "rootCoverage": 1,
+          "connectorQuality": 0.5
+        },
+        {
+          "case_id": "anchor-procurement-worker-coop",
+          "score": 0.52,
+          "primitiveCoverage": 0.5,
+          "optionalCoverage": 0.3333333333333333,
+          "rootCoverage": 0.5,
+          "connectorQuality": 0.8
+        }
+      ]
+    },
+    {
+      "id": "open-source-civic-operating-system",
+      "label": "Open-source civic operating system",
+      "best_eval_case": "open-source-civic-os",
+      "eval_recall": 1,
+      "primitive_coverage": 0.75,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 0,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 0.8,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.5,
+      "overall_score": 0.781,
+      "matches": [
+        {
+          "case_id": "open-source-civic-os",
+          "score": 1,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "anchor-procurement-worker-coop",
+          "score": 0.6124999999999999,
+          "primitiveCoverage": 0.25,
+          "optionalCoverage": 0.6666666666666666,
+          "rootCoverage": 1,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "rural-microgrid-broadband-care",
+          "score": 0.5416666666666667,
+          "primitiveCoverage": 0.4,
+          "optionalCoverage": 0.5,
+          "rootCoverage": 0.6666666666666666,
+          "connectorQuality": 0.8
+        }
+      ]
+    },
+    {
+      "id": "food-health-land-prescription-loop",
+      "label": "Food + health + land prescription loop",
+      "best_eval_case": "food-health-land-loop",
+      "eval_recall": 0.9166666666666667,
+      "primitive_coverage": 1,
+      "root_problem_coverage": 1,
+      "connector_quality": 1,
+      "antagonist_awareness": 0,
+      "consent_safety": 1,
+      "boring_first_pilot_quality": 0.8,
+      "strategy_coverage": 1,
+      "overclaim_risk": 0.75,
+      "overall_score": 0.761,
+      "matches": [
+        {
+          "case_id": "food-health-land-loop",
+          "score": 0.9166666666666667,
+          "primitiveCoverage": 1,
+          "optionalCoverage": 1,
+          "rootCoverage": 0.6666666666666666,
+          "connectorQuality": 1
+        },
+        {
+          "case_id": "labor-land-trust-housing",
+          "score": 0.595,
+          "primitiveCoverage": 0.6,
+          "optionalCoverage": 0.5,
+          "rootCoverage": 0.5,
+          "connectorQuality": 0.8333333333333334
+        },
+        {
+          "case_id": "anchor-procurement-worker-coop",
+          "score": 0.5075000000000001,
+          "primitiveCoverage": 0.75,
+          "optionalCoverage": 0.3333333333333333,
+          "rootCoverage": 0,
+          "connectorQuality": 0.8
+        }
+      ]
+    }
+  ]
+}

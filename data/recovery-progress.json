@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-05-22T22:37:56.598Z",
+  "status": "db_found",
+  "active_db_path": "C:\\Users\\simon\\.openclaw\\workspace\\commonweave\\data\\commonweave_directory.db",
+  "counts": {
+    "org_count": 154480,
+    "country_count": 174,
+    "mapped_count": 29423,
+    "map_only_count": 4774
+  },
+  "targets": {
+    "org_count": 168650,
+    "mapped_count": 29566,
+    "country_count": 183
+  },
+  "remaining": {
+    "org_count": 14170,
+    "country_count": 9,
+    "mapped_count": 143
+  },
+  "deltas_since_previous_health": {
+    "org_count": 379,
+    "country_count": 0,
+    "mapped_count": 1
+  },
+  "enhance_run": "ok",
+  "enhance_error": null,
+  "health_run": "ok",
+  "health_error": null,
+  "note": "Daily deterministic Commonweave recovery progress check. No model needed, no auto-import beyond idempotent recovery enhancer."
+}

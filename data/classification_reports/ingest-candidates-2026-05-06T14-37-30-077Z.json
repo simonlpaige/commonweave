@@ -1,0 +1,4365 @@
+{
+  "dry_run": true,
+  "explicitOnly": false,
+  "promoteDiscovered": true,
+  "minQuality": 115,
+  "limit": 20,
+  "considered": 347,
+  "reviewed": 347,
+  "wouldInsert": 1,
+  "inserted": 0,
+  "skipped": 346,
+  "duplicates": 0,
+  "report": [
+    {
+      "id": "auto-candidate-org-lead-what-is-the-cni-congreso-nacional-ind-gena-68747470",
+      "action": "would-insert",
+      "score": 125,
+      "dbid": "candidate-20a33f92476fea42",
+      "name": "Congreso Nacional Indígena",
+      "country_code": "MX",
+      "website": "https://congresonacionalindigena.org/"
+    },
+    {
+      "id": "auto-candidate-org-lead-home-la-via-campesina-68747470",
+      "action": "needs-review",
+      "score": 115,
+      "reasons": [
+        "missing-country-code"
+      ],
+      "name": "Home | La Via Campesina",
+      "proposed_name": "La Via Campesina",
+      "website": "https://viacampesina.org/en/"
+    },
+    {
+      "id": "auto-candidate-org-lead-program-of-the-first-session-of-the-international-meetings-of-resistance-and-reb-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "deep-page-needs-human-review"
+      ],
+      "name": "PROGRAM OF THE FIRST SESSION OF THE INTERNATIONAL MEETINGS OF RESISTANCE AND REBELLIES. Tables and Speakers. « Enlace Zapatista",
+      "proposed_name": "PROGRAM OF THE FIRST SESSION OF THE INTERNATIONAL MEETINGS OF RESISTANCE AND REBELLIES. Tables and Speakers. « Enlace Zapatista",
+      "website": "https://enlacezapatista.ezln.org.mx/2024/12/06/25082/"
+    },
+    {
+      "id": "auto-directory-source-sixth-declaration-of-the-selva-lacandona-enlace-zapatista-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Sixth Declaration of the Selva Lacandona « Enlace Zapatista",
+      "proposed_name": "Sixth Declaration of the Selva Lacandona « Enlace Zapatista",
+      "website": "https://enlacezapatista.ezln.org.mx/sdsl-en/"
+    },
+    {
+      "id": "auto-candidate-org-lead-brigada-de-observaci-n-y-solidaridad-a-comunidades-zapatistas-del-27-de-agosto-a-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "deep-page-needs-human-review"
+      ],
+      "name": "Brigada de observación y solidaridad a comunidades zapatistas. Del 27 de agosto al 3 de septiembre. « Enlace Zapatista",
+      "proposed_name": "Brigada de observación y solidaridad a comunidades zapatistas. Del 27 de agosto al 3 de septiembre. « Enlace Zapatista",
+      "website": "https://enlacezapatista.ezln.org.mx/2011/08/11/brigada-de-observacion-y-solidaridad-a-comunidades-zapatistas-del-27-de-agosto-al-3-de-septiembre/"
+    },
+    {
+      "id": "auto-directory-source-indigenous-governing-council-congreso-nacional-ind-gena-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Indigenous Governing Council - Congreso Nacional Indígena",
+      "proposed_name": "Indigenous Governing Council - Congreso Nacional Indígena",
+      "website": "https://www.congresonacionalindigena.org/indigenous-governing-council/"
+    },
+    {
+      "id": "auto-network-connector-conseil-indig-ne-de-gouvernement-congreso-nacional-ind-gena-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Conseil Indigène de Gouvernement - Congreso Nacional Indígena",
+      "proposed_name": "Conseil Indigène de Gouvernement - Congreso Nacional Indígena",
+      "website": "http://www.congresonacionalindigena.org/conseil-indigene-de-gouvernement/"
+    },
+    {
+      "id": "auto-candidate-org-lead-peter-bloom-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "deep-page-needs-human-review"
+      ],
+      "name": "Peter Bloom // rhizomatica",
+      "proposed_name": "Peter Bloom // rhizomatica",
+      "website": "https://www.rhizomatica.org/team/peter-bloom/"
+    },
+    {
+      "id": "auto-network-connector-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 105,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "| Welcome to Community Networks",
+      "proposed_name": "| Welcome to Community Networks",
+      "website": "https://communitynets.org/"
+    },
+    {
+      "id": "auto-candidate-org-lead-code-for-kc-meetup-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [],
+      "name": "Code for KC | Meetup",
+      "proposed_name": "Code for KC | Meetup",
+      "website": "https://www.meetup.com/kcbrigade/"
+    },
+    {
+      "id": "auto-network-connector-about-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "About // rhizomatica",
+      "proposed_name": "rhizomatica",
+      "website": "https://www.rhizomatica.org/about/"
+    },
+    {
+      "id": "auto-directory-source-what-we-do-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "What We Do // rhizomatica",
+      "proposed_name": "rhizomatica",
+      "website": "https://www.rhizomatica.org/what-we-do/"
+    },
+    {
+      "id": "auto-network-connector-europe-ripess-eu-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Europe – RIPESS EU",
+      "proposed_name": "Europe – RIPESS EU",
+      "website": "https://www.ripess.org/europe-ripess-eu/?lang=en"
+    },
+    {
+      "id": "auto-directory-source-advocacy-and-public-policies-ripess-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Advocacy and public policies – RIPESS",
+      "proposed_name": "Advocacy and public policies – RIPESS",
+      "website": "https://www.ripess.org/plaidoyer-et-politiques-publiques/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-platform-cooperativism-consortium-a-hub-that-helps-you-start-grow-or-convert-to--68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Platform Cooperativism Consortium | A hub that helps you start, grow, or convert to platform co-ops.",
+      "proposed_name": "Platform Cooperativism Consortium | A hub that helps you start, grow, or convert to platform co-ops.",
+      "website": "https://platform.coop/"
+    },
+    {
+      "id": "auto-directory-source-welcome-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Welcome – Platform Co-op Directory",
+      "proposed_name": "Welcome – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/"
+    },
+    {
+      "id": "auto-directory-source-search-results-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Search results – Platform Co-op Directory",
+      "proposed_name": "Search results – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/search/?s="
+    },
+    {
+      "id": "auto-network-connector-international-cooperative-alliance-ica-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "International Cooperative Alliance | ICA",
+      "proposed_name": "International Cooperative Alliance | ICA",
+      "website": "https://ica.coop/en"
+    },
+    {
+      "id": "auto-network-connector-find-your-local-open-food-network-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Find your local Open Food Network - Open Food Network",
+      "proposed_name": "Find your local Open Food Network - Open Food Network",
+      "website": "https://openfoodnetwork.org/find-your-local-open-food-network/"
+    },
+    {
+      "id": "auto-network-connector-home-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Home - America's Electric Cooperatives",
+      "proposed_name": "America's Electric Cooperatives",
+      "website": "https://www.electric.coop/"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network",
+      "proposed_name": "Global Ecovillage Network",
+      "website": "https://ecovillage.org/"
+    },
+    {
+      "id": "auto-network-connector-region-pages-archive-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Region Pages Archive - Global Ecovillage Network",
+      "proposed_name": "Region Pages Archive - Global Ecovillage Network",
+      "website": "https://ecovillage.org/regions/"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-oceania-asia-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network Oceania & Asia",
+      "proposed_name": "Global Ecovillage Network Oceania & Asia",
+      "website": "https://genoaecovillage.org/"
+    },
+    {
+      "id": "auto-network-connector-funded-projects-educational-classes-training-tools-it-projects-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Funded Projects - Educational Classes, Training Tools, IT Projects",
+      "proposed_name": "Funded Projects - Educational Classes, Training Tools, IT Projects",
+      "website": "https://ecovillage.org/funded-projects/"
+    },
+    {
+      "id": "auto-network-connector-gen-ambassador-representatives-of-the-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "GEN Ambassador - Representatives of the Global Ecovillage Network",
+      "proposed_name": "GEN Ambassador - Representatives of the Global Ecovillage Network",
+      "website": "https://ecovillage.org/ambassadors/"
+    },
+    {
+      "id": "auto-network-connector-our-projects-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Our Projects | Permaculture Association",
+      "proposed_name": "Our Projects | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/our-projects"
+    },
+    {
+      "id": "auto-directory-source-our-partners-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Our Partners | Permaculture Association",
+      "proposed_name": "Our Partners | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/partners"
+    },
+    {
+      "id": "auto-network-connector-what-is-permaculture-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "What is Permaculture? | Permaculture Association",
+      "proposed_name": "What is Permaculture? | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/what-is-permaculture?mmfile=whatispermaculture"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-disaster-relief-solidarity-not-charity-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Mutual Aid Disaster Relief - Solidarity Not Charity",
+      "proposed_name": "Mutual Aid Disaster Relief - Solidarity Not Charity",
+      "website": "https://mutualaiddisasterrelief.org/"
+    },
+    {
+      "id": "auto-directory-source-about-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "About - Mutual Aid Disaster Relief",
+      "proposed_name": "Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/about/"
+    },
+    {
+      "id": "auto-directory-source-co-conspirators-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Co Conspirators - Mutual Aid Disaster Relief",
+      "proposed_name": "Co Conspirators - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/co-conspirators/"
+    },
+    {
+      "id": "auto-directory-source-collective-care-is-our-best-weapon-against-pandemic-and-endemic-disasters-mutual-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Collective Care Is Our Best Weapon against Pandemic and Endemic Disasters - Mutual Aid Disaster Relief",
+      "proposed_name": "Collective Care Is Our Best Weapon against Pandemic and Endemic Disasters - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/collective-care/"
+    },
+    {
+      "id": "auto-directory-source-join-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Join - Mutual Aid Disaster Relief",
+      "proposed_name": "Join - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/join/"
+    },
+    {
+      "id": "auto-candidate-org-lead-indigenous-co-operative-initiative-new-relationship-trust-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [],
+      "name": "Indigenous Co-operative Initiative | New Relationship Trust",
+      "proposed_name": "Indigenous Co-operative Initiative | New Relationship Trust",
+      "website": "https://newrelationshiptrust.ca/indigenous-co-operative-initiative/"
+    },
+    {
+      "id": "auto-candidate-org-lead-iwgia-iwgia-international-work-group-for-indigenous-affairs-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [],
+      "name": "IWGIA - IWGIA - International Work Group for Indigenous Affairs",
+      "proposed_name": "IWGIA - IWGIA - International Work Group for Indigenous Affairs",
+      "website": "https://iwgia.org/en/"
+    },
+    {
+      "id": "auto-candidate-org-lead-indigenous-authority-work-best-practices-cataloging-lab-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [],
+      "name": "Indigenous Authority Work Best Practices – Cataloging Lab",
+      "proposed_name": "Indigenous Authority Work Best Practices – Cataloging Lab",
+      "website": "https://cataloginglab.org/best-practices/"
+    },
+    {
+      "id": "auto-candidate-org-lead-digital-access-and-empowerment-initiative-department-of-labor-employment-68747470",
+      "action": "needs-review",
+      "score": 95,
+      "reasons": [],
+      "name": "Digital Access and Empowerment Initiative | Department of Labor & Employment",
+      "proposed_name": "Digital Access and Empowerment Initiative | Department of Labor & Employment",
+      "website": "https://cdle.colorado.gov/digitalinclusion"
+    },
+    {
+      "id": "auto-directory-source-words-of-the-ezln-radio-zapatista-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Words of the EZLN | Radio Zapatista",
+      "proposed_name": "Words of the EZLN | Radio Zapatista",
+      "website": "https://radiozapatista.org/?page_id=3365&lang=en"
+    },
+    {
+      "id": "auto-directory-source-a-collaborative-directory-of-the-cooperative-solidarity-new-economy-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "A collaborative directory of the cooperative + solidarity + new economy",
+      "proposed_name": "A collaborative directory of the cooperative + solidarity + new economy",
+      "website": "https://www.find.coop/"
+    },
+    {
+      "id": "auto-directory-source-member-directory-new-economy-coalition-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Member Directory - New Economy Coalition",
+      "proposed_name": "Member Directory - New Economy Coalition",
+      "website": "https://neweconomy.net/member-directory/"
+    },
+    {
+      "id": "auto-directory-source-us-solidarity-economy-mapping-platform-index-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "US Solidarity Economy Mapping Platform: index",
+      "proposed_name": "US Solidarity Economy Mapping Platform: index",
+      "website": "https://solidarityeconomy.us/"
+    },
+    {
+      "id": "auto-directory-source-solidarity-economy-association-supporting-the-growth-of-the-solidarity-economy-m-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Solidarity Economy Association – Supporting the growth of the Solidarity Economy Movement in the UK and beyond.",
+      "proposed_name": "Solidarity Economy Association – Supporting the growth of the Solidarity Economy Movement in the UK and beyond.",
+      "website": "https://www.solidarityeconomy.coop/"
+    },
+    {
+      "id": "auto-network-connector-home-national-digital-inclusion-alliance-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Home - National Digital Inclusion Alliance",
+      "proposed_name": "National Digital Inclusion Alliance",
+      "website": "https://www.digitalinclusion.org/"
+    },
+    {
+      "id": "auto-directory-source-the-solidarity-economy-new-economy-coalition-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "The Solidarity Economy - New Economy Coalition",
+      "proposed_name": "The Solidarity Economy - New Economy Coalition",
+      "website": "https://neweconomy.net/solidarity-economy/"
+    },
+    {
+      "id": "auto-directory-source-the-data-commons-project-building-a-national-directory-of-the-solidarity-economy-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "The Data Commons Project: Building a National Directory of the Solidarity Economy | Grassroots Economic Organizing",
+      "proposed_name": "The Data Commons Project: Building a National Directory of the Solidarity Economy | Grassroots Economic Organizing",
+      "website": "https://geo.coop/data-commons-project-building-national-directory-solidarity-economy"
+    },
+    {
+      "id": "auto-network-connector-federation-fsc-laf-2769-church-street-east-point-cooperatives-ga-usa-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Federation FSC/LAF | 2769 Church Street, East Point | Cooperatives, GA, USA",
+      "proposed_name": "Federation FSC/LAF | 2769 Church Street, East Point | Cooperatives, GA, USA",
+      "website": "https://www.federation.coop/"
+    },
+    {
+      "id": "auto-directory-source-online-store-grassroots-economic-organizing-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Online Store | Grassroots Economic Organizing",
+      "proposed_name": "Online Store | Grassroots Economic Organizing",
+      "website": "https://geo.coop/store"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-guide-la-forward-institute-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Mutual Aid Guide — LA Forward Institute",
+      "proposed_name": "Mutual Aid Guide — LA Forward Institute",
+      "website": "https://www.laforward.institute/mutual-aid"
+    },
+    {
+      "id": "auto-directory-source-mutua-mutual-aid-network-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "mutua • mutual aid network",
+      "proposed_name": "mutua • mutual aid network",
+      "website": "https://www.mutua.nyc/"
+    },
+    {
+      "id": "auto-directory-source-digital-equity-la-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Digital Equity LA",
+      "proposed_name": "Digital Equity LA",
+      "website": "https://www.digitalequityla.org/"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-networks-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Mutual Aid Networks",
+      "proposed_name": "Mutual Aid Networks",
+      "website": "https://mutualaidnetwork.org/"
+    },
+    {
+      "id": "auto-network-connector-solidarity-economy-association-supporting-the-growth-of-the-solidarity-economy-m-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Solidarity Economy Association – Supporting the growth of the Solidarity Economy Movement in the UK.",
+      "proposed_name": "Solidarity Economy Association – Supporting the growth of the Solidarity Economy Movement in the UK.",
+      "website": "https://solidarityeconomy.coop.archived.website/"
+    },
+    {
+      "id": "auto-network-connector-uttarakhand-co-operative-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Uttarakhand Co-operative",
+      "proposed_name": "Uttarakhand Co-operative",
+      "website": "https://ukcdp.com/"
+    },
+    {
+      "id": "auto-directory-source-force-solidarity-economics-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Force - Solidarity Economics",
+      "proposed_name": "Force - Solidarity Economics",
+      "website": "https://solidarityeconomics.org/force/"
+    },
+    {
+      "id": "auto-network-connector-uis-aa-foundation-the-union-of-the-indigenous-sovereigns-autonomy-association-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "UIS-AA Foundation - The Union of the Indigenous Sovereigns | Autonomy Association",
+      "proposed_name": "UIS-AA Foundation - The Union of the Indigenous Sovereigns | Autonomy Association",
+      "website": "https://uisngo.org/"
+    },
+    {
+      "id": "auto-network-connector-smart-rural-community-participating-providers-ntca-the-rural-broadband-associati-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Smart Rural Community Participating Providers | NTCA - The Rural Broadband Association",
+      "proposed_name": "Smart Rural Community Participating Providers | NTCA - The Rural Broadband Association",
+      "website": "https://www.smartruralcommunity.org/src-network"
+    },
+    {
+      "id": "auto-network-connector-the-rise-of-mutual-aid-green-america-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "The Rise of Mutual Aid | Green America",
+      "proposed_name": "The Rise of Mutual Aid | Green America",
+      "website": "https://greenamerica.org/mutually-inclusive"
+    },
+    {
+      "id": "auto-network-connector-about-us-solidarity-economy-association-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "About us – Solidarity Economy Association",
+      "proposed_name": "Solidarity Economy Association",
+      "website": "https://www.solidarityeconomy.coop/about-us"
+    },
+    {
+      "id": "auto-directory-source-oodenaw-urban-indigenous-consulting-cooperative-68747470",
+      "action": "needs-review",
+      "score": 90,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Oodenaw: Urban Indigenous Consulting Cooperative",
+      "proposed_name": "Oodenaw: Urban Indigenous Consulting Cooperative",
+      "website": "https://oodenaw.com/"
+    },
+    {
+      "id": "auto-directory-source-l-s-zapatistas-y-la-otra-los-peatones-de-la-historia-parte-iii-enlace-zapatista-68747470",
+      "action": "needs-review",
+      "score": 85,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "L@s zapatistas y la Otra: los peatones de la historia. Parte III. « Enlace Zapatista",
+      "proposed_name": "L@s zapatistas y la Otra: los peatones de la historia. Parte III. « Enlace Zapatista",
+      "website": "https://enlacezapatista.ezln.org.mx/2006/09/23/lz-zapatistas-y-la-otra-los-peatones-de-la-historia-parte-3/"
+    },
+    {
+      "id": "auto-directory-source-enero-zapatista-2022-enlace-zapatista-68747470",
+      "action": "needs-review",
+      "score": 85,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Enero Zapatista 2022 « Enlace Zapatista",
+      "proposed_name": "Enero Zapatista 2022 « Enlace Zapatista",
+      "website": "https://enlacezapatista.ezln.org.mx/2022/01/04/enero-zapatista-2022/"
+    },
+    {
+      "id": "auto-directory-source-civic-tech-field-guide-directory-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Civic Tech Field Guide - Directory",
+      "proposed_name": "Civic Tech Field Guide - Directory",
+      "website": "https://directory.civictech.guide/"
+    },
+    {
+      "id": "auto-network-connector-our-global-network-code-for-all-the-largest-civic-tech-network-in-the-world-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Our Global Network | Code for All | The largest civic tech network in the world",
+      "proposed_name": "Our Global Network | Code for All | The largest civic tech network in the world",
+      "website": "https://codeforall.org/our-global-network/"
+    },
+    {
+      "id": "auto-network-connector-ripess-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "RIPESS",
+      "proposed_name": "RIPESS",
+      "website": "https://www.ripess.org/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-sustainable-development-knowledge-platform-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": ".:. Sustainable Development Knowledge Platform",
+      "proposed_name": ".:. Sustainable Development Knowledge Platform",
+      "website": "https://sustainabledevelopment.un.org/index.php?page=view&type=20036&menu=1561&nr=55107"
+    },
+    {
+      "id": "auto-directory-source-the-european-csa-movement-supports-the-common-agriculture-and-food-policy-for-ra-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "The European CSA Movement Supports the Common Agriculture and Food Policy for Radical Ecological Change – RIPESS",
+      "proposed_name": "The European CSA Movement Supports the Common Agriculture and Food Policy for Radical Ecological Change – RIPESS",
+      "website": "https://www.ripess.org/the-european-csa-movement-supports-the-common-agriculture-and-food-policy-for-radical-ecological-change/?lang=en"
+    },
+    {
+      "id": "auto-directory-source-platform-cooperatives-p2p-foundation-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Platform Cooperatives - P2P Foundation",
+      "proposed_name": "Platform Cooperatives - P2P Foundation",
+      "website": "https://wiki.p2pfoundation.net/Platform_Cooperatives"
+    },
+    {
+      "id": "auto-directory-source-home-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Home - Open Food Network",
+      "proposed_name": "Open Food Network",
+      "website": "https://openfoodnetwork.org/"
+    },
+    {
+      "id": "auto-directory-source-supporters-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Supporters - Open Food Network",
+      "proposed_name": "Supporters - Open Food Network",
+      "website": "https://openfoodnetwork.org/supporters/"
+    },
+    {
+      "id": "auto-directory-source-ofn-europe-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "OFN Europe - Open Food Network",
+      "proposed_name": "OFN Europe - Open Food Network",
+      "website": "https://openfoodnetwork.org/ofn-europe/"
+    },
+    {
+      "id": "auto-directory-source-about-us-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "About Us - Open Food Network",
+      "proposed_name": "Open Food Network",
+      "website": "https://openfoodnetwork.org/about-us/"
+    },
+    {
+      "id": "auto-directory-source-who-we-are-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Who We Are - Open Food Network",
+      "proposed_name": "Who We Are - Open Food Network",
+      "website": "https://openfoodnetwork.org/who-we-are/"
+    },
+    {
+      "id": "auto-network-connector-just-transition-alliance-just-transition-alliance-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Just Transition Alliance - Just Transition Alliance",
+      "proposed_name": "Just Transition Alliance - Just Transition Alliance",
+      "website": "https://jtalliance.org/"
+    },
+    {
+      "id": "auto-directory-source-transition-groups-transition-movement-maps-groups-hubs-trainers-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Transition Groups - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "Transition Groups - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/"
+    },
+    {
+      "id": "auto-directory-source-national-rural-electric-cooperatives-association-central-electric-power-cooperat-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "National Rural Electric Cooperatives Association | Central Electric Power Cooperative",
+      "proposed_name": "National Rural Electric Cooperatives Association | Central Electric Power Cooperative",
+      "website": "https://cepc.net/national-rural-electric-cooperatives-association"
+    },
+    {
+      "id": "auto-network-connector-community-broadband-networks-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Community Broadband Networks",
+      "proposed_name": "Community Broadband Networks",
+      "website": "https://ilsr.org/broadband/"
+    },
+    {
+      "id": "auto-network-connector-homepage-the-european-community-power-coalition-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Homepage - The European Community Power Coalition",
+      "proposed_name": "The European Community Power Coalition",
+      "website": "https://communitypowercoalition.eu/"
+    },
+    {
+      "id": "auto-network-connector-about-us-ca-community-power-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "About Us – ca community power",
+      "proposed_name": "ca community power",
+      "website": "https://cacommunitypower.org/about-us/"
+    },
+    {
+      "id": "auto-directory-source-members-ca-community-power-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Members – ca community power",
+      "proposed_name": "ca community power",
+      "website": "https://cacommunitypower.org/members/"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-gaia-org-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network - Gaia.org",
+      "proposed_name": "Global Ecovillage Network - Gaia.org",
+      "website": "https://gaia.org/global-ecovillage-network/"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-of-north-america-alliance-genna-alliance-at-cohousing--68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network of North America Alliance (GENNA Alliance) at Cohousing California",
+      "proposed_name": "Global Ecovillage Network of North America Alliance (GENNA Alliance) at Cohousing California",
+      "website": "https://www.calcoho.org/genna_alliance"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-international-every-org-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Global Ecovillage Network - International | Every.org",
+      "proposed_name": "Global Ecovillage Network - International | Every.org",
+      "website": "https://www.every.org/global-ecovillage-network"
+    },
+    {
+      "id": "auto-network-connector-i-am-from-a-national-permaculture-association-international-permaculture-collabo-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "I am from a national permaculture association | International Permaculture Collaborative Laboratory",
+      "proposed_name": "I am from a national permaculture association | International Permaculture Collaborative Laboratory",
+      "website": "https://perma.earth/association-organisation/"
+    },
+    {
+      "id": "auto-network-connector-unite-for-sustainability-world-permaculture-association-welcomes-you-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Unite for Sustainability: World Permaculture Association Welcomes You",
+      "proposed_name": "Unite for Sustainability: World Permaculture Association Welcomes You",
+      "website": "https://worldpermacultureassociation.com/about/"
+    },
+    {
+      "id": "auto-network-connector-home-permaculture-action-network-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Home - Permaculture Action Network",
+      "proposed_name": "Permaculture Action Network",
+      "website": "https://www.permacultureaction.org/"
+    },
+    {
+      "id": "auto-candidate-org-lead-resources-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Resources - Mutual Aid Disaster Relief",
+      "proposed_name": "Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/resources/"
+    },
+    {
+      "id": "auto-directory-source-openteam-open-technology-ecosystem-for-agricultural-management-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "OpenTEAM — Open Technology Ecosystem for Agricultural Management",
+      "proposed_name": "OpenTEAM — Open Technology Ecosystem for Agricultural Management",
+      "website": "https://openteam.community/"
+    },
+    {
+      "id": "auto-network-connector-openteam-and-terran-collective-partner-on-open-source-community-platform-to-supp-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "OpenTEAM and Terran Collective Partner on Open Source Community Platform to Support Soil Health and Regenerative Agriculture – OpenTEAM",
+      "proposed_name": "OpenTEAM and Terran Collective Partner on Open Source Community Platform to Support Soil Health and Regenerative Agriculture – OpenTEAM",
+      "website": "https://openteam.community/openteam-and-terran-collective-partner-on-open-source-community-platform-to-support-soil-health-and-regenerative-agriculture/"
+    },
+    {
+      "id": "auto-network-connector-what-we-do-openteam-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "What We Do – OpenTEAM",
+      "proposed_name": "OpenTEAM",
+      "website": "https://openteam.community/what-we-do/"
+    },
+    {
+      "id": "auto-directory-source-nreca-rural-electric-utilities-consortium-selected-for-transmission-infrastructu-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "NRECA, Rural Electric Utilities Consortium Selected for Transmission Infrastructure Funding - America's Electric Cooperatives",
+      "proposed_name": "NRECA, Rural Electric Utilities Consortium Selected for Transmission Infrastructure Funding - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/nreca-rural-electric-utilities-consortium-selected-for-transmission-infrastructure-funding"
+    },
+    {
+      "id": "auto-directory-source-trainers-transition-movement-maps-groups-hubs-trainers-68747470",
+      "action": "needs-review",
+      "score": 80,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Trainers - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "Trainers - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/trainers/"
+    },
+    {
+      "id": "auto-candidate-org-lead-the-zapatista-army-of-national-liberation-ezln-participedia-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "deep-page-needs-human-review"
+      ],
+      "name": "The Zapatista Army of National Liberation (EZLN) – Participedia",
+      "proposed_name": "The Zapatista Army of National Liberation (EZLN) – Participedia",
+      "website": "https://participedia.net/organization/4963"
+    },
+    {
+      "id": "auto-candidate-org-lead-national-indigenous-congress-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "deep-page-needs-human-review"
+      ],
+      "name": "National Indigenous Congress - Wikipedia",
+      "proposed_name": "National Indigenous Congress - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/National_Indigenous_Congress"
+    },
+    {
+      "id": "auto-network-connector-uncategorized-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Uncategorized // rhizomatica",
+      "proposed_name": "Uncategorized // rhizomatica",
+      "website": "https://www.rhizomatica.org/category/uncategorized/"
+    },
+    {
+      "id": "auto-network-connector-food-sovereignty-ripess-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Food sovereignty – RIPESS",
+      "proposed_name": "Food sovereignty – RIPESS",
+      "website": "https://www.ripess.org/working-areas/food-sovereignty/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-the-platform-cooperativism-consortium-platform-cooperativism-consortium-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The Platform Cooperativism Consortium | Platform Cooperativism Consortium",
+      "proposed_name": "The Platform Cooperativism Consortium | Platform Cooperativism Consortium",
+      "website": "https://platform.coop/about/pcc/"
+    },
+    {
+      "id": "auto-directory-source-cca-global-partners-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "CCA Global Partners – Platform Co-op Directory",
+      "proposed_name": "CCA Global Partners – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/organizations/1829"
+    },
+    {
+      "id": "auto-directory-source-u-s-federation-of-worker-cooperatives-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "U.S. Federation of Worker Cooperatives – Platform Co-op Directory",
+      "proposed_name": "U.S. Federation of Worker Cooperatives – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/organizations/1828"
+    },
+    {
+      "id": "auto-directory-source-cohere-platform-co-op-directory-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Cohere – Platform Co-op Directory",
+      "proposed_name": "Cohere – Platform Co-op Directory",
+      "website": "https://directory.platform.coop/organizations/1797"
+    },
+    {
+      "id": "auto-directory-source-members-of-the-international-cooperative-alliance-ica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Members of the International Cooperative Alliance | ICA",
+      "proposed_name": "ICA",
+      "website": "https://ica.coop/en/our-members/search-our-members"
+    },
+    {
+      "id": "auto-directory-source-alliance-members-ica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Alliance Members | ICA",
+      "proposed_name": "Alliance Members | ICA",
+      "website": "https://ica.coop/en/alliance-members"
+    },
+    {
+      "id": "auto-network-connector-about-international-cooperative-alliance-ica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "About International Cooperative Alliance | ICA",
+      "proposed_name": "ICA",
+      "website": "https://ica.coop/en/about-us/international-cooperative-alliance"
+    },
+    {
+      "id": "auto-directory-source-cooperatives-connect-ica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Cooperatives Connect | ICA",
+      "proposed_name": "Cooperatives Connect | ICA",
+      "website": "https://ica.coop/en/cooperatives-connect"
+    },
+    {
+      "id": "auto-directory-source-icett-members-ica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "ICETT Members | ICA",
+      "proposed_name": "ICETT Members | ICA",
+      "website": "https://ica.coop/en/icett/icett-members"
+    },
+    {
+      "id": "auto-directory-source-our-team-ica-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Our team | ICA",
+      "proposed_name": "Our team | ICA",
+      "website": "https://ica.coop/en/about-us/our-team"
+    },
+    {
+      "id": "auto-directory-source-member-directory-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Member Directory - America's Electric Cooperatives",
+      "proposed_name": "Member Directory - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/our-organization/nreca-member-directory"
+    },
+    {
+      "id": "auto-directory-source-review-our-associate-member-directory-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Review our Associate Member Directory - America's Electric Cooperatives",
+      "proposed_name": "Review our Associate Member Directory - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/for-advertisers/associate-membership/review-associate-member-directory"
+    },
+    {
+      "id": "auto-directory-source-update-or-submit-your-member-listing-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Update or Submit Your Member Listing - America's Electric Cooperatives",
+      "proposed_name": "Update or Submit Your Member Listing - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/for-advertisers/associate-membership/update-submit-associate-member-listing"
+    },
+    {
+      "id": "auto-directory-source-membership-structure-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Membership Structure - America's Electric Cooperatives",
+      "proposed_name": "America's Electric Cooperatives",
+      "website": "https://www.electric.coop/our-organization/membership-structure"
+    },
+    {
+      "id": "auto-network-connector-the-institute-for-local-self-reliance-announces-two-initiatives-to-foster-local--68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The Institute for Local Self-Reliance Announces Two Initiatives to Foster Local Broadband Solutions | Welcome to Community Networks",
+      "proposed_name": "The Institute for Local Self-Reliance Announces Two Initiatives to Foster Local Broadband Solutions | Welcome to Community Networks",
+      "website": "https://communitynets.org/content/institute-local-self-reliance-announces-two-initiatives-foster-local-broadband-solutions"
+    },
+    {
+      "id": "auto-network-connector-christopher-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "christopher | Welcome to Community Networks",
+      "proposed_name": "christopher | Welcome to Community Networks",
+      "website": "https://communitynets.org/users/christopher"
+    },
+    {
+      "id": "auto-directory-source-digital-inclusion-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "digital inclusion | Welcome to Community Networks",
+      "proposed_name": "digital inclusion | Welcome to Community Networks",
+      "website": "https://communitynets.org/tags/digital-inclusion"
+    },
+    {
+      "id": "auto-network-connector-incumbent-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "incumbent | Welcome to Community Networks",
+      "proposed_name": "incumbent | Welcome to Community Networks",
+      "website": "https://mail.communitynets.org/tags/incumbent"
+    },
+    {
+      "id": "auto-network-connector-anchor-institutions-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "anchor institutions | Welcome to Community Networks",
+      "proposed_name": "anchor institutions | Welcome to Community Networks",
+      "website": "https://communitynets.org/tags/anchor-institutions?page=1"
+    },
+    {
+      "id": "auto-directory-source-about-the-solution-library-the-directory-of-sustainability-solutions-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "About the Solution Library - the Directory of Sustainability Solutions",
+      "proposed_name": "the Directory of Sustainability Solutions",
+      "website": "https://ecovillage.org/solutions/about/"
+    },
+    {
+      "id": "auto-directory-source-membership-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Membership | Permaculture Association",
+      "proposed_name": "Permaculture Association",
+      "website": "https://www.permaculture.org.uk/our-work/membership"
+    },
+    {
+      "id": "auto-directory-source-lifetime-membership-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Lifetime Membership | Permaculture Association",
+      "proposed_name": "Lifetime Membership | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/join/lifetime-membership"
+    },
+    {
+      "id": "auto-network-connector-our-track-record-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Our track record | Permaculture Association",
+      "proposed_name": "Our track record | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/our-work/our-track-record"
+    },
+    {
+      "id": "auto-directory-source-california-public-utilities-commission-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "California Public Utilities Commission | Welcome to Community Networks",
+      "proposed_name": "California Public Utilities Commission | Welcome to Community Networks",
+      "website": "https://communitynets.org/tags/tags/california-public-utilities-commission"
+    },
+    {
+      "id": "auto-directory-source-volunteer-in-an-ecovillage-region-or-with-the-international-network-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Volunteer in an Ecovillage, Region, or with the international Network",
+      "proposed_name": "Volunteer in an Ecovillage, Region, or with the international Network",
+      "website": "https://ecovillage.org/get-involved/volunteer/"
+    },
+    {
+      "id": "auto-directory-source-educator-members-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Educator members | Permaculture Association",
+      "proposed_name": "Educator members | Permaculture Association",
+      "website": "https://www.permaculture.org.uk/education/members"
+    },
+    {
+      "id": "auto-candidate-org-lead-digital-equity-inclusion-services-connected-nation-68747470",
+      "action": "needs-review",
+      "score": 75,
+      "reasons": [
+        "deep-page-needs-human-review"
+      ],
+      "name": "Digital Equity & Inclusion | Services | Connected Nation",
+      "proposed_name": "Digital Equity & Inclusion | Services | Connected Nation",
+      "website": "https://connectednation.org/services/digital-empowerment"
+    },
+    {
+      "id": "auto-directory-source-zapatista-army-of-national-liberation-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Zapatista Army of National Liberation - Wikipedia",
+      "proposed_name": "Zapatista Army of National Liberation - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Zapatista_Army_of_National_Liberation"
+    },
+    {
+      "id": "auto-network-connector-zapatista-army-of-national-liberation-ezln-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Zapatista Army of National Liberation (EZLN)",
+      "proposed_name": "Zapatista Army of National Liberation (EZLN)",
+      "website": "https://www.moderninsurgent.org/post/zapatista-army-of-national-liberation-ezln-1"
+    },
+    {
+      "id": "auto-network-connector-from-here-to-autonomy-mexico-s-zapatistas-combine-local-administration-and-natio-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "From Here to Autonomy: Mexico’s Zapatistas Combine Local Administration and National Politics – Planners Network",
+      "proposed_name": "From Here to Autonomy: Mexico’s Zapatistas Combine Local Administration and National Politics – Planners Network",
+      "website": "https://www.plannersnetwork.org/2006/04/from-here-to-autonomy-mexicos-zapatistas-combine-local-administration-and-national-politics/"
+    },
+    {
+      "id": "auto-directory-source-july-2022-openteam-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "July 2022 – OpenTEAM",
+      "proposed_name": "July 2022 – OpenTEAM",
+      "website": "https://openteam.community/2022/07/"
+    },
+    {
+      "id": "auto-directory-source-the-right-of-indigenous-peoples-to-autonomy-or-self-government-united-nations-sp-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The right of indigenous peoples’ to autonomy or self-government | United Nations Special Rapporteur on the rights of indigenous people",
+      "proposed_name": "The right of indigenous peoples’ to autonomy or self-government | United Nations Special Rapporteur on the rights of indigenous people",
+      "website": "https://un.arizona.edu/search-database/right-indigenous-peoples-autonomy-or-self-government"
+    },
+    {
+      "id": "auto-network-connector-gifting-with-integrity-federated-digital-spaces-for-mutual-aid-networks-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Gifting with Integrity: Federated Digital Spaces for Mutual Aid Networks",
+      "proposed_name": "Gifting with Integrity: Federated Digital Spaces for Mutual Aid Networks",
+      "website": "https://bonfirenetworks.org/posts/gifting-with-integrity-federated-digital-spaces-for-mutual-aid-networks/"
+    },
+    {
+      "id": "auto-network-connector-affiliate-with-the-indigenous-anarchist-federation-indigenous-anarchist-federati-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Affiliate with the Indigenous Anarchist Federation – Indigenous Anarchist Federation",
+      "proposed_name": "Affiliate with the Indigenous Anarchist Federation – Indigenous Anarchist Federation",
+      "website": "https://iaf-fai.org/2021/01/21/affiliate-with-the-indigenous-anarchist-federation/"
+    },
+    {
+      "id": "auto-network-connector-on-solidarity-and-autonomy-grassroots-economic-organizing-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "On Solidarity and Autonomy | Grassroots Economic Organizing",
+      "proposed_name": "On Solidarity and Autonomy | Grassroots Economic Organizing",
+      "website": "https://geo.coop/story/solidarity-and-autonomy"
+    },
+    {
+      "id": "auto-directory-source-indigenous-co-operatives-canadian-co-operative-research-network-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Indigenous Co-operatives | Canadian Co-operative Research Network",
+      "proposed_name": "Indigenous Co-operatives | Canadian Co-operative Research Network",
+      "website": "http://ccrn.coop/for-researchers/literature-review/"
+    },
+    {
+      "id": "auto-directory-source-solidarity-los-angeles-solidarity-research-center-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Solidarity Los Angeles - Solidarity Research Center",
+      "proposed_name": "Solidarity Los Angeles - Solidarity Research Center",
+      "website": "https://solidarityresearch.org/project/solidarity-los-angeles/"
+    },
+    {
+      "id": "auto-network-connector-federation-of-sovereign-indigenous-nations-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Federation of Sovereign Indigenous Nations - Wikipedia",
+      "proposed_name": "Federation of Sovereign Indigenous Nations - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Federation_of_Sovereign_Indigenous_Nations"
+    },
+    {
+      "id": "auto-directory-source-tribal-co-management-of-federal-lands-u-s-department-of-the-interior-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Tribal Co-Management of Federal Lands | U.S. Department of the Interior",
+      "proposed_name": "Tribal Co-Management of Federal Lands | U.S. Department of the Interior",
+      "website": "https://www.doi.gov/ocl/tribal-co-management-federal-lands"
+    },
+    {
+      "id": "auto-directory-source-solidarity-economy-co-operatives-uk-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Solidarity Economy | Co-operatives UK",
+      "proposed_name": "Solidarity Economy | Co-operatives UK",
+      "website": "https://www.uk.coop/directory/solidarity-economy"
+    },
+    {
+      "id": "auto-network-connector-solidarity-economy-organisers-network-solidarity-economy-association-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Solidarity Economy Organisers Network – Solidarity Economy Association",
+      "proposed_name": "Solidarity Economy Organisers Network – Solidarity Economy Association",
+      "website": "https://www.solidarityeconomy.coop/portfolio/seon"
+    },
+    {
+      "id": "auto-network-connector-imperial-federation-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Imperial Federation - Wikipedia",
+      "proposed_name": "Imperial Federation - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Imperial_Federation"
+    },
+    {
+      "id": "auto-network-connector-r-cooperatives-on-reddit-what-is-the-purpose-of-a-cooperative-federation-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "r/cooperatives on Reddit: What is the purpose of a cooperative federation?",
+      "proposed_name": "r/cooperatives on Reddit: What is the purpose of a cooperative federation?",
+      "website": "https://www.reddit.com/r/cooperatives/comments/1aytfh5/what_is_the_purpose_of_a_cooperative_federation/"
+    },
+    {
+      "id": "auto-network-connector-u-s-solidarity-economy-network-new-economy-coalition-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "U.S. Solidarity Economy Network - New Economy Coalition",
+      "proposed_name": "U.S. Solidarity Economy Network - New Economy Coalition",
+      "website": "https://neweconomy.net/organization/us-solidarity-economy-network/"
+    },
+    {
+      "id": "auto-directory-source-mutual-aid-hub-community-commons-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Mutual Aid Hub - Community Commons",
+      "proposed_name": "Mutual Aid Hub - Community Commons",
+      "website": "https://www.communitycommons.org/entities/edd8457e-d151-441f-9113-f4a4d04e8cea"
+    },
+    {
+      "id": "auto-network-connector-represent-urban-indigenous-collective-colossal-media-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Represent: Urban Indigenous Collective — Colossal Media",
+      "proposed_name": "Represent: Urban Indigenous Collective — Colossal Media",
+      "website": "https://www.colossalmedia.com/field-notes/represent-uic"
+    },
+    {
+      "id": "auto-directory-source-leadership-ntca-the-rural-broadband-association-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Leadership | NTCA - The Rural Broadband Association",
+      "proposed_name": "Leadership | NTCA - The Rural Broadband Association",
+      "website": "https://www.ntca.org/member-services/governance"
+    },
+    {
+      "id": "auto-network-connector-self-government-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Self-government",
+      "proposed_name": "Self-government",
+      "website": "https://www.rcaanc-cirnac.gc.ca/eng/1100100032275/1529354547314"
+    },
+    {
+      "id": "auto-directory-source-nrtc-wta-advocates-for-rural-broadband-68747470",
+      "action": "needs-review",
+      "score": 70,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "NRTC - WTA Advocates for Rural Broadband",
+      "proposed_name": "NRTC - WTA Advocates for Rural Broadband",
+      "website": "https://members.w-t-a.org/directory/Details/nrtc-3150522"
+    },
+    {
+      "id": "auto-candidate-org-lead-the-history-of-the-congreso-nacional-indigena-cni-68747470",
+      "action": "needs-review",
+      "score": 65,
+      "reasons": [
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The history of the Congreso Nacional Indigena (CNI)",
+      "proposed_name": "The history of the Congreso Nacional Indigena (CNI)",
+      "website": "http://www.hartford-hwp.com/archives/41/index-cba.html"
+    },
+    {
+      "id": "auto-directory-source-local-initiatives-code-for-america-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Local Initiatives — Code for America",
+      "proposed_name": "Local Initiatives — Code for America",
+      "website": "http://brigade.codeforamerica.org/brigades/Code-for-Boulder/"
+    },
+    {
+      "id": "auto-network-connector-resources-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Resources // rhizomatica",
+      "proposed_name": "rhizomatica",
+      "website": "https://www.rhizomatica.org/resources/"
+    },
+    {
+      "id": "auto-network-connector-intercontinental-network-for-the-promotion-of-social-solidarity-economy-ripess-u-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Intercontinental Network for the Promotion of Social Solidarity Economy (RIPESS) – UN Inter-Agency Task Force on Social and Solidarity Economy",
+      "proposed_name": "Intercontinental Network for the Promotion of Social Solidarity Economy (RIPESS) – UN Inter-Agency Task Force on Social and Solidarity Economy",
+      "website": "https://unsse.org/about/observers/ripess/"
+    },
+    {
+      "id": "auto-network-connector-intercontinental-network-for-the-promotion-of-social-solidarity-economy-ripess-s-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Intercontinental network for the promotion of social solidarity economy, RIPESS | socialprotection.org",
+      "proposed_name": "Intercontinental network for the promotion of social solidarity economy, RIPESS | socialprotection.org",
+      "website": "https://socialprotection.org/connect/stakeholders/intercontinental-network-promotion-social-solidarity-economy-ripess"
+    },
+    {
+      "id": "auto-network-connector-about-ripess-ripess-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "About RIPESS – RIPESS",
+      "proposed_name": "RIPESS",
+      "website": "https://www.ripess.org/who-are-we/about-ripess/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-platform-cooperativism-consortium-new-economy-coalition-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Platform Cooperativism Consortium - New Economy Coalition",
+      "proposed_name": "Platform Cooperativism Consortium - New Economy Coalition",
+      "website": "https://neweconomy.net/organization/platform-cooperativism-consortium/"
+    },
+    {
+      "id": "auto-network-connector-international-cooperative-alliance-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "International Cooperative Alliance - Wikipedia",
+      "proposed_name": "International Cooperative Alliance - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/International_Cooperative_Alliance"
+    },
+    {
+      "id": "auto-network-connector-international-co-operative-alliance-ica-un-inter-agency-task-force-on-social-and-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "International Co-operative Alliance (ICA) – UN Inter-Agency Task Force on Social and Solidarity Economy",
+      "proposed_name": "International Co-operative Alliance (ICA) – UN Inter-Agency Task Force on Social and Solidarity Economy",
+      "website": "https://unsse.org/about-2/observers/international-co-operative-alliance-ica/"
+    },
+    {
+      "id": "auto-directory-source-a-new-way-of-working-open-food-network-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "A new way of working - Open Food Network",
+      "proposed_name": "A new way of working - Open Food Network",
+      "website": "https://openfoodnetwork.org/a-new-way-of-working/"
+    },
+    {
+      "id": "auto-directory-source-create-and-manage-a-group-page-ofn-user-guide-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Create and manage a Group page | OFN User Guide",
+      "proposed_name": "Create and manage a Group page | OFN User Guide",
+      "website": "https://guide.openfoodnetwork.org/basic-features/groups/group-page"
+    },
+    {
+      "id": "auto-network-connector-transition-town-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Transition town - Wikipedia",
+      "proposed_name": "Transition town - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Transition_town"
+    },
+    {
+      "id": "auto-directory-source-st-petersburg-transition-initiative-initiative-transition-movement-maps-groups-h-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "St. Petersburg Transition Initiative Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "St. Petersburg Transition Initiative Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/group/st-petersburg-transition-initiative/"
+    },
+    {
+      "id": "auto-directory-source-portland-transition-network-initiative-transition-movement-maps-groups-hubs-trai-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Portland Transition Network Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "Portland Transition Network Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/group/portland-transition-network/"
+    },
+    {
+      "id": "auto-directory-source-toronto-initiative-transition-movement-maps-groups-hubs-trainers-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Toronto Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "Toronto Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/group/toronto/"
+    },
+    {
+      "id": "auto-directory-source-earth-healing-alliance-initiative-transition-movement-maps-groups-hubs-trainers-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "EARTH HEALING ALLIANCE Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "EARTH HEALING ALLIANCE Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/group/earth-healing-alliance/"
+    },
+    {
+      "id": "auto-network-connector-association-for-progressive-communications-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Association for Progressive Communications - Wikipedia",
+      "proposed_name": "Association for Progressive Communications - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Association_for_Progressive_Communications"
+    },
+    {
+      "id": "auto-directory-source-internet-society-isoc-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Internet Society (ISOC) | Association for Progressive Communications",
+      "proposed_name": "Internet Society (ISOC) | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/partner/internet-society-isoc"
+    },
+    {
+      "id": "auto-network-connector-igf-2016-day-0-room-5-isoc-apc-fgv-community-networks-how-to-build-connectivity--68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "IGF 2016 - Day 0 - Room 5 - ISOC APC FGV: Community Networks: How to Build Connectivity? | Internet Governance Forum (IGF)",
+      "proposed_name": "IGF 2016 - Day 0 - Room 5 - ISOC APC FGV: Community Networks: How to Build Connectivity? | Internet Governance Forum (IGF)",
+      "website": "https://www.intgovforum.org/en/content/igf-2016-day-0-room-5-isoc-apc-fgv-community-networks-how-to-build-connectivity"
+    },
+    {
+      "id": "auto-directory-source-apc-community-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "APC community | Association for Progressive Communications",
+      "proposed_name": "APC community | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/apc-community"
+    },
+    {
+      "id": "auto-directory-source-annual-reports-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Annual reports | Association for Progressive Communications",
+      "proposed_name": "Annual reports | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/annual-reports"
+    },
+    {
+      "id": "auto-directory-source-national-rural-electric-cooperative-association-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "National Rural Electric Cooperative Association - Wikipedia",
+      "proposed_name": "National Rural Electric Cooperative Association - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/National_Rural_Electric_Cooperative_Association"
+    },
+    {
+      "id": "auto-directory-source-national-rural-electric-cooperative-association-summary-from-legistorm-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "National Rural Electric Cooperative Association - Summary from LegiStorm",
+      "proposed_name": "National Rural Electric Cooperative Association - Summary from LegiStorm",
+      "website": "https://www.legistorm.com/organization/summary/36219/National_Rural_Electric_Cooperative_Association.html"
+    },
+    {
+      "id": "auto-directory-source-allied-organizations-national-rural-telecommunications-cooperative-nrtc-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Allied Organizations - National Rural Telecommunications Cooperative | NRTC",
+      "proposed_name": "Allied Organizations - National Rural Telecommunications Cooperative | NRTC",
+      "website": "https://www.nrtc.coop/about/allied-organizations/"
+    },
+    {
+      "id": "auto-directory-source-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Land Trust Alliance",
+      "proposed_name": "Land Trust Alliance",
+      "website": "https://landtrustalliance.org/"
+    },
+    {
+      "id": "auto-network-connector-land-trust-alliance-landscape-partnership-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Land Trust Alliance — Landscape Partnership",
+      "proposed_name": "Land Trust Alliance — Landscape Partnership",
+      "website": "https://www.landscapepartnership.org/networks/organizations/land-trust-alliance"
+    },
+    {
+      "id": "auto-network-connector-land-trust-alliance-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Land Trust Alliance - Wikipedia",
+      "proposed_name": "Land Trust Alliance - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Land_Trust_Alliance"
+    },
+    {
+      "id": "auto-network-connector-global-ecovillage-network-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Global Ecovillage Network - Wikipedia",
+      "proposed_name": "Global Ecovillage Network - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Global_Ecovillage_Network"
+    },
+    {
+      "id": "auto-directory-source-permaculture-association-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Permaculture Association - Wikipedia",
+      "proposed_name": "Permaculture Association - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Permaculture_Association_(Britain)"
+    },
+    {
+      "id": "auto-directory-source-home-permaculture-association-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Home | Permaculture Association",
+      "proposed_name": "Permaculture Association",
+      "website": "https://www.permaculture.org.uk/"
+    },
+    {
+      "id": "auto-directory-source-organization-permaculture-association-handwiki-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Organization:Permaculture Association - HandWiki",
+      "proposed_name": "Organization:Permaculture Association - HandWiki",
+      "website": "https://handwiki.org/wiki/Organization:Permaculture_Association"
+    },
+    {
+      "id": "auto-directory-source-mutual-aid-disaster-relief-a-radical-guide-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Mutual Aid Disaster Relief - A Radical Guide",
+      "proposed_name": "Mutual Aid Disaster Relief - A Radical Guide",
+      "website": "https://www.radical-guide.com/listing/mutual-aid-disaster-relief/"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Mutual aid - Wikipedia",
+      "proposed_name": "Mutual aid - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Mutual_aid"
+    },
+    {
+      "id": "auto-network-connector-support-mutual-aid-disaster-relief-action-network-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Support Mutual Aid Disaster Relief - Action Network",
+      "proposed_name": "Support Mutual Aid Disaster Relief - Action Network",
+      "website": "https://actionnetwork.org/fundraising/mutual-aid-disaster-relief"
+    },
+    {
+      "id": "auto-network-connector-via-campesina-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Via Campesina - Wikipedia",
+      "proposed_name": "Via Campesina - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Via_Campesina"
+    },
+    {
+      "id": "auto-directory-source-la-via-campesina-regions-and-member-details-via-campesina-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "La Via Campesina - Regions and Member Details | Via Campesina",
+      "proposed_name": "La Via Campesina - Regions and Member Details | Via Campesina",
+      "website": "https://viacampesina.org/en/members-list/"
+    },
+    {
+      "id": "auto-directory-source-about-la-via-campesina-via-campesina-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "About La Via Campesina | Via Campesina",
+      "proposed_name": "Via Campesina",
+      "website": "https://viacampesina.org/en/international-peasants-voice/"
+    },
+    {
+      "id": "auto-directory-source-food-systems-leaders-openteam-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Food Systems Leaders – OpenTEAM",
+      "proposed_name": "Food Systems Leaders – OpenTEAM",
+      "website": "https://openteam.community/category/food-systems-leaders/"
+    },
+    {
+      "id": "auto-directory-source-march-2-2022-openteam-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "March 2, 2022 – OpenTEAM",
+      "proposed_name": "March 2, 2022 – OpenTEAM",
+      "website": "https://openteam.community/2022/03/02/"
+    },
+    {
+      "id": "auto-network-connector-august-2019-openteam-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "August 2019 – OpenTEAM",
+      "proposed_name": "August 2019 – OpenTEAM",
+      "website": "https://openteam.community/2019/08/"
+    },
+    {
+      "id": "auto-network-connector-about-kc-coalition-for-digital-inclusion-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "About | KC Coalition for Digital Inclusion",
+      "proposed_name": "KC Coalition for Digital Inclusion",
+      "website": "https://digitalinclusionkc.org/about"
+    },
+    {
+      "id": "auto-directory-source-home-digital-inclusion-alliance-san-antonio-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Home - Digital Inclusion Alliance – San Antonio",
+      "proposed_name": "San Antonio",
+      "website": "https://digitalinclusionsa.org/home/"
+    },
+    {
+      "id": "auto-candidate-org-lead-mutual-aid-silicon-valley-dsa-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "article-or-publication-source"
+      ],
+      "name": "Mutual Aid – Silicon Valley DSA",
+      "proposed_name": "Mutual Aid – Silicon Valley DSA",
+      "website": "https://siliconvalleydsa.org/mutual-aid/"
+    },
+    {
+      "id": "auto-network-connector-fixing-the-digital-divide-good-things-foundation-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Fixing The Digital Divide | Good Things Foundation",
+      "proposed_name": "Fixing The Digital Divide | Good Things Foundation",
+      "website": "https://www.goodthingsfoundation.org/"
+    },
+    {
+      "id": "auto-directory-source-cooperatives-build-community-networks-welcome-to-community-networks-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Cooperatives Build Community Networks | Welcome to Community Networks",
+      "proposed_name": "Cooperatives Build Community Networks | Welcome to Community Networks",
+      "website": "https://communitynetworks.org/content/cooperatives-build-community-networks"
+    },
+    {
+      "id": "auto-directory-source-community-owned-microgrids-as-a-model-for-energy-democracy-scenario-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Community-Owned Microgrids as a Model for Energy Democracy → Scenario",
+      "proposed_name": "Community-Owned Microgrids as a Model for Energy Democracy → Scenario",
+      "website": "https://prism.sustainability-directory.com/scenario/community-owned-microgrids-as-a-model-for-energy-democracy/"
+    },
+    {
+      "id": "auto-directory-source-introduction-gsef-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Introduction | GSEF",
+      "proposed_name": "Introduction | GSEF",
+      "website": "https://www.gsef-net.org/en/introduction"
+    },
+    {
+      "id": "auto-directory-source-community-networks-mapping-in-asia-and-the-pacific-isoc-apac-free-download-borro-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Community Networks Mapping In Asia And The Pacific : ISOC APAC : Free Download, Borrow, and Streaming : Internet Archive",
+      "proposed_name": "Community Networks Mapping In Asia And The Pacific : ISOC APAC : Free Download, Borrow, and Streaming : Internet Archive",
+      "website": "https://archive.org/details/community-networks-mapping-in-asia-and-the-pacific"
+    },
+    {
+      "id": "auto-network-connector-marc-leadership-marc-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "MARC Leadership | MARC",
+      "proposed_name": "MARC Leadership | MARC",
+      "website": "https://www.marc.org/about-marc/staff/marc-leadership"
+    },
+    {
+      "id": "auto-directory-source-transition-town-port-washington-initiative-transition-movement-maps-groups-hubs--68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Transition Town Port Washington Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "Transition Town Port Washington Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/group/transition-town-port-washington/"
+    },
+    {
+      "id": "auto-directory-source-sustainable-devizes-initiative-transition-movement-maps-groups-hubs-trainers-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Sustainable Devizes Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "proposed_name": "Sustainable Devizes Initiative - Transition Movement maps - Groups, hubs & trainers",
+      "website": "https://maps.transitionnetwork.org/group/sustainable-devizes/"
+    },
+    {
+      "id": "auto-network-connector-national-rural-electric-cooperative-association-nreca-nasba-registry-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "National Rural Electric Cooperative Association (NRECA) - NASBA Registry",
+      "proposed_name": "National Rural Electric Cooperative Association (NRECA) - NASBA Registry",
+      "website": "https://www.nasbaregistry.org/exhibitors/national-rural-electric-cooperative-association-nreca"
+    },
+    {
+      "id": "auto-network-connector-universal-networks-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Universal Networks",
+      "proposed_name": "Universal Networks",
+      "website": "https://www.universalnetworks.co.uk/supporting-connection-wellbeing-and-independence-within-the-uk-elderly-community/"
+    },
+    {
+      "id": "auto-directory-source-cybersecurity-and-grid-resilience-america-s-electric-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 60,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Cybersecurity and Grid Resilience - America's Electric Cooperatives",
+      "proposed_name": "Cybersecurity and Grid Resilience - America's Electric Cooperatives",
+      "website": "https://www.electric.coop/issues-and-policy/cybersecurity-and-grid-resilience"
+    },
+    {
+      "id": "auto-network-connector-chiapas-support-committee-home-of-the-compa-ero-manuel-blog-on-zapatistas-mexico-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Chiapas Support Committee | Home of the Compañero Manuel blog on zapatistas & mexico",
+      "proposed_name": "Chiapas Support Committee | Home of the Compañero Manuel blog on zapatistas & mexico",
+      "website": "https://chiapas-support.org/"
+    },
+    {
+      "id": "auto-directory-source-u-s-solidarity-economy-network-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "U.S. Solidarity Economy Network",
+      "proposed_name": "U.S. Solidarity Economy Network",
+      "website": "https://ussen.org/"
+    },
+    {
+      "id": "auto-directory-source-national-digital-navigator-corps-national-digital-inclusion-alliance-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "National Digital Navigator Corps - National Digital Inclusion Alliance",
+      "proposed_name": "National Digital Navigator Corps - National Digital Inclusion Alliance",
+      "website": "https://www.digitalinclusion.org/digital-navigator-corps/"
+    },
+    {
+      "id": "auto-directory-source-georgia-mutual-aid-networks-local-support-community-resources-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Georgia Mutual Aid Networks - Local Support & Community Resources",
+      "proposed_name": "Georgia Mutual Aid Networks - Local Support & Community Resources",
+      "website": "https://organize.directory/georgia"
+    },
+    {
+      "id": "auto-directory-source-atlanta-mutual-aid-networks-local-support-community-resources-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Atlanta Mutual Aid Networks - Local Support & Community Resources",
+      "proposed_name": "Atlanta Mutual Aid Networks - Local Support & Community Resources",
+      "website": "https://organize.directory/atlanta"
+    },
+    {
+      "id": "auto-directory-source-featured-resource-federation-of-southern-cooperatives-land-assistance-fund-agrar-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Featured Resource: Federation of Southern Cooperatives Land Assistance Fund - Agrarian Trust",
+      "proposed_name": "Featured Resource: Federation of Southern Cooperatives Land Assistance Fund - Agrarian Trust",
+      "website": "https://www.agrariantrust.org/featured-resource-federation-of-southern-cooperatives-land-assistance-fund/"
+    },
+    {
+      "id": "auto-directory-source-directory-solidarity-club-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Directory – Solidarity Club",
+      "proposed_name": "Solidarity Club",
+      "website": "https://solidarityclub.org/directory/"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-la-network-mutual-aid-la-network-is-a-connector-and-information-hub-f-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Mutual Aid LA Network – Mutual Aid LA Network is a connector and information hub for mutual aid efforts across Los Angeles.",
+      "proposed_name": "Mutual Aid LA Network – Mutual Aid LA Network is a connector and information hub for mutual aid efforts across Los Angeles.",
+      "website": "https://mutualaidla.org/"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-resources-spark-reproductive-justice-now-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Mutual Aid Resources – SPARK Reproductive Justice NOW",
+      "proposed_name": "Mutual Aid Resources – SPARK Reproductive Justice NOW",
+      "website": "https://sparkrj.org/mutual-aid-resources/"
+    },
+    {
+      "id": "auto-network-connector-mutual-aid-hub-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Mutual Aid Hub",
+      "proposed_name": "Mutual Aid Hub",
+      "website": "https://www.mutualaidhub.org/"
+    },
+    {
+      "id": "auto-directory-source-home-ntca-the-rural-broadband-association-68747470",
+      "action": "needs-review",
+      "score": 55,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "article-or-publication-source"
+      ],
+      "name": "Home | NTCA - The Rural Broadband Association",
+      "proposed_name": "The Rural Broadband Association",
+      "website": "https://www.ntca.org/"
+    },
+    {
+      "id": "auto-network-connector-federation-of-southern-cooperatives-land-assistance-fund-east-point-ga-facebook-68747470",
+      "action": "needs-review",
+      "score": 53,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "social-or-event-page"
+      ],
+      "name": "Federation of Southern Cooperatives/Land Assistance Fund | East Point GA | Facebook",
+      "proposed_name": "Federation of Southern Cooperatives/Land Assistance Fund | East Point GA | Facebook",
+      "website": "https://www.facebook.com/federationsoutherncooperatives/"
+    },
+    {
+      "id": "auto-directory-source-open-food-network-p2p-foundation-wiki-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Open Food Network - P2P Foundation Wiki",
+      "proposed_name": "Open Food Network - P2P Foundation Wiki",
+      "website": "https://wiki.p2pfoundation.net/Open_Food_Network"
+    },
+    {
+      "id": "auto-network-connector-open-food-network-usa-open-collective-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Open Food Network USA - Open Collective",
+      "proposed_name": "Open Food Network USA - Open Collective",
+      "website": "https://opencollective.com/ofnusa"
+    },
+    {
+      "id": "auto-network-connector-network-phoenixville-area-transition-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Network — Phoenixville Area Transition",
+      "proposed_name": "Network — Phoenixville Area Transition",
+      "website": "https://www.pat.community/partners"
+    },
+    {
+      "id": "auto-network-connector-transition-alliance-advocates-for-children-of-new-york-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Transition Alliance - Advocates for Children of New York",
+      "proposed_name": "Transition Alliance - Advocates for Children of New York",
+      "website": "https://advocatesforchildren.org/transition-alliance/"
+    },
+    {
+      "id": "auto-network-connector-institute-for-local-self-reliance-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Institute for Local Self-Reliance",
+      "proposed_name": "Institute for Local Self-Reliance",
+      "website": "https://ilsr.org/"
+    },
+    {
+      "id": "auto-directory-source-energy-equity-diversity-and-inclusion-at-mce-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Energy Equity, Diversity, and Inclusion at MCE",
+      "proposed_name": "Energy Equity, Diversity, and Inclusion at MCE",
+      "website": "https://mcecleanenergy.org/climate-justice/"
+    },
+    {
+      "id": "auto-network-connector-community-power-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Community Power",
+      "proposed_name": "Community Power",
+      "website": "https://www.communitypowermn.org/"
+    },
+    {
+      "id": "auto-network-connector-empowering-nh-communities-cpcnh-community-power-nh-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Empowering NH Communities | CPCNH – Community Power NH",
+      "proposed_name": "Empowering NH Communities | CPCNH – Community Power NH",
+      "website": "https://www.communitypowernh.gov/"
+    },
+    {
+      "id": "auto-network-connector-la-via-campesina-8th-international-conference-national-family-farm-coalition-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "La Via Campesina 8th International Conference - National Family Farm Coalition",
+      "proposed_name": "La Via Campesina 8th International Conference - National Family Farm Coalition",
+      "website": "https://nffc.net/la-via-campesina-8th-international-conference/"
+    },
+    {
+      "id": "auto-network-connector-gsef-the-global-platform-for-promoting-social-economy-68747470",
+      "action": "needs-review",
+      "score": 50,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "GSEF | The Global platform for promoting social economy",
+      "proposed_name": "GSEF | The Global platform for promoting social economy",
+      "website": "https://www.gsef-net.org/en"
+    },
+    {
+      "id": "auto-network-connector-so-much-going-on-rhizomatica-68747470",
+      "action": "needs-review",
+      "score": 45,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "So much going on! // rhizomatica",
+      "proposed_name": "So much going on! // rhizomatica",
+      "website": "https://www.rhizomatica.org/so-much-going-on/"
+    },
+    {
+      "id": "auto-network-connector-international-permaculture-collaborative-laboratory-a-collaborative-permaculture-68747470",
+      "action": "needs-review",
+      "score": 45,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "International Permaculture Collaborative Laboratory | A collaborative Permaculture Space",
+      "proposed_name": "International Permaculture Collaborative Laboratory | A collaborative Permaculture Space",
+      "website": "https://perma.earth/"
+    },
+    {
+      "id": "auto-network-connector-national-rural-telecommunications-cooperative-nrtc-national-rural-telecommunicat-68747470",
+      "action": "needs-review",
+      "score": 45,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "National Rural Telecommunications Cooperative | NRTC - National Rural Telecommunications Cooperative | NRTC",
+      "proposed_name": "National Rural Telecommunications Cooperative | NRTC - National Rural Telecommunications Cooperative | NRTC",
+      "website": "https://www.nrtc.coop/"
+    },
+    {
+      "id": "auto-directory-source-rural-electric-coops-101-rural-electric-coop-toolkit-68747470",
+      "action": "needs-review",
+      "score": 45,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Rural Electric Coops 101 — Rural Electric Coop Toolkit",
+      "proposed_name": "Rural Electric Coops 101 — Rural Electric Coop Toolkit",
+      "website": "https://www.electriccooporganizing.org/rec101"
+    },
+    {
+      "id": "auto-directory-source-code-for-kc-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Code for KC | Kansas City Digital Drive",
+      "proposed_name": "Code for KC | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/project/codeforkc/"
+    },
+    {
+      "id": "auto-network-connector-rhizomatica-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Rhizomatica | Association for Progressive Communications",
+      "proposed_name": "Rhizomatica | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/rhizomatica-1"
+    },
+    {
+      "id": "auto-network-connector-mexico-global-information-society-watch-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Mexico | Global Information Society Watch",
+      "proposed_name": "Mexico | Global Information Society Watch",
+      "website": "https://giswatch.org/en/country-report/infrastructure/mexico"
+    },
+    {
+      "id": "auto-directory-source-land-trust-alliance-membership-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Land Trust Alliance membership - Land Trust Alliance",
+      "proposed_name": "Land Trust Alliance membership - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/membership"
+    },
+    {
+      "id": "auto-directory-source-affiliate-member-directory-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Affiliate Member Directory - Land Trust Alliance",
+      "proposed_name": "Affiliate Member Directory - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/connect/affiliates"
+    },
+    {
+      "id": "auto-directory-source-membership-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Membership - Land Trust Alliance",
+      "proposed_name": "Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/membership/alliance-membership"
+    },
+    {
+      "id": "auto-network-connector-transformations-land-trusts-share-the-alliance-spark-that-led-to-change-land-tru-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Transformations: Land trusts share the Alliance \"spark\" that led to change - Land Trust Alliance",
+      "proposed_name": "Transformations: Land trusts share the Alliance \"spark\" that led to change - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/learn/explore/transformations-land-trusts-share-the-alliance-spark-that-led-to-change"
+    },
+    {
+      "id": "auto-network-connector-connect-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Connect - Land Trust Alliance",
+      "proposed_name": "Connect - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/connect"
+    },
+    {
+      "id": "auto-directory-source-conservation-partners-llc-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Conservation Partners, LLC - Land Trust Alliance",
+      "proposed_name": "Conservation Partners, LLC - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/connect/affiliates/conservation-partners-llc"
+    },
+    {
+      "id": "auto-directory-source-member-benefits-land-trust-alliance-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Member benefits - Land Trust Alliance",
+      "proposed_name": "Member benefits - Land Trust Alliance",
+      "website": "https://landtrustalliance.org/resources/membership/alliance-membership/benefits"
+    },
+    {
+      "id": "auto-directory-source-north-america-genna-global-ecovillage-network-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "North America (GENNA) - Global Ecovillage Network",
+      "proposed_name": "North America (GENNA) - Global Ecovillage Network",
+      "website": "https://ecovillage.org/region/genna/"
+    },
+    {
+      "id": "auto-directory-source-aims-goals-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Aims & Goals",
+      "proposed_name": "Aims & Goals",
+      "website": "https://ecovillage.org/our-work/research-ecovillages/gen-research-aims/"
+    },
+    {
+      "id": "auto-candidate-org-lead-indigenous-autonomy-for-grassroots-development-cultural-survival-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Indigenous Autonomy for Grassroots Development | Cultural Survival",
+      "proposed_name": "Indigenous Autonomy for Grassroots Development | Cultural Survival",
+      "website": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/indigenous-autonomy-grassroots-development"
+    },
+    {
+      "id": "auto-network-connector-national-digital-inclusion-alliance-columbus-oh-cause-iq-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "National Digital Inclusion Alliance | Columbus, OH | Cause IQ",
+      "proposed_name": "National Digital Inclusion Alliance | Columbus, OH | Cause IQ",
+      "website": "https://www.causeiq.com/organizations/national-digital-inclusion-alliance,822753773/"
+    },
+    {
+      "id": "auto-candidate-org-lead-indigenous-territorial-autonomy-and-self-government-in-the-diverse-americas-iwgi-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Indigenous Territorial Autonomy and Self-government in the Diverse Americas - IWGIA - International Work Group for Indigenous Affairs",
+      "proposed_name": "Indigenous Territorial Autonomy and Self-government in the Diverse Americas - IWGIA - International Work Group for Indigenous Affairs",
+      "website": "https://iwgia.org/en/resources/publications/5288-indigenous-territorial-autonomy-and-self-government-in-the-diverse-americas.html"
+    },
+    {
+      "id": "auto-candidate-org-lead-leo-michigan-digital-equity-and-inclusion-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "LEO - Michigan Digital Equity and Inclusion",
+      "proposed_name": "LEO - Michigan Digital Equity and Inclusion",
+      "website": "https://www.michigan.gov/leo/bureaus-agencies/mihi/michigan-digital-inclusion-resources"
+    },
+    {
+      "id": "auto-directory-source-qa-com-qa-s-diversity-inclusion-initiatives-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "qa.com | QA's Diversity & Inclusion initiatives",
+      "proposed_name": "qa.com | QA's Diversity & Inclusion initiatives",
+      "website": "https://www.qa.com/about/diversity-and-inclusion/"
+    },
+    {
+      "id": "auto-network-connector-south-australian-aboriginal-community-controlled-organisation-network-attorney-g-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "South Australian Aboriginal Community Controlled Organisation Network | Attorney-General's Department",
+      "proposed_name": "South Australian Aboriginal Community Controlled Organisation Network | Attorney-General's Department",
+      "website": "https://www.agd.sa.gov.au/aboriginal-affairs-and-reconciliation/closing-the-gap/south-australian-aboriginal-community-controlled-organisations-network"
+    },
+    {
+      "id": "auto-network-connector-what-is-the-national-digital-inclusion-network-local-digital-support-good-things-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "What Is The National Digital Inclusion Network | Local Digital Support | Good Things Foundation",
+      "proposed_name": "What Is The National Digital Inclusion Network | Local Digital Support | Good Things Foundation",
+      "website": "https://www.goodthingsfoundation.org/our-services/national-digital-inclusion-network"
+    },
+    {
+      "id": "auto-candidate-org-lead-indigenous-peoples-experiences-of-autonomy-and-self-determination-in-nepal-iwgia-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Indigenous Peoples’ Experiences of Autonomy and Self-Determination in Nepal - IWGIA - International Work Group for Indigenous Affairs",
+      "proposed_name": "Indigenous Peoples’ Experiences of Autonomy and Self-Determination in Nepal - IWGIA - International Work Group for Indigenous Affairs",
+      "website": "https://iwgia.org/en/resources/publications/5583-indigenous-peoples-experiences-autonomy-self-determination-nepal.html"
+    },
+    {
+      "id": "auto-candidate-org-lead-indigenous-peoples-and-autonomy-in-mexico-cultural-survival-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Indigenous Peoples and Autonomy in Mexico | Cultural Survival",
+      "proposed_name": "Indigenous Peoples and Autonomy in Mexico | Cultural Survival",
+      "website": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/indigenous-peoples-and-autonomy-mexico"
+    },
+    {
+      "id": "auto-network-connector-charity-digital-products-join-the-national-digital-inclusion-network-use-free-se-68747470",
+      "action": "needs-review",
+      "score": 40,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Charity Digital - Products - Join the National Digital Inclusion Network & use free services to help people get online",
+      "proposed_name": "Charity Digital - Products - Join the National Digital Inclusion Network & use free services to help people get online",
+      "website": "https://charitydigital.org.uk/products/the-national-digital-inclusion-network"
+    },
+    {
+      "id": "auto-network-connector-ini-augustine-on-mutual-aid-and-community-connectivity-building-for-digital-equi-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Ini Augustine on Mutual Aid and Community Connectivity - Building for Digital Equity Podcast Episode 11 | Welcome to Community Networks",
+      "proposed_name": "Ini Augustine on Mutual Aid and Community Connectivity - Building for Digital Equity Podcast Episode 11 | Welcome to Community Networks",
+      "website": "https://communitynets.org/content/ini-augustine-mutual-aid-and-community-connectivity-building-digital-equity-podcast-episode"
+    },
+    {
+      "id": "auto-network-connector-community-care-during-austerity-mutual-aid-and-online-connection-among-disabled--68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Community Care During Austerity: Mutual Aid and Online Connection Among Disabled Americans",
+      "proposed_name": "Community Care During Austerity: Mutual Aid and Online Connection Among Disabled Americans",
+      "website": "https://digitalcommons.georgiasouthern.edu/etd/3123/"
+    },
+    {
+      "id": "auto-network-connector-autonomy-of-indigenous-peoples-in-the-federation-of-malaysia-a-tale-of-three-ins-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Autonomy of Indigenous peoples in the Federation of Malaysia: a tale of three institutional settings: Territory, Politics, Governance: Vol 12, No 5",
+      "proposed_name": "Autonomy of Indigenous peoples in the Federation of Malaysia: a tale of three institutional settings: Territory, Politics, Governance: Vol 12, No 5",
+      "website": "https://www.tandfonline.com/doi/abs/10.1080/21622671.2022.2056077"
+    },
+    {
+      "id": "auto-directory-source-solidarity-economy-directory-the-center-for-global-justice-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Solidarity Economy Directory | The Center for Global Justice",
+      "proposed_name": "Solidarity Economy Directory | The Center for Global Justice",
+      "website": "https://globaljusticecenter.org/solidarity-economy-directory/International"
+    },
+    {
+      "id": "auto-network-connector-osgoode-hall-law-school-of-york-university-osgoode-digital-commons-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Osgoode Hall Law School of York University Osgoode Digital Commons",
+      "proposed_name": "Osgoode Hall Law School of York University Osgoode Digital Commons",
+      "website": "https://digitalcommons.osgoode.yorku.ca/cgi/viewcontent.cgi?article=1196&context=clpe"
+    },
+    {
+      "id": "auto-directory-source-indigenous-metadata-resources-program-for-cooperative-cataloging-pcc-lyrasis-wik-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Indigenous Metadata Resources - Program for Cooperative Cataloging (PCC) - LYRASIS Wiki",
+      "proposed_name": "Indigenous Metadata Resources - Program for Cooperative Cataloging (PCC) - LYRASIS Wiki",
+      "website": "https://wiki.lyrasis.org/display/PFCCP/Indigenous+Metadata+Resources"
+    },
+    {
+      "id": "auto-network-connector-southern-alliance-for-indigenous-resources-ilc-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "SOUTHERN ALLIANCE FOR INDIGENOUS RESOURCES - ILC",
+      "proposed_name": "SOUTHERN ALLIANCE FOR INDIGENOUS RESOURCES - ILC",
+      "website": "https://www.landcoalition.org/en/our-network/southern-alliance-for-indigenous-resources/"
+    },
+    {
+      "id": "auto-directory-source-solidarity-economy-map-directory-u-s-solidarity-economy-network-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Solidarity Economy Map & Directory – U.S. Solidarity Economy Network",
+      "proposed_name": "Solidarity Economy Map & Directory – U.S. Solidarity Economy Network",
+      "website": "https://ussen.org/resources/solidarity-economy-map-directory/"
+    },
+    {
+      "id": "auto-directory-source-12-ways-to-create-effective-mutual-aid-networks-that-strengthen-communities-alwa-68747470",
+      "action": "needs-review",
+      "score": 35,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "12 Ways to Create Effective Mutual Aid Networks That Strengthen Communities - AlwaysReadyHQ",
+      "proposed_name": "12 Ways to Create Effective Mutual Aid Networks That Strengthen Communities - AlwaysReadyHQ",
+      "website": "https://www.alwaysreadyhq.com/9626/creating-effective-mutual-aid-networks/"
+    },
+    {
+      "id": "auto-network-connector-beyond-covid19-emergency-food-sovereignty-and-the-right-to-food-ripess-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "article-or-publication-source"
+      ],
+      "name": "Beyond COVID19 emergency: Food sovereignty and the right to food – RIPESS",
+      "proposed_name": "Beyond COVID19 emergency: Food sovereignty and the right to food – RIPESS",
+      "website": "https://www.ripess.org/article-beyond-covid19-emergency-food-sovereignty-and-the-right-to-food/?lang=en"
+    },
+    {
+      "id": "auto-network-connector-the-transition-network-inc-guidestar-profile-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The Transition Network Inc. - GuideStar Profile",
+      "proposed_name": "The Transition Network Inc. - GuideStar Profile",
+      "website": "https://www.guidestar.org/profile/13-4116831"
+    },
+    {
+      "id": "auto-directory-source-the-transition-network-organization-idealist-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The Transition Network - Organization - Idealist",
+      "proposed_name": "The Transition Network - Organization - Idealist",
+      "website": "https://www.idealist.org/en/nonprofit/cd18824f40314d0dbf92d6a2b812598f-the-transition-network-new-york"
+    },
+    {
+      "id": "auto-directory-source-pierce-county-interagency-transition-network-pierce-county-wa-official-website-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Pierce County Interagency Transition Network | Pierce County, WA - Official Website",
+      "proposed_name": "Pierce County Interagency Transition Network",
+      "website": "https://www.piercecountywa.gov/8065/Pierce-County-Interagency-Transition-Net"
+    },
+    {
+      "id": "auto-network-connector-meet-the-member-transition-network-rapid-transition-alliance-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Meet the Member- Transition Network | Rapid Transition Alliance",
+      "proposed_name": "Meet the Member- Transition Network | Rapid Transition Alliance",
+      "website": "https://rapidtransition.org/commentaries/meet-the-member-transition-network/"
+    },
+    {
+      "id": "auto-directory-source-wikidata-sparql-query-service-queries-examples-advanced-wikidata-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Wikidata:SPARQL query service/queries/examples/advanced - Wikidata",
+      "proposed_name": "Wikidata:SPARQL query service/queries/examples/advanced - Wikidata",
+      "website": "https://www.wikidata.org/wiki/Wikidata:SPARQL_query_service/queries/examples/advanced"
+    },
+    {
+      "id": "auto-directory-source-wikidata-wikiproject-nfdi-sparql-queries-wikidata-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Wikidata:WikiProject NFDI/SPARQL-queries - Wikidata",
+      "proposed_name": "Wikidata:WikiProject NFDI/SPARQL-queries - Wikidata",
+      "website": "https://www.wikidata.org/wiki/Wikidata:WikiProject_NFDI/SPARQL-queries"
+    },
+    {
+      "id": "auto-network-connector-institute-for-local-self-reliance-influencewatch-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Institute for Local Self-Reliance - InfluenceWatch",
+      "proposed_name": "Institute for Local Self-Reliance - InfluenceWatch",
+      "website": "https://www.influencewatch.org/non-profit/institute-for-local-self-reliance/"
+    },
+    {
+      "id": "auto-network-connector-in-the-news-mutual-aid-disaster-relief-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "article-or-publication-source"
+      ],
+      "name": "In The News - Mutual Aid Disaster Relief",
+      "proposed_name": "In The News - Mutual Aid Disaster Relief",
+      "website": "https://mutualaiddisasterrelief.org/in-the-news/"
+    },
+    {
+      "id": "auto-directory-source-rhizomatica-communications-guidestar-profile-68747470",
+      "action": "needs-review",
+      "score": 30,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Rhizomatica Communications - GuideStar Profile",
+      "proposed_name": "Rhizomatica Communications - GuideStar Profile",
+      "website": "https://www.guidestar.org/profile/82-2312281"
+    },
+    {
+      "id": "auto-directory-source-platform-cooperative-wikipedia-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Platform cooperative - Wikipedia",
+      "proposed_name": "Platform cooperative - Wikipedia",
+      "website": "https://en.wikipedia.org/wiki/Platform_cooperative"
+    },
+    {
+      "id": "auto-directory-source-directory-of-the-ecosystem-platform-cooperativism-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Directory of the ecosystem: Platform Cooperativism",
+      "proposed_name": "Directory of the ecosystem: Platform Cooperativism",
+      "website": "http://platformcoop.net/resources/directory"
+    },
+    {
+      "id": "auto-network-connector-platform-cooperatives-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Platform Cooperatives",
+      "proposed_name": "Platform Cooperatives",
+      "website": "https://uwcc.wisc.edu/resources/platform-cooperatives/"
+    },
+    {
+      "id": "auto-directory-source-team-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Team | Association for Progressive Communications",
+      "proposed_name": "Team | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/about/people/team"
+    },
+    {
+      "id": "auto-directory-source-global-ecovillage-network-gen-on-climatescape-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Global Ecovillage Network (GEN) on Climatescape",
+      "proposed_name": "Global Ecovillage Network (GEN) on Climatescape",
+      "website": "https://climatescape.org/organizations/global-ecovillage-network-gen/"
+    },
+    {
+      "id": "auto-network-connector-the-international-permaculture-network-of-the-americas-department-of-economic-an-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "The International Permaculture Network of the Americas | Department of Economic and Social Affairs",
+      "proposed_name": "The International Permaculture Network of the Americas | Department of Economic and Social Affairs",
+      "website": "https://sdgs.un.org/partnerships/international-permaculture-network-americas"
+    },
+    {
+      "id": "auto-network-connector-faq-glossary-openteam-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "FAQ & Glossary – OpenTEAM",
+      "proposed_name": "FAQ & Glossary – OpenTEAM",
+      "website": "https://openteam.community/educational-resources/faq/"
+    },
+    {
+      "id": "auto-directory-source-openteam-community-openteam-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "OpenTEAM Community – OpenTEAM",
+      "proposed_name": "OpenTEAM Community – OpenTEAM",
+      "website": "https://openteam.community/bwl-knowledge-base-category/openteam-community/"
+    },
+    {
+      "id": "auto-network-connector-new-investments-stronger-grids-elevating-rural-electric-cooperative-security-cis-68747470",
+      "action": "needs-review",
+      "score": 25,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "New Investments, Stronger Grids: Elevating Rural Electric Cooperative Security - Cisco Blogs",
+      "proposed_name": "New Investments, Stronger Grids: Elevating Rural Electric Cooperative Security - Cisco Blogs",
+      "website": "https://blogs.cisco.com/industries/new-investments-stronger-grids-elevating-rural-electric-cooperative-security"
+    },
+    {
+      "id": "auto-network-connector-ripess-intercontinental-network-for-the-promotion-of-social-solidarity-economy-l-68747470",
+      "action": "needs-review",
+      "score": 23,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "social-or-event-page",
+        "deep-page-needs-human-review"
+      ],
+      "name": "RIPESS - Intercontinental Network for the Promotion of Social Solidarity Economy | LinkedIn",
+      "proposed_name": "RIPESS - Intercontinental Network for the Promotion of Social Solidarity Economy | LinkedIn",
+      "website": "https://www.linkedin.com/company/ripess"
+    },
+    {
+      "id": "auto-network-connector-international-cooperative-alliance-linkedin-68747470",
+      "action": "needs-review",
+      "score": 23,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "social-or-event-page",
+        "deep-page-needs-human-review"
+      ],
+      "name": "International Cooperative Alliance | LinkedIn",
+      "proposed_name": "International Cooperative Alliance | LinkedIn",
+      "website": "https://www.linkedin.com/company/international-cooperative-alliance"
+    },
+    {
+      "id": "auto-network-connector-our-focus-68747470",
+      "action": "needs-review",
+      "score": 15,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Our Focus",
+      "proposed_name": "Our Focus",
+      "website": "https://ilsr.org/our-focus/"
+    },
+    {
+      "id": "auto-network-connector-community-power-in-action-mce-s-coalition-tackles-energy-affordability-mce-blog-68747470",
+      "action": "needs-review",
+      "score": 15,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Community Power in Action: MCE’s Coalition Tackles Energy Affordability - MCE Blog",
+      "proposed_name": "Community Power in Action: MCE’s Coalition Tackles Energy Affordability - MCE Blog",
+      "website": "https://mcecleanenergy.org/community-power-in-action-mces-coalition-tackles-energy-affordability/"
+    },
+    {
+      "id": "auto-directory-source-community-networks-newsletter-lessons-and-challenges-from-communities-balancing--68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Community networks newsletter: Lessons and challenges from communities balancing power | Association for Progressive Communications",
+      "proposed_name": "Community networks newsletter: Lessons and challenges from communities balancing power | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/community-networks-newsletter-lessons-and-challenges-communities-balancing-power"
+    },
+    {
+      "id": "auto-network-connector-community-networks-newsletter-reflections-on-the-path-towards-community-centred--68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Community networks newsletter: Reflections on the path towards community-centred connectivity | Association for Progressive Communications",
+      "proposed_name": "Community networks newsletter: Reflections on the path towards community-centred connectivity | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/community-networks-newsletter-reflections-path-towards-community-centred-connectivity"
+    },
+    {
+      "id": "auto-network-connector-community-networks-newsletter-bridging-global-and-local-for-meaningful-connectiv-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Community networks newsletter: Bridging global and local for meaningful connectivity during the IGF and WSIS+20 | Association for Progressive Communications",
+      "proposed_name": "Community networks newsletter: Bridging global and local for meaningful connectivity during the IGF and WSIS+20 | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/community-networks-newsletter-bridging-global-and-local-meaningful-connectivity-during-igf-and"
+    },
+    {
+      "id": "auto-directory-source-2025-july-news-wrap-updates-from-lvc-members-worldwide-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "2025 | July News Wrap : Updates from LVC members worldwide",
+      "proposed_name": "2025 | July News Wrap : Updates from LVC members worldwide",
+      "website": "https://viacampesina.org/en/2025/08/2025-july-news-wrap-updates-from-lvc-members-worldwide/"
+    },
+    {
+      "id": "auto-candidate-org-lead-the-cooperative-model-advances-indigenous-development-1-1-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "THE COOPERATIVE MODEL ADVANCES INDIGENOUS DEVELOPMENT 1 1",
+      "proposed_name": "THE COOPERATIVE MODEL ADVANCES INDIGENOUS DEVELOPMENT 1 1",
+      "website": "https://www.uwinnipeg.ca/cooperative-enterprises/docs/The%20cooperative%20model%20advances%20indigenous%20development%20-%20Neechi%20Commons%20case%20study.pdf"
+    },
+    {
+      "id": "auto-candidate-org-lead-a-brief-survey-of-indigenous-co-ops-in-canada-co-operatives-first-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "A brief survey of Indigenous Co-ops in Canada • Co-operatives First",
+      "proposed_name": "A brief survey of Indigenous Co-ops in Canada • Co-operatives First",
+      "website": "https://cooperativesfirst.com/blog/2018/07/20/context-and-opportunity-a-brief-survey-of-indigenous-co-ops-in-canada/"
+    },
+    {
+      "id": "auto-candidate-org-lead-when-mutual-aid-from-other-utilities-creates-confusion-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "When Mutual Aid from Other Utilities Creates Confusion",
+      "proposed_name": "When Mutual Aid from Other Utilities Creates Confusion",
+      "website": "https://www.ge.com/digital/blog/helping-helpers-when-mutual-aid-other-utilities-creates-confusion"
+    },
+    {
+      "id": "auto-candidate-org-lead-meanings-of-indigenous-autonomy-between-identity-authority-and-integration-scien-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Meanings of indigenous autonomy: Between identity, authority, and integration - ScienceDirect",
+      "proposed_name": "Meanings of indigenous autonomy: Between identity, authority, and integration - ScienceDirect",
+      "website": "https://www.sciencedirect.com/science/article/pii/S0016718523002427"
+    },
+    {
+      "id": "auto-candidate-org-lead-1-discussion-paper-indigenous-peoples-autonomy-and-self-governance-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "1 Discussion Paper Indigenous Peoples’ Autonomy and Self-Governance",
+      "proposed_name": "1 Discussion Paper Indigenous Peoples’ Autonomy and Self-Governance",
+      "website": "https://www.un.org/development/desa/indigenouspeoples/wp-content/uploads/sites/19/2022/04/backgroundpaper-virtual-regional-dialogues.pdf"
+    },
+    {
+      "id": "auto-network-connector-igf-2016-notes-and-links-around-community-networking-68747470",
+      "action": "needs-review",
+      "score": 10,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "IGF 2016: Notes and links around community networking",
+      "proposed_name": "IGF 2016: Notes and links around community networking",
+      "website": "https://www.apc.org/en/blog/igf-2016-notes-and-links-around-community-networking"
+    },
+    {
+      "id": "auto-network-connector-the-zapatista-effect-the-internet-and-the-rise-of-an-alternative-political-fabri-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "The Zapatista Effect: The Internet and the rise of an alternative political fabric | libcom.org",
+      "proposed_name": "The Zapatista Effect: The Internet and the rise of an alternative political fabric | libcom.org",
+      "website": "https://libcom.org/article/zapatista-effect-internet-and-rise-alternative-political-fabric"
+    },
+    {
+      "id": "auto-network-connector-apc-rhizomatica-and-48percent-org-join-efforts-to-support-community-network-resp-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "APC, Rhizomatica and 48percent.org join efforts to support community network responses to COVID-19 | Association for Progressive Communications",
+      "proposed_name": "APC, Rhizomatica and 48percent.org join efforts to support community network responses to COVID-19 | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/apc-rhizomatica-and-48percentorg-join-efforts-support-community-network-responses-covid-19"
+    },
+    {
+      "id": "auto-network-connector-international-co-operative-alliance-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "International Co-operative Alliance",
+      "proposed_name": "International Co-operative Alliance",
+      "website": "https://ica.coop/sites/default/files/basic-page-attachments/application-2019-963088744.pdf"
+    },
+    {
+      "id": "auto-directory-source-re-magazine-2021-editorial-calendar-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "RE MAGAZINE 2021 EDITORIAL CALENDAR",
+      "proposed_name": "RE MAGAZINE 2021 EDITORIAL CALENDAR",
+      "website": "https://www.electric.coop/wp-content/uploads/2021/07/NCS4466_2021_MediaKit_Updates_6.23.21_EDITORIAL-CALENDAR.pdf"
+    },
+    {
+      "id": "auto-directory-source-la-via-campesina-members-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "La Via Campesina Members",
+      "proposed_name": "La Via Campesina Members",
+      "website": "https://viacampesina.org/en/wp-content/uploads/sites/2/2018/03/List-of-members.pdf"
+    },
+    {
+      "id": "auto-network-connector-digital-sociotechnical-systems-of-mutual-aid-how-communities-connected-adapted-a-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Digital Sociotechnical Systems of Mutual Aid: How Communities Connected, Adapted, and Innovated During the COVID-19 Pandemic in New York City | Citizen Science: Theory and Practice",
+      "proposed_name": "Digital Sociotechnical Systems of Mutual Aid: How Communities Connected, Adapted, and Innovated During the COVID-19 Pandemic in New York City | Citizen Science: Theory and Practice",
+      "website": "https://theoryandpractice.citizenscienceassociation.org/articles/10.5334/cstp.454"
+    },
+    {
+      "id": "auto-directory-source-let-communities-do-their-work-the-role-of-mutual-aid-and-self-help-groups-in-the-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "‘Let communities do their work’: the role of mutual aid and self‐help groups in the Covid‐19 pandemic response - PMC",
+      "proposed_name": "‘Let communities do their work’: the role of mutual aid and self‐help groups in the Covid‐19 pandemic response - PMC",
+      "website": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8653332/"
+    },
+    {
+      "id": "auto-network-connector-how-to-create-a-mutual-aid-network-american-friends-service-committee-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "How to create a mutual aid network | American Friends Service Committee",
+      "proposed_name": "How to create a mutual aid network | American Friends Service Committee",
+      "website": "https://afsc.org/news/how-create-mutual-aid-network"
+    },
+    {
+      "id": "auto-network-connector-bridging-the-digital-health-divide-digital-endowment-informal-social-participati-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Bridging the digital health divide: digital endowment, informal social participation, and health inequality among older adults | BMC Health Services Research | Springer Nature Link",
+      "proposed_name": "Bridging the digital health divide: digital endowment, informal social participation, and health inequality among older adults | BMC Health Services Research | Springer Nature Link",
+      "website": "https://link.springer.com/article/10.1186/s12913-025-13872-6"
+    },
+    {
+      "id": "auto-network-connector-the-role-of-community-mutual-aid-networks-and-social-relationship-capital-in-hou-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "The role of community mutual aid networks and social relationship capital in household financial vulnerability in China: heterogeneous influence of region | Humanities and Social Sciences Communications",
+      "proposed_name": "The role of community mutual aid networks and social relationship capital in household financial vulnerability in China: heterogeneous influence of region | Humanities and Social Sciences Communications",
+      "website": "https://www.nature.com/articles/s41599-025-05259-z"
+    },
+    {
+      "id": "auto-network-connector-using-ocap-and-iq-as-frameworks-to-address-a-history-of-trauma-in-indigenous-hea-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Using OCAP and IQ as Frameworks to Address a History of Trauma in Indigenous Health Research | Journal of Ethics | American Medical Association",
+      "proposed_name": "Using OCAP and IQ as Frameworks to Address a History of Trauma in Indigenous Health Research | Journal of Ethics | American Medical Association",
+      "website": "https://journalofethics.ama-assn.org/article/using-ocap-and-iq-frameworks-address-history-trauma-indigenous-health-research/2020-10"
+    },
+    {
+      "id": "auto-network-connector-deep-dive-these-12-issue-areas-are-open-for-part-2-proposals-la2050-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Deep Dive: These 12 Issue Areas Are Open for Part 2 Proposals - LA2050",
+      "proposed_name": "Deep Dive: These 12 Issue Areas Are Open for Part 2 Proposals - LA2050",
+      "website": "https://la2050.org/blog/deep-dive-these-12-issue-areas-are-open-for-part-2-proposals"
+    },
+    {
+      "id": "auto-network-connector-bridging-the-digital-divide-exploring-the-challenges-and-solutions-for-digital-e-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Bridging the digital divide: exploring the challenges and solutions for digital exclusion in rural South Africa | Discover Global Society | Springer Nature Link",
+      "proposed_name": "Bridging the digital divide: exploring the challenges and solutions for digital exclusion in rural South Africa | Discover Global Society | Springer Nature Link",
+      "website": "https://link.springer.com/article/10.1007/s44282-025-00189-2"
+    },
+    {
+      "id": "auto-network-connector-digital-inclusion-innovation-fund-grant-recipients-gov-uk-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Digital Inclusion Innovation Fund: grant recipients - GOV.UK",
+      "proposed_name": "Digital Inclusion Innovation Fund: grant recipients - GOV.UK",
+      "website": "https://www.gov.uk/government/publications/digital-inclusion-innovation-fund-grant-recipients/digital-inclusion-innovation-fund-grant-recipients"
+    },
+    {
+      "id": "auto-network-connector-digital-inclusion-action-plan-first-steps-gov-uk-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Digital Inclusion Action Plan: First Steps - GOV.UK",
+      "proposed_name": "Digital Inclusion Action Plan: First Steps - GOV.UK",
+      "website": "https://www.gov.uk/government/publications/digital-inclusion-action-plan-first-steps/digital-inclusion-action-plan-first-steps"
+    },
+    {
+      "id": "auto-directory-source-find-your-partner-partnership-opportunities-in-rural-broadband-deployments-ntca--68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Find Your Partner: Partnership Opportunities in Rural Broadband Deployments | NTCA - The Rural Broadband Association",
+      "proposed_name": "Find Your Partner: Partnership Opportunities in Rural Broadband Deployments | NTCA - The Rural Broadband Association",
+      "website": "https://www.ntca.org/newsroom/blog/find-your-partner-partnership-opportunities-rural-broadband-deployments"
+    },
+    {
+      "id": "auto-network-connector-expanding-community-networks-around-the-world-with-altermundi-68747470",
+      "action": "needs-review",
+      "score": 5,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Expanding community networks: Around the world with AlterMundi",
+      "proposed_name": "Expanding community networks: Around the world with AlterMundi",
+      "website": "https://www.apc.org/en/blog/expanding-community-networks-around-world-altermundi"
+    },
+    {
+      "id": "auto-directory-source-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Kansas City Digital Drive",
+      "proposed_name": "Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/feed/"
+    },
+    {
+      "id": "auto-network-connector-projects-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "Projects | Kansas City Digital Drive",
+      "proposed_name": "Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/projects/"
+    },
+    {
+      "id": "auto-network-connector-kc-coalition-for-digital-inclusion-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "KC Coalition for Digital Inclusion | Kansas City Digital Drive",
+      "proposed_name": "KC Coalition for Digital Inclusion | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/project/kccdi-2/"
+    },
+    {
+      "id": "auto-network-connector-kc-goes-tech-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "KC Goes Tech | Kansas City Digital Drive",
+      "proposed_name": "KC Goes Tech | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/project/kcgoestech/"
+    },
+    {
+      "id": "auto-directory-source-national-smart-coalitions-partnership-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "National Smart Coalitions Partnership | Kansas City Digital Drive",
+      "proposed_name": "National Smart Coalitions Partnership | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/project/national-smart-coalitions-partnership/"
+    },
+    {
+      "id": "auto-directory-source-digital-life-exchange-dlx-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Digital Life Exchange (DLX) | Kansas City Digital Drive",
+      "proposed_name": "Digital Life Exchange (DLX) | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/project/dlx/"
+    },
+    {
+      "id": "auto-network-connector-digital-equity-in-action-health-housing-and-workforce-champions-join-july-kccdi--68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Digital Equity in Action: Health, Housing, and Workforce Champions Join July KCCDI Meeting | Kansas City Digital Drive",
+      "proposed_name": "Digital Equity in Action: Health, Housing, and Workforce Champions Join July KCCDI Meeting | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/article/digital-equity-in-action-health-housing-and-workforce-champions-join-july-kccdi-meeting/"
+    },
+    {
+      "id": "auto-network-connector-civic-tech-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Civic Tech | Kansas City Digital Drive",
+      "proposed_name": "Civic Tech | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/vertical/civic-tech/"
+    },
+    {
+      "id": "auto-network-connector-kc-digital-drive-s-community-partner-event-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org"
+      ],
+      "name": "KC Digital Drive’s Community Partner Event | Kansas City Digital Drive",
+      "proposed_name": "KC Digital Drive’s Community Partner Event | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/kc-digital-drives-community-partner-event/"
+    },
+    {
+      "id": "auto-network-connector-digital-inclusion-fund-kansas-city-digital-drive-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Digital Inclusion Fund | Kansas City Digital Drive",
+      "proposed_name": "Digital Inclusion Fund | Kansas City Digital Drive",
+      "website": "https://www.kcdigitaldrive.org/project/digital-inclusion-fund/"
+    },
+    {
+      "id": "auto-network-connector-digital-equity-strategic-plan-city-of-kansas-city-official-website-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Digital Equity Strategic Plan | CITY OF KANSAS CITY | OFFICIAL WEBSITE",
+      "proposed_name": "Digital Equity Strategic Plan",
+      "website": "https://www.kcmo.gov/city-hall/departments/city-manager-s-office/digital-equity-strategic-plan"
+    },
+    {
+      "id": "auto-directory-source-digital-equity-program-office-of-greater-kansas-city-depo-kc-kc-coalition-for-di-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Digital Equity Program Office of Greater Kansas City (DEPO-KC) | KC Coalition for Digital Inclusion",
+      "proposed_name": "Digital Equity Program Office of Greater Kansas City (DEPO-KC) | KC Coalition for Digital Inclusion",
+      "website": "https://digitalinclusionkc.org/members/digital-equity-program-office-greater-kansas-city-depo-kc"
+    },
+    {
+      "id": "auto-directory-source-get-help-from-coalition-members-kc-coalition-for-digital-inclusion-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Get Help from Coalition Members | KC Coalition for Digital Inclusion",
+      "proposed_name": "Get Help from Coalition Members | KC Coalition for Digital Inclusion",
+      "website": "https://digitalinclusionkc.org/get-help"
+    },
+    {
+      "id": "auto-network-connector-kansas-city-coalition-for-digital-inclusion-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "article-or-publication-source"
+      ],
+      "name": "Kansas City Coalition for Digital Inclusion",
+      "proposed_name": "Kansas City Coalition for Digital Inclusion",
+      "website": "https://digitalinclusionkc.org/"
+    },
+    {
+      "id": "auto-network-connector-meet-the-kansas-city-coalition-working-to-expand-digital-inclusion-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Meet the Kansas City coalition working to expand digital inclusion",
+      "proposed_name": "Meet the Kansas City coalition working to expand digital inclusion",
+      "website": "https://thebeaconnews.org/stories/2021/02/10/meet-the-kansas-city-coalition-working-to-expand-digital-inclusion/"
+    },
+    {
+      "id": "auto-directory-source-center-for-digital-equity-queens-university-of-charlotte-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Center for Digital Equity - Queens University of Charlotte",
+      "proposed_name": "Center for Digital Equity - Queens University of Charlotte",
+      "website": "https://www.queens.edu/centers/center-for-digital-equity/"
+    },
+    {
+      "id": "auto-directory-source-digital-equity-champions-grant-center-for-digital-equity-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Digital Equity Champions Grant | Center for Digital Equity",
+      "proposed_name": "Digital Equity Champions Grant | Center for Digital Equity",
+      "website": "https://thecenterfordigitalequity.org/2026/01/25/digital-equity-champions-grant/"
+    },
+    {
+      "id": "auto-directory-source-2023-annual-review-marc-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org"
+      ],
+      "name": "2023 Annual Review | MARC",
+      "proposed_name": "2023 Annual Review | MARC",
+      "website": "https://www.marc.org/2023annualreview"
+    },
+    {
+      "id": "auto-network-connector-marc-van-der-knaap-partners-in-equity-linkedin-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "social-or-event-page",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Marc van der Knaap - Partners in Equity | LinkedIn",
+      "proposed_name": "Marc van der Knaap - Partners in Equity | LinkedIn",
+      "website": "https://www.linkedin.com/in/marc-van-der-knaap-7922ba176/"
+    },
+    {
+      "id": "auto-network-connector-broadband-and-digital-equity-marc-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Broadband and Digital Equity | MARC",
+      "proposed_name": "Broadband and Digital Equity | MARC",
+      "website": "https://www.marc.org/economy/broadband-and-digital-equity"
+    },
+    {
+      "id": "auto-directory-source-coalitions-national-digital-inclusion-alliance-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Coalitions - National Digital Inclusion Alliance",
+      "proposed_name": "Coalitions - National Digital Inclusion Alliance",
+      "website": "https://www.digitalinclusion.org/coalitions-2/"
+    },
+    {
+      "id": "auto-network-connector-maryland-digital-equity-coalition-mdec-ume-digital-literacy-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Maryland Digital Equity Coalition (MDEC) | UME Digital Literacy",
+      "proposed_name": "Maryland Digital Equity Coalition (MDEC) | UME Digital Literacy",
+      "website": "https://marylandersonline.umd.edu/get-connected/maryland-digital-equity-coalition-mdec"
+    },
+    {
+      "id": "auto-network-connector-home-alliance-for-digital-equity-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code"
+      ],
+      "name": "Home - Alliance for Digital Equity",
+      "proposed_name": "Alliance for Digital Equity",
+      "website": "https://alliancefordigitalequity.org/"
+    },
+    {
+      "id": "auto-network-connector-coalition-of-digital-equity-code-portland-gov-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Coalition of Digital Equity (CODE) | Portland.gov",
+      "proposed_name": "Coalition of Digital Equity (CODE) | Portland.gov",
+      "website": "https://www.portland.gov/bps/com-tech/digital-equity/code"
+    },
+    {
+      "id": "auto-directory-source-for-greater-kansas-city-2025-public-officials-directory-revised-sept-12-2025-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "for Greater Kansas City 2025 Public Officials Directory Revised Sept. 12, 2025",
+      "proposed_name": "for Greater Kansas City 2025 Public Officials Directory Revised Sept. 12, 2025",
+      "website": "https://www.marc.org/document/2025-public-officials-directory"
+    },
+    {
+      "id": "auto-directory-source-marc-board-of-directors-budget-and-personnel-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "MARC Board of Directors - Budget and Personnel",
+      "proposed_name": "MARC Board of Directors - Budget and Personnel",
+      "website": "https://www.marc.org/sites/default/files/2023-10/BP-Meeting-Packet-2023-10_0.pdf"
+    },
+    {
+      "id": "auto-network-connector-february-27-2024-board-member-meeting-12-00-p-m-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "February 27, 2024 Board Member Meeting: 12:00 p.m.",
+      "proposed_name": "February 27, 2024 Board Member Meeting: 12:00 p.m.",
+      "website": "https://www.marc.org/sites/default/files/2024-02/Board-Meeting-Packet-2024-02_0.pdf"
+    },
+    {
+      "id": "auto-directory-source-health-care-coalition-marc-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review"
+      ],
+      "name": "Health Care Coalition | MARC",
+      "proposed_name": "Health Care Coalition | MARC",
+      "website": "https://www.marc.org/emergency-services/health-and-medical/health-care-coalition"
+    },
+    {
+      "id": "auto-network-connector-new-apc-member-rhizomatica-supports-world-s-first-federated-community-owned-cell-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "New APC member Rhizomatica supports world's first federated, community-owned cellular network | Association for Progressive Communications",
+      "proposed_name": "New APC member Rhizomatica supports world's first federated, community-owned cellular network | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/new-apc-member-rhizomatica-supports-worlds-first-f"
+    },
+    {
+      "id": "auto-directory-source-apc-at-rightscon-2026-schedule-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "APC at RightsCon 2026: Schedule | Association for Progressive Communications",
+      "proposed_name": "APC at RightsCon 2026: Schedule | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/apc-rightscon-2026-schedule"
+    },
+    {
+      "id": "auto-directory-source-apc-at-rightscon-2026-association-for-progressive-communications-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "APC at RightsCon 2026 | Association for Progressive Communications",
+      "proposed_name": "APC at RightsCon 2026 | Association for Progressive Communications",
+      "website": "https://www.apc.org/en/news/apc-rightscon-2026"
+    },
+    {
+      "id": "auto-directory-source-what-is-wikidata-and-how-to-query-using-sparql-by-emre-y-ksel-medium-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "What is Wikidata and how to query using SPARQL | by Emre Yüksel | Medium",
+      "proposed_name": "What is Wikidata and how to query using SPARQL | by Emre Yüksel | Medium",
+      "website": "https://medium.com/@emreeyukseel/what-is-wikidata-and-how-to-query-with-sparql-6fa53b15848d"
+    },
+    {
+      "id": "auto-directory-source-inclusive-prosperity-capital-inc-and-the-community-power-coalition-powering-amer-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Inclusive Prosperity Capital, Inc. and the Community Power Coalition “Powering America Together” Program Selected by U.S. Environmental Protection Agency for Solar for All Award - Inclusive Prosperity Capital",
+      "proposed_name": "Inclusive Prosperity Capital, Inc. and the Community Power Coalition “Powering America Together” Program Selected by U.S. Environmental Protection Agency for Solar for All Award - Inclusive Prosperity Capital",
+      "website": "https://inclusiveprosperitycapital.org/blog/2024/04/22/inclusive-prosperity-capital-inc-and-the-community-power-coalition-powering-america-together-program-selected-by-u-s-environmental-protection-agency-for-solar-for-all-award/"
+    },
+    {
+      "id": "auto-directory-source-la-via-campesina-members-182-organizations-in-81-countries-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "La Via Campesina Members 182 organizations in 81 countries",
+      "proposed_name": "La Via Campesina Members 182 organizations in 81 countries",
+      "website": "https://viacampesina.org/es/wp-content/uploads/sites/3/2018/04/List-of-members.pdf"
+    },
+    {
+      "id": "auto-directory-source-tapez-un-texte-1-cooperatives-the-power-to-act-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review"
+      ],
+      "name": "[Tapez un texte] 1 Cooperatives : The Power to Act",
+      "proposed_name": "[Tapez un texte] 1 Cooperatives : The Power to Act",
+      "website": "https://community-wealth.org/sites/clone.community-wealth.org/files/downloads/the%20coop%20model.pdf"
+    },
+    {
+      "id": "auto-candidate-org-lead-cooperative-agreement-between-the-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Cooperative Agreement Between the",
+      "proposed_name": "Cooperative Agreement Between the",
+      "website": "https://sdtribalrelations.sd.gov/docs/SDGFP_OST_Cooperative_Agreement.pdf"
+    },
+    {
+      "id": "auto-network-connector-gedling-ukspf-digital-inclusion-grant-fund-guidance-1-overview-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Gedling UKSPF Digital Inclusion Grant Fund Guidance 1. Overview",
+      "proposed_name": "Gedling UKSPF Digital Inclusion Grant Fund Guidance 1. Overview",
+      "website": "https://www.gedling.gov.uk/sites/default/files/2025-11/UKSPF%20Digital%20Inclusion%20Grant%20Fund%20-%20Application%20Guidance%2024.11.25.pdf"
+    },
+    {
+      "id": "auto-directory-source-don-t-leave-rural-communities-behind-on-grid-modernization-my-view-santafenewmex-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Don't leave rural communities behind on grid modernization | My View | santafenewmexican.com",
+      "proposed_name": "Don't leave rural communities behind on grid modernization | My View | santafenewmexican.com",
+      "website": "https://www.santafenewmexican.com/opinion/my_view/dont-leave-rural-communities-behind-on-grid-modernization/article_e93ba860-3a4a-4839-90bf-5e238a074782.html"
+    },
+    {
+      "id": "auto-candidate-org-lead-report-mighty-microgrids-energy-democracy-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Report: Mighty Microgrids | Energy Democracy",
+      "proposed_name": "Report: Mighty Microgrids | Energy Democracy",
+      "website": "https://ilsr.org/article/energy-democracy/report-mighty-microgrids/"
+    },
+    {
+      "id": "auto-candidate-org-lead-microgrids-and-energy-improvements-in-rural-areas-article-eesi-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Microgrids and Energy Improvements in Rural Areas | Article | EESI",
+      "proposed_name": "Microgrids and Energy Improvements in Rural Areas | Article | EESI",
+      "website": "https://www.eesi.org/articles/view/microgrids-and-energy-improvements-in-rural-areas"
+    },
+    {
+      "id": "auto-directory-source-three-microgrid-projects-in-rural-areas-showcase-new-doe-program-article-eesi-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "looks-like-page-not-org",
+        "deep-page-needs-human-review",
+        "article-or-publication-source"
+      ],
+      "name": "Three Microgrid Projects in Rural Areas Showcase New DOE Program | Article | EESI",
+      "proposed_name": "Three Microgrid Projects in Rural Areas Showcase New DOE Program | Article | EESI",
+      "website": "https://www.eesi.org/articles/view/three-microgrid-projects-in-rural-areas-showcase-new-doe-program"
+    },
+    {
+      "id": "auto-directory-source-the-transition-network-linkedin-68747470",
+      "action": "needs-review",
+      "score": 0,
+      "reasons": [
+        "connector-or-source-page-not-direct-org",
+        "missing-country-code",
+        "social-or-event-page",
+        "deep-page-needs-human-review"
+      ],
+      "name": "The Transition Network | LinkedIn",
+      "proposed_name": "The Transition Network | LinkedIn",
+      "website": "https://www.linkedin.com/company/thetransitionnetwork"
+    }
+  ]
+}
