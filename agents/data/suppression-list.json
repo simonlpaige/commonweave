@@ -1,0 +1,12 @@
+{
+  "_comment": "Do-not-contact list. drip-sender.js refuses to run live if this file is missing. Add an entry the moment anyone opts out, bounces hard, or asks not to be contacted - before anything else happens. Emails are matched case-insensitively; domains ending in a leading dot (e.g. '.example.org') suppress the whole domain.",
+  "version": 1,
+  "updated_at": "2026-07-03T12:10:00Z",
+  "entries": [
+    {
+      "email": "issues@github-scouted-repos.invalid",
+      "reason": "placeholder documenting that the May 2026 auto-scouted GitHub repos must never be re-contacted through any channel; see OUTREACH.md Automation Policy rule 1",
+      "added": "2026-07-03"
+    }
+  ]
+}

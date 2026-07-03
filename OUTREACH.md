@@ -11,6 +11,23 @@
 3. **Be transparent.** Commonweave is authored by Simon Paige, open-source, and has no funding. Say this upfront. The honesty does more work than a pitch.
 4. **No pressure.** An invitation is not an obligation. Respect no-responses and declinations gracefully.
 5. **Credit everything.** When integrating ideas from other projects, cite them prominently. Attribution is non-negotiable.
+6. **Numbers are quoted, never hardcoded.** Any count of directory entries or countries in an outreach message must come from the live stats (`data/map/stats.json`, rendered at commonweave.earth) and carry its build date — or be omitted entirely. Stale numbers in outreach are a credibility bug for a project whose whole pitch is honest data.
+
+---
+
+## Automation Policy (binding — added 2026-07-02)
+
+This section exists because the project's automated outreach in May 2026 violated the principles above (see `reviews/redteam-2026-07-02-philosophy-outreach.md` and `DEEPSEEK-REDTEAM-2026-05-25.md`). Any agent or contributor running outreach tooling (`agents/scout.js`, `agents/queue-emails.js`, `agents/drip-sender.js`, or successors) is bound by the following:
+
+1. **No unsolicited GitHub issues.** Issue trackers belong to the maintainers' work, not our marketing. Posting template outreach issues to repositories that did not ask for contact violates GitHub's Acceptable Use Policies on spam, risks suspension of the account that hosts this entire project, and — as the May 2026 run demonstrated (an English "Latin America coverage" template posted as issue #1 on a Czech housing-co-op calculator repo) — mis-targets badly. Automated issue posting is **retired**. GitHub outreach happens only where a project explicitly invites contact (a Discussions board that welcomes introductions, a listed contact channel, or a prior inbound conversation), and is written by a human.
+2. **Email requires a lawful basis, a working opt-out, and a suppression list.** Cold email to organisational role addresses may be defensible under legitimate interest (GDPR) — but UK (PECR), EU (ePrivacy), and Canadian (CASL) recipients each add their own rules, and several May 2026 recipients were in all three jurisdictions. Before any live send: (a) document the lawful basis and target rationale in the campaign notes; (b) check every address against `agents/data/suppression-list.json`; (c) include the physical-address + unsubscribe footer; (d) actually process opt-outs — an unsubscribe promise with no suppression mechanism behind it, which is what shipped in May 2026, is a compliance violation, not a footer.
+3. **One touch, then silence.** One message, at most one polite follow-up after two weeks, then the contact goes on the suppression list with reason `no_response`. No re-targeting from a future campaign.
+4. **Dry-run is the default; live sending is the exception.** Sending tools must default to dry-run, require an explicit `--live` flag, and dry-runs must be side-effect-free: no `status: 'sent'` writes, no ledger records that are indistinguishable from real sends. (The May 2026 ledger contains dry-run rows marked `sent` with duplicate IDs — that is corrupted evidence, not a log.)
+5. **Log replies, not just sends.** A ledger that only records outbound volume measures effort, not results. Every campaign record must be updated with reply status (`replied / bounced / unsubscribed / no_response`) within 30 days of send. A campaign with zero logged replies after 30 days is presumed failed and must not be repeated at larger scale — redesign it or drop the channel.
+6. **Caps.** Hard caps enforced in code: 15 emails/day, 2 GitHub posts/day (and per rule 1, those two must be consented). Caps are not targets.
+7. **Identity.** All outreach is sent under Simon Paige's real name from `hello@commonweave.earth`. No pseudonymous automated outreach ever — the `@alphaworm` pattern is retired.
+
+The test for any proposed automation: *would the recipient, seeing exactly how this message was produced and targeted, feel respected?* If the answer requires explaining our coverage gaps, it is a no.
 
 ---
 
@@ -37,7 +54,7 @@ I'm reaching out from Commonweave — a small, early-stage open-source project t
 - **Correction:** Is anything in our summary of your project wrong, stale, or misleading? We would rather learn it from you than ship it.
 - **One question:** [A single, specific, answerable question tied to their actual expertise — e.g., "What surprised you most about production Decidim deployments that your docs don't cover?" Not: "Would you like to integrate with us?"]
 
-**What we might offer, if useful.** We are building a directory of transition-aligned organisations across 60 countries (currently ~24,500 entries, filtered from a much larger registry import) with open data and a public search index. If that would be useful to your community (for example, as a way for practitioners in your network to discover adjacent work), we're happy to expose your projects' data the way you want it exposed, not the way we want to absorb it.
+**What we might offer, if useful.** We are building a directory of transition-aligned organisations with open (CC0) data and a public search index. (Counts change as ingest waves land and get audited — quote the live numbers and build date from https://commonweave.earth / `data/map/stats.json` if you need a figure; do not hardcode one into this template.) If that would be useful to your community (for example, as a way for practitioners in your network to discover adjacent work), we're happy to expose your projects' data the way you want it exposed, not the way we want to absorb it.
 
 No response needed. If you are busy — which you are — a silent "noted" is a completely fine outcome.
 
@@ -124,17 +141,19 @@ With respect,
 
 ## Outreach Log Template
 
-Create a file called `outreach-log.md` and track all contact:
+`outreach-ledger.json` is the canonical record; `outreach-log.md` is generated from it. Every record needs the *response* fields filled in — a log of sends with no reply data is a vanity metric (see Automation Policy rule 5). Per-record fields:
 
 ```markdown
 # Outreach Log
 
 ## [Project Name]
 - **Date:** YYYY-MM-DD
-- **Channel:** GitHub Issues / Email / Forum
+- **Channel:** Email / Forum / Discussions / (GitHub Issues only where invited — see Automation Policy)
 - **Message sent:** [link or summary]
-- **Response:** Pending / Positive / Declined / No response
-- **Follow-up:** [date and notes]
+- **Lawful basis / target rationale:** [why this org, why this channel, why we may contact them]
+- **Response:** Pending / Replied / Bounced / Unsubscribed / Declined / No response (check within 30 days)
+- **Follow-up:** [date and notes — max one]
+- **Suppressed:** [date added to agents/data/suppression-list.json, if applicable]
 - **Outcome:** [what was agreed, integrated, or learned]
 ```
 
@@ -154,23 +173,17 @@ Commonweave is authored under Simon Paige's real name. Contributors are not requ
 
 ```
 commonweave/
-├── README.md              # The framework (main document)
-├── RESEARCH.md            # Deep dive research on each area
-├── OUTREACH.md            # This document
-├── CONTRIBUTING.md        # How to contribute (create this next)
-├── CODE_OF_CONDUCT.md     # Community standards (create this next)
-├── LICENSE                # CC BY-SA 4.0
-├── outreach-log.md        # Track all outreach attempts
-└── areas/                 # Deep-dive folders for each framework area
-    ├── voting/
-    ├── healthcare/
-    ├── food/
-    ├── education/
-    ├── land/
-    ├── energy/
-    ├── justice/
-    ├── economics/
-    └── digital-commons/
+├── README.md                        # The framework (main document)
+├── RESEARCH.md                      # Deep dive research on each area
+├── OUTREACH.md                      # This document (principles + binding automation policy)
+├── OUTREACH-ATTRACTION-PLAN.md      # Pull-based attraction playbook (what replaces cold outreach)
+├── CONTRIBUTING.md                  # How to contribute
+├── LICENSE                          # CC BY-SA 4.0 (framework) / CC0 (data)
+├── outreach-ledger.json             # Canonical outreach record (sends AND replies)
+├── outreach-log.md                  # Generated from the ledger — do not hand-edit
+├── agents/                          # Outreach automation (bound by the Automation Policy above)
+│   └── data/suppression-list.json   # Do-not-contact list — checked before every send
+└── tools/mycelial-outreach/         # Human-written partnership briefs (find.coop, RIPESS, ...)
 ```
 
 ---
