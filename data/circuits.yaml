@@ -1,0 +1,376 @@
+# Commonweave circuit patterns: named multi-org "solution circuits".
+#
+# A circuit is a small set of ROLES that, when filled by nearby organizations,
+# can jointly solve a problem none of them can solve alone. This is the
+# explicit complementarity model behind `circuit_candidate` edges emitted by
+# data/build_edges.py (and data/map/circuits.json).
+#
+# Matching semantics (implemented in build_edges.py):
+#   - Each role has `match.any: [clause, ...]`. A clause may constrain:
+#       framework: [list of framework_area values]   (org must be in one)
+#       model:     [list of model_type values]       (org must be one)
+#       keywords:  [list of lowercase phrases]       (word-boundary,
+#                   case-insensitive match on name + description)
+#     A clause matches when ALL of its stated constraints hold.
+#     An org fills the role when ANY clause matches.
+#   - Roles default to required. `required: false` marks a bonus role that
+#     strengthens the candidate but is not needed to form it.
+#   - All members of a candidate group must lie within `max_span_km` of the
+#     seed org (default from `defaults:` below, override per circuit).
+#
+# Evidence discipline: every circuit names the project document or taxonomy
+# entry that describes the underlying solution pattern. Do not add circuits
+# that exist only in the matcher's imagination.
+#
+# Calibrated against the 2026-05-06 backup DB (29,422 geocoded orgs):
+# role matcher hit counts are noted so nobody re-ships a circuit whose roles
+# are empty in practice.
+
+schema_version: "1.0"
+owner: tools/connection-finder + data/build_edges.py
+created: "2026-07-02"
+
+defaults:
+  max_span_km: 40      # all members within this distance of the seed org
+  min_score: 0.55      # candidate groups below this composite are dropped
+
+circuits:
+
+  - id: labor_for_housing
+    name: Labor-for-housing pipeline
+    problem: >
+      Affordable homeownership without lifelong debt: land held in trust keeps
+      homes permanently affordable, organized labor turns work-hours into
+      equity, and cooperative finance bridges construction costs.
+    evidence: LABOR-FOR-HOUSING-GUIDE.md
+    explanation: "could run a labor-for-housing pipeline (land in trust + labor as equity + cooperative finance)"
+    roles:
+      - key: land
+        label: land
+        match:
+          any:
+            - { framework: [housing_land], keywords: ["land trust", "community land"] }
+            - { model: [housing_commons] }
+        # ~391 geocoded orgs match
+      - key: build_labor
+        label: build labor
+        match:
+          any:
+            - { model: [sweat_equity_program] }
+            - { keywords: ["habitat for humanity", "self-build", "selfbuild", "sweat equity"] }
+            - { model: [cooperative, collective], keywords: ["construction", "builder", "carpent", "housing development"] }
+            - { model: [labor_union, union], keywords: ["construction", "builder", "building trades", "carpent", "electrical workers", "plumb"] }
+        # ~850 geocoded orgs match
+      - key: finance
+        label: finance
+        match:
+          any:
+            - { model: [credit_union] }
+            - { keywords: ["credit union", "cdfi", "community development financial", "cooperative bank", "building society", "revolving loan"] }
+        # ~220 geocoded orgs match
+      - key: training
+        label: apprenticeship / training
+        required: false
+        match:
+          any:
+            - { keywords: ["apprentice", "vocational", "job training", "workforce development"] }
+
+  - id: community_food_system
+    name: Local food security loop
+    problem: >
+      A local food system that survives supply shocks: growers produce,
+      a cooperative channel distributes, and access organizations get food
+      to people who cannot pay market prices.
+    evidence: data/taxonomy.yaml (Food and Nourishment; Local Food Systems; Food Sovereignty)
+    explanation: "could close a local food loop (grow + distribute + guarantee access)"
+    roles:
+      - key: grower
+        label: grower
+        match:
+          any:
+            - { framework: [food], keywords: ["farm", "grower", "csa", "agric", "orchard", "garden"] }
+        # ~570 geocoded orgs match
+      - key: distribution
+        label: distribution
+        match:
+          any:
+            - { framework: [food, cooperatives], model: [cooperative, collective] }
+            - { framework: [food], keywords: ["food co-op", "food coop", "food hub", "grocery", "market"] }
+        # ~450 geocoded orgs match
+      - key: access
+        label: access
+        match:
+          any:
+            - { keywords: ["food bank", "food pantry", "community kitchen", "food rescue", "community fridge", "meals on wheels", "free meals"] }
+            - { framework: [food], model: [mutual_aid] }
+        # ~1,900 geocoded orgs match
+
+  - id: housing_justice_pipeline
+    name: Housing justice pipeline
+    problem: >
+      Stopping displacement takes three capacities at once: tenants organized
+      to resist eviction, legal capacity to fight cases, and a permanent-
+      affordability vehicle to move buildings out of the speculative market.
+    evidence: data/taxonomy.yaml (Housing Rights [NEW_2026]; Community Land Trusts)
+    explanation: "could move buildings from eviction risk into permanent affordability (organize + defend + acquire)"
+    roles:
+      - key: organizing
+        label: tenant organizing
+        match:
+          any:
+            - { keywords: ["tenant", "renters", "eviction", "housing rights", "anti-displacement"] }
+      - key: acquisition
+        label: permanent affordability vehicle
+        match:
+          any:
+            - { framework: [housing_land], keywords: ["land trust", "community land", "housing co-op", "housing coop", "mutual housing"] }
+            - { model: [housing_commons] }
+      - key: legal
+        label: legal defense
+        match:
+          any:
+            - { keywords: ["legal aid", "legal clinic", "legal services", "law center", "law centre"] }
+        # ~150 geocoded orgs match
+
+  - id: community_health_mesh
+    name: Community health mesh
+    problem: >
+      Clinical care alone misses people; mutual aid alone lacks clinical
+      capacity. A clinic, a neighborhood outreach network, and a health
+      educator together form last-mile public health infrastructure.
+    evidence: data/taxonomy.yaml (Community Health Workers [NEW_2026]; Mutual Aid)
+    explanation: "could run last-mile community health (clinic + neighborhood outreach + health education)"
+    roles:
+      - key: clinic
+        label: clinical care
+        match:
+          any:
+            - { framework: [healthcare], keywords: ["clinic", "health center", "health centre", "hospital", "medical"] }
+        # ~1,050 geocoded orgs match
+      - key: outreach
+        label: neighborhood outreach
+        match:
+          any:
+            - { model: [mutual_aid] }
+      - key: education
+        label: health education
+        match:
+          any:
+            - { framework: [healthcare, education], keywords: ["health educ", "public health", "health literacy", "prevention"] }
+
+  - id: worker_transition
+    name: Worker ownership transition
+    problem: >
+      When firms close or owners retire, jobs vanish. A union to organize the
+      workforce, a cooperative developer to structure worker buyouts, and a
+      trainer to reskill make business succession into worker ownership.
+    evidence: START-A-LABOR-UNION.md; data/taxonomy.yaml (Worker Cooperatives [NEW_2026])
+    explanation: "could convert at-risk firms to worker ownership (organize + cooperative structure + reskill)"
+    roles:
+      - key: labor
+        label: organized labor
+        match:
+          any:
+            - { model: [labor_union, union] }
+        # ~510 geocoded orgs match
+      - key: coop_developer
+        label: cooperative structure
+        match:
+          any:
+            - { model: [cooperative], keywords: ["worker"] }
+            - { framework: [cooperatives], model: [federation, cooperative, nonprofit] }
+      - key: training
+        label: reskilling
+        match:
+          any:
+            - { keywords: ["vocational", "apprentice", "job training", "workforce", "retraining"] }
+            - { framework: [education], model: [education_inst] }
+
+  - id: land_stewardship_alliance
+    name: Land stewardship alliance
+    problem: >
+      Conservation without production becomes a museum; production without
+      stewardship strips the land. A land-holding entity, an ecological
+      steward, and a working farm together keep land healthy and in use.
+    evidence: data/taxonomy.yaml (Land Stewardship; Land Return [NEW_2026]; Regenerative Agriculture)
+    explanation: "could hold, restore and work land together (secure tenure + ecological stewardship + regenerative production)"
+    roles:
+      - key: tenure
+        label: land tenure
+        match:
+          any:
+            - { framework: [housing_land, ecology], keywords: ["land trust", "community land", "conservancy"] }
+            - { model: [indigenous_commons] }
+            - { keywords: ["indigenous", "first nation", "tribal land"] }
+      - key: steward
+        label: ecological stewardship
+        match:
+          any:
+            - { framework: [ecology], keywords: ["conservat", "restor", "wildlife", "rewild", "watershed", "habitat"] }
+        # ~1,150 geocoded orgs match
+      - key: producer
+        label: regenerative production
+        match:
+          any:
+            - { framework: [food], keywords: ["farm", "grower", "agroecolog", "permaculture", "regenerative"] }
+
+  - id: food_waste_loop
+    name: Food waste-to-soil loop
+    problem: >
+      Edible surplus feeds people, inedible surplus feeds soil, and gardens
+      close the loop by growing more food. Requires rescue logistics,
+      composting capacity, and growing space in the same city.
+    evidence: data/taxonomy.yaml (Composting; Recycling and Reuse; Community Gardens via Gardening)
+    explanation: "could close a waste-to-soil-to-food loop (rescue surplus + compost + grow)"
+    roles:
+      - key: rescue
+        label: surplus rescue
+        match:
+          any:
+            - { keywords: ["food rescue", "food bank", "food pantry", "surplus food", "food waste", "community fridge"] }
+      - key: compost
+        label: composting
+        match:
+          any:
+            - { keywords: ["compost", "zero waste", "organics recycling"] }
+        # ~40 geocoded orgs match - the scarce role; loop fires mostly in cities
+      - key: grow
+        label: growing space
+        match:
+          any:
+            - { keywords: ["community garden", "allotment", "urban farm", "city farm"] }
+
+  - id: civic_information_commons
+    name: Civic information commons
+    problem: >
+      Local news deserts starve local democracy. Community media, an education
+      partner, and civic organizing groups can together rebuild a shared
+      information base that residents actually use.
+    evidence: data/taxonomy.yaml (Open Source Journalism [NEW_2026]; Media; Democracy Education)
+    explanation: "could rebuild a local information commons (community media + media education + civic organizing)"
+    roles:
+      - key: media
+        label: community media
+        match:
+          any:
+            - { keywords: ["community radio", "community media", "local news", "community newspaper", "community tv", "free radio"] }
+            - { framework: [recreation_arts, democracy], keywords: ["radio", "media collective", "press"] }
+      - key: education
+        label: media education
+        match:
+          any:
+            - { framework: [education], keywords: ["literacy", "school", "college", "education"] }
+      - key: civic
+        label: civic organizing
+        match:
+          any:
+            - { framework: [democracy], model: [nonprofit, collective, mutual_aid], keywords: ["civic", "community", "neighborhood", "neighbourhood", "residents"] }
+
+  - id: cooperative_incubator
+    name: Cooperative development pipeline
+    problem: >
+      New co-ops fail alone: they need an apex body for peer support and
+      standards, patient cooperative finance, and technical education.
+      Together these form a regional co-op incubator.
+    evidence: data/relationships.csv (apex membership patterns); MAP-V3-PLAN.md phase 2
+    explanation: "could incubate new cooperatives regionally (apex support + cooperative finance + technical education)"
+    roles:
+      - key: apex
+        label: apex federation
+        match:
+          any:
+            - { model: [federation] }
+        # ~940 geocoded orgs match
+      - key: finance
+        label: cooperative finance
+        match:
+          any:
+            - { model: [credit_union] }
+            - { keywords: ["credit union", "cooperative bank", "cdfi", "microfinance", "building society"] }
+      - key: education
+        label: technical education
+        match:
+          any:
+            - { model: [research, education_inst] }
+            - { framework: [education, cooperatives], keywords: ["training", "institute", "school", "development center", "development centre"] }
+
+  - id: disaster_resilience_grid
+    name: Disaster resilience grid
+    problem: >
+      When infrastructure fails, response speed depends on relationships that
+      already exist: neighborhood mutual aid for distribution, clinical
+      capacity for care, and a coordinating body for logistics.
+    evidence: data/taxonomy.yaml (Mutual Aid [NEW_2026]; Climate Adaptation [NEW_2026])
+    explanation: "could form a pre-wired disaster response grid (neighborhood distribution + clinical care + coordination)"
+    roles:
+      - key: distribution
+        label: neighborhood distribution
+        match:
+          any:
+            - { model: [mutual_aid] }
+      - key: care
+        label: clinical care
+        match:
+          any:
+            - { framework: [healthcare], keywords: ["clinic", "health", "medical", "ambulance", "first aid"] }
+      - key: coordination
+        label: coordination
+        match:
+          any:
+            - { framework: [conflict], keywords: ["emergency", "disaster", "crisis", "relief", "response"] }
+            - { model: [federation] }
+            - { keywords: ["emergency", "disaster", "civil protection", "rescue"] }
+
+  - id: community_energy_transition
+    name: Community energy transition
+    problem: >
+      Energy bills drain neighborhoods; community-owned generation keeps the
+      money local. Needs a generation co-op, finance for the capital cost,
+      and a civic anchor to aggregate demand and host installations.
+    evidence: data/taxonomy.yaml (Community Energy [NEW_2026]; Renewable Energy)
+    explanation: "could stand up community-owned energy (generation co-op + local finance + civic anchor)"
+    roles:
+      - key: generation
+        label: generation
+        match:
+          any:
+            - { framework: [energy_digital] }
+            - { keywords: ["energy co-op", "energy coop", "community energy", "solar co-op", "community solar", "wind co-op"] }
+        # thin today (~110 geocoded) - documented growth area, keep the pattern
+      - key: finance
+        label: local finance
+        match:
+          any:
+            - { model: [credit_union] }
+            - { keywords: ["credit union", "cooperative bank", "cdfi", "community shares"] }
+      - key: anchor
+        label: civic anchor
+        match:
+          any:
+            - { framework: [democracy, education], keywords: ["community center", "community centre", "village hall", "school", "library", "church", "community association"] }
+
+  - id: eldercare_commons
+    name: Eldercare commons
+    problem: >
+      Aging in place fails without three supports: cooperative or co-housing
+      arrangements, day-to-day practical help, and accessible clinical care.
+    evidence: data/taxonomy.yaml (Eldercare Commons [NEW_2026]; Seniors' Health)
+    explanation: "could support aging in community (co-housing + practical help + clinical care)"
+    roles:
+      - key: housing
+        label: co-housing
+        match:
+          any:
+            - { framework: [housing_land], keywords: ["cohousing", "co-housing", "housing co-op", "housing coop", "senior housing", "retirement community"] }
+            - { model: [housing_commons] }
+      - key: support
+        label: practical support
+        match:
+          any:
+            - { keywords: ["elder", "senior", "older people", "age uk", "aging", "ageing", "befriending"] }
+            - { model: [mutual_aid], keywords: ["elder", "senior", "older", "shopping", "errands"] }
+      - key: care
+        label: clinical care
+        match:
+          any:
+            - { framework: [healthcare], keywords: ["clinic", "health", "care", "hospice", "nursing"] }
