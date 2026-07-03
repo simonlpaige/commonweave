@@ -1,4 +1,4 @@
-﻿"""
+"""
 Map V2 data pipeline:
 1. Assign quality tiers (A/B/C/D) to all orgs
 2. Generate derived network edges (same-section proximity)
@@ -19,6 +19,28 @@ SEARCH_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave\data\search'
 MAP_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave\data\map'
 
 # Framework sections
+# Map from DB framework_area values to canonical frontend section names.
+# The DB mixes the 10 concrete map sections with the framework's abstract
+# buckets (democratic_sovereignty et al., ~121k rows). Without this mapping
+# those orgs would ship with section names the frontend can't color or
+# filter. Ported from tools/rebuild_map_data.py (now a wrapper around this).
+AREA_MAP = {
+    'democratic_sovereignty': 'democracy',
+    'universal_sufficiency':  'food',
+    'transparency_by_default': 'democracy',
+    'ecological_equilibrium':  'ecology',
+    'economic_democracy':      'cooperatives',
+}
+
+
+def canonical_section(area):
+    if not area:
+        return 'unknown'
+    if area in SECTIONS:
+        return area
+    return AREA_MAP.get(area, 'unknown')
+
+
 SECTIONS = [
     'democracy', 'cooperatives', 'healthcare', 'food', 'education',
     'housing_land', 'conflict', 'energy_digital', 'recreation_arts', 'ecology'
@@ -64,33 +86,81 @@ def ensure_risk_context_column(db):
         db.commit()
 
 
+def org_cols(db):
+    return {r[1] for r in db.execute("PRAGMA table_info(organizations)").fetchall()}
+
+
+def ensure_working_columns(db):
+    """The live DB schema drifted from the one this exporter was written for
+    (no quality_tier/review_status/scored_pass/alignment_score...). This
+    script must ALWAYS run against a disposable COPY of the DB (see
+    data/DB-SAFETY.md), so it may add the working columns it needs."""
+    cols = org_cols(db)
+    if 'quality_tier' not in cols:
+        db.execute("ALTER TABLE organizations ADD COLUMN quality_tier TEXT")
+        db.commit()
+        print("Added quality_tier working column (schema drift shim).")
+
+
+# ── OPSEC / regional masking (REDTEAM-BUILD-PLAN 2026-05-19 §2.3, CW-3.1) ──
+# Tier 3: high-risk contexts -> NO pins at all; orgs appear only in country
+# aggregate counts. Judgment call, reviewed 2026-07-03; edit deliberately.
+HIGH_RISK_COUNTRIES = {
+    'BY', 'MM', 'ET', 'CN', 'RU', 'AF', 'IR', 'KP', 'SY', 'ER', 'TM',
+    'SA', 'EG', 'NI', 'CU', 'VE', 'SD', 'SS', 'LY', 'YE', 'SO', 'HK',
+}
+# Tier 2: org-level risk flag -> coordinates coarsened to ~11 km.
+MODERATE_RISK_VALUES = {'sensitive', 'moderate', 'hybrid_risk'}
+# Org-level hard flag (risk_context) that always suppresses the pin.
+HIGH_RISK_VALUES = {'high', 'hostile', 'suppress'}
+
+OMITTED_SENSITIVE = Counter()   # country_code -> count, reported in stats
+
+
 def assign_tiers(db):
     """Assign quality tiers based on data completeness."""
     c = db.cursor()
+    cols = org_cols(db)
+    has_review = 'review_status' in cols
+    has_scored = 'scored_pass' in cols
+    has_tier_letter = 'tier' in cols
 
     c.execute("UPDATE organizations SET quality_tier = NULL WHERE status='active'")
 
-    # Tier A: reviewed rows with both description and website
-    c.execute("""UPDATE organizations SET quality_tier = 'tier_a'
-                 WHERE status='active' AND review_status='reviewed'
+    # Tier A: reviewed rows with both description and website. When the
+    # schema has no review_status, trust a pre-existing letter 'A' in tier.
+    if has_review:
+        a_gate = "review_status='reviewed'"
+    elif has_tier_letter:
+        a_gate = "UPPER(TRIM(COALESCE(tier,''))) IN ('A','TIER_A')"
+    else:
+        a_gate = '0'
+    c.execute(f"""UPDATE organizations SET quality_tier = 'tier_a'
+                 WHERE status='active' AND {a_gate}
                  AND description IS NOT NULL AND description != ''
                  AND website IS NOT NULL AND website != ''""")
     tier_a = c.rowcount
 
     # Tier B: sourced rows with enough public detail to show on the map
-    c.execute("""UPDATE organizations SET quality_tier = 'tier_b'
+    b_extra = "OR (review_status='reviewed' AND website IS NOT NULL AND website != '')" if has_review else (
+        "OR UPPER(TRIM(COALESCE(tier,''))) IN ('B','TIER_B')" if has_tier_letter else '')
+    c.execute(f"""UPDATE organizations SET quality_tier = 'tier_b'
                  WHERE status='active' AND quality_tier IS NULL
                  AND (
                       (description IS NOT NULL AND description != '')
-                      OR (review_status='reviewed' AND website IS NOT NULL AND website != '')
+                      {b_extra}
                       OR source IN ('web_research', 'manual_curation', 'ProPublica')
                   )""")
     tier_b = c.rowcount
 
-    # Tier C: passed the keyword scorer but has not been reviewed
-    c.execute("""UPDATE organizations SET quality_tier = 'tier_c'
+    # Tier C: passed the keyword scorer but has not been reviewed. Without a
+    # scored_pass column, any row with a recognized framework_area counts as
+    # keyword-passed (that is what assigned the area in the first place).
+    c_gate = 'scored_pass = 1' if has_scored else (
+        "framework_area IS NOT NULL AND TRIM(framework_area) NOT IN ('', 'unknown')")
+    c.execute(f"""UPDATE organizations SET quality_tier = 'tier_c'
                  WHERE status='active' AND quality_tier IS NULL
-                 AND scored_pass = 1""")
+                 AND {c_gate}""")
     tier_c = c.rowcount
 
     # Tier D: everything else that's active
@@ -110,11 +180,17 @@ def build_map_points(db):
     """Extract map-worthy points (Tier A, B, C only)."""
     c = db.cursor()
     
-    # Get all Tier A/B/C orgs with coordinates
-    c.execute("""
+    # Get all Tier A/B/C orgs with coordinates. Columns that no longer exist
+    # in the live schema are selected as NULL literals so the row unpack
+    # below keeps working (schema drift shim; see ensure_working_columns).
+    cols = org_cols(db)
+    sel_align = 'alignment_score' if 'alignment_score' in cols else 'NULL'
+    sel_contact = 'contact_url' if 'contact_url' in cols else 'NULL'
+    sel_verified = 'last_verified_at' if 'last_verified_at' in cols else 'NULL'
+    c.execute(f"""
         SELECT id, name, lat, lon, framework_area, model_type, website, description,
-               country_code, state_province, annual_revenue, source, quality_tier, alignment_score,
-               city, contact_url, risk_context, last_verified_at
+               country_code, state_province, annual_revenue, source, quality_tier, {sel_align},
+               city, {sel_contact}, risk_context, {sel_verified}
         FROM organizations
         WHERE status='active' AND lat IS NOT NULL AND lon IS NOT NULL
           AND quality_tier IN ('tier_a', 'tier_b', 'tier_c')
@@ -130,7 +206,24 @@ def build_map_points(db):
         (org_id, name, lat, lon, area, mtype, website, desc, cc, state, revenue,
          source, tier, align, city, contact_url, risk_context, last_verified) = row
 
+        # Rows with a NULL/empty id can't be referenced by edges, URL hashes,
+        # or corrections; skip them (data bug tracked in quality_gate).
+        if not org_id:
+            continue
+
         tier_letter = tier.replace('tier_', '').upper() if tier else 'D'
+
+        # OPSEC masking (CW-3.1). High-risk context: no pin at all - the org
+        # still exists in country aggregates, never as a coordinate.
+        rc_val = (risk_context or 'normal').strip().lower()
+        if (cc or '').upper() in HIGH_RISK_COUNTRIES or rc_val in HIGH_RISK_VALUES:
+            OMITTED_SENSITIVE[(cc or '??').upper()] += 1
+            continue
+        # Moderate risk: coarsen published coordinates to ~11 km so the pin
+        # names a district, not a doorstep.
+        if rc_val in MODERATE_RISK_VALUES:
+            lat = round(lat, 1)
+            lon = round(lon, 1)
 
         # Truncate fields
         if website:
@@ -148,7 +241,7 @@ def build_map_points(db):
             'n': (name or '')[:80],
             'la': round(lat, 4),
             'lo': round(lon, 4),
-            'f': area or 'democracy',
+            'f': canonical_section(area),
             'm': mtype or 'nonprofit',
             't': tier_letter,
             'cc': cc or 'US',
@@ -304,7 +397,7 @@ def build_country_aggregates(db):
     c = db.cursor()
     
     c.execute("""
-        SELECT country_code, framework_area, COUNT(*), SUM(CASE WHEN verified=1 THEN 1 ELSE 0 END),
+        SELECT country_code, framework_area, COUNT(*), SUM(0),
                SUM(CASE WHEN quality_tier='tier_a' THEN 1 WHEN quality_tier='tier_b' THEN 1 ELSE 0 END)
         FROM organizations
         WHERE status='active' AND framework_area IS NOT NULL
@@ -322,7 +415,7 @@ def build_country_aggregates(db):
         countries[cc]['total'] += count
         countries[cc]['verified'] += (verified or 0)
         countries[cc]['quality'] += (quality or 0)
-        countries[cc]['sections'][area] = count
+        countries[cc]['sections'][canonical_section(area)] += count
     
     # Compute System Completeness score (0-100)
     for cc, data in countries.items():
@@ -383,7 +476,10 @@ def compute_db_totals(db):
 
     # orgs_total_db: every row that has not been merged away. This is the
     # "candidates" number quoted on the homepage.
-    c.execute("SELECT COUNT(*) FROM organizations WHERE merged_into IS NULL")
+    if 'merged_into' in org_cols(db):
+        c.execute("SELECT COUNT(*) FROM organizations WHERE merged_into IS NULL")
+    else:
+        c.execute("SELECT COUNT(*) FROM organizations")
     orgs_total_db = c.fetchone()[0]
 
     # orgs_in_directory: post-trim active rows. A subset of total_db.
@@ -475,6 +571,7 @@ def main():
 
     # Step 0: Make sure the risk_context column exists. Cheap and idempotent.
     ensure_risk_context_column(db)
+    ensure_working_columns(db)
 
     # Step 1: Assign tiers
     print("\n--- Step 1: Assigning quality tiers ---")
@@ -520,10 +617,14 @@ def main():
     # Write outputs
     print("\n--- Writing outputs ---")
 
-    pts_path = os.path.join(SEARCH_DIR, 'map_points_v2.json')
+    # v3 filenames (2026-07-03): the old orgs.geojson / stats.json /
+    # map_points_v2.json paths are left alone deliberately - see
+    # reviews/redteam-2026-07-02-consolidated.md (workspace sync kept
+    # restoring stale copies over in-place rewrites of exactly these files).
+    pts_path = os.path.join(SEARCH_DIR, 'map_points.v3.json')
     with open(pts_path, 'w') as f:
         json.dump(export_points, f, separators=(',', ':'))
-    print(f"  map_points_v2.json: {os.path.getsize(pts_path)/1024:.0f} KB ({len(export_points):,} points)")
+    print(f"  map_points.v3.json: {os.path.getsize(pts_path)/1024:.0f} KB ({len(export_points):,} points)")
 
     # Phase 2: also emit data/map/orgs.geojson, the FeatureCollection the new
     # MapLibre-based map reads. Same fields as the compact JSON above, just
@@ -532,7 +633,7 @@ def main():
     # Coordinates are explicitly clamped to 4 decimals (~11 m precision) so a
     # future regression in the upstream pipeline can't accidentally start
     # emitting 7-decimal coords and bloat the file by 25%+.
-    orgs_geojson_path = os.path.join(MAP_DIR, 'orgs.geojson')
+    orgs_geojson_path = os.path.join(MAP_DIR, 'orgs.v3.geojson')
     features = []
     for p in export_points:
         feat = {
@@ -547,7 +648,7 @@ def main():
         features.append(feat)
     with open(orgs_geojson_path, 'w', encoding='utf-8') as f:
         json.dump({'type': 'FeatureCollection', 'features': features}, f, separators=(',', ':'))
-    print(f"  data/map/orgs.geojson: {os.path.getsize(orgs_geojson_path)/1024:.0f} KB ({len(features):,} features)")
+    print(f"  data/map/orgs.v3.geojson: {os.path.getsize(orgs_geojson_path)/1024:.0f} KB ({len(features):,} features)")
 
     edges_path = os.path.join(SEARCH_DIR, 'map_edges.json')
     with open(edges_path, 'w') as f:
@@ -594,14 +695,17 @@ def main():
         'edges_total': len(edges),
         'edges_by_type': dict(edge_type_counts),
         'sections': SECTIONS,
+        # Pins withheld for safety (high-risk regions; see HIGH_RISK_COUNTRIES).
+        'sensitive_pins_withheld': dict(OMITTED_SENSITIVE),
+        'sensitive_pins_withheld_total': sum(OMITTED_SENSITIVE.values()),
         'last_built': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'),
         'last_built_date': datetime.now(timezone.utc).strftime('%Y-%m-%d'),
         'source_script': 'data/build_map_v2.py',
     }
-    stats_path = os.path.join(MAP_DIR, 'stats.json')
+    stats_path = os.path.join(MAP_DIR, 'stats.v3.json')
     with open(stats_path, 'w', encoding='utf-8') as f:
         json.dump(stats, f, indent=2)
-    print(f"  data/map/stats.json: {os.path.getsize(stats_path)/1024:.1f} KB")
+    print(f"  data/map/stats.v3.json: {os.path.getsize(stats_path)/1024:.1f} KB")
 
     # Edge schema stub. Phase 2 will replace this with a real schema and add
     # the corresponding org schema.

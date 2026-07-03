@@ -19,6 +19,15 @@ const { execFileSync, execSync } = require('child_process');
 
 const WORKSPACE_DATA = path.resolve(__dirname, '../data');
 const REPO_DIR       = 'C:/Users/simon/code/commonweave';
+
+// Refuse to run when the publish checkout doesn't exist (e.g. when invoked
+// from a sandbox/CI). Without this guard the copy step manufactures literal
+// 'C:/Users/...' junk files inside whatever cwd it runs from (red-team
+// 2026-07-03: it silently clobbered freshly built exports that way).
+if (!fs.existsSync(REPO_DIR) || !fs.statSync(REPO_DIR).isDirectory()) {
+  console.error(`sync-frontend-stats: publish repo not found at ${REPO_DIR}; aborting.`);
+  process.exit(1);
+}
 const REPO_DATA      = path.join(REPO_DIR, 'data');
 const LOG_PATH       = path.resolve(__dirname, '../data/sync-frontend-stats.log');
 
