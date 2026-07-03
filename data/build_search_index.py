@@ -1,4 +1,4 @@
-﻿"""
+"""
 Build static JSON search indexes from commonweave_directory.db + regional markdown files.
 Output:
   data/search/index.json      - country list + stats (lightweight, loaded on page load)
@@ -14,10 +14,15 @@ import re
 import glob
 from datetime import datetime
 
-DB_PATH = r'C:\Users\simon\.openclaw\workspace\commonweave\data\commonweave_directory.db'
-REGIONAL_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave\data\regional'
-OUTPUT_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave\data\search'
-COMMONWEAVE_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave'
+# Repo-relative by default; override with COMMONWEAVE_DB (e.g. an
+# integrity-checked snapshot copy - see data/DB-SAFETY.md). The old hardcoded
+# Windows path broke this script for every other machine and runtime.
+DB_PATH = os.environ.get('COMMONWEAVE_DB') or os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), 'commonweave_directory.db')
+_HERE = os.path.dirname(os.path.abspath(__file__))
+REGIONAL_DIR = os.path.join(_HERE, 'regional')
+OUTPUT_DIR = os.path.join(_HERE, 'search')
+COMMONWEAVE_DIR = os.path.dirname(_HERE)
 ACTIVE_WHERE = "status='active'"
 
 os.makedirs(OUTPUT_DIR, exist_ok=True)
@@ -60,7 +65,7 @@ c.execute(f"SELECT COUNT(*) FROM organizations WHERE {ACTIVE_WHERE}")
 total_orgs = c.fetchone()[0]
 
 c.execute("""
-    SELECT country_code, country_name, COUNT(*) as n
+    SELECT country_code, country AS country_name, COUNT(*) as n
     FROM organizations
     WHERE country_code IS NOT NULL AND country_code != '' AND status='active'
     GROUP BY country_code
@@ -144,7 +149,8 @@ print(f"  US_meta.json: {len(states)} states")
 # Per-state JSON files (loaded on demand when user selects a state)
 for state_code, state_count in states.items():
     c.execute("""
-        SELECT name, city, ntee_code, website, annual_revenue, description, registration_id
+        SELECT name, city, ntee_code, website, annual_revenue, description,
+               NULL AS registration_id
         FROM organizations
         WHERE country_code='US' AND status='active' AND state_province=?
         ORDER BY COALESCE(annual_revenue,0) DESC, name ASC
@@ -260,10 +266,10 @@ for f in regional_files:
     db.row_factory = sqlite3.Row
     dc = db.cursor()
     dc.execute("""
-        SELECT name, description, website, city, framework_area, alignment_score
+        SELECT name, description, website, city, framework_area, NULL AS alignment_score
         FROM organizations
         WHERE country_code=? AND status='active'
-        ORDER BY COALESCE(alignment_score,0) DESC, name ASC
+        ORDER BY name ASC
     """, (code,))
     db_orgs_seen = set(o['n'] for o in orgs)
     for row in dc.fetchall():

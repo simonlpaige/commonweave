@@ -190,6 +190,10 @@ def check_ollama():
 # ─── Hard relevance rules (fast path before LLM) ────────────────────────────
 
 HARD_EXCLUDE = [
+    # Scraper artifacts, not organizations (red-team 2026-07-03: 96 junk rows
+    # in DB traced to queue items like 'Redirecting to https://...').
+    r'^redirecting to\b', r'https?://', r'\]\(', r'\.xlsx?\b',
+    r'^\d+(st|nd|rd|th) annual\b', r'spreadsheet',
     r'NAID\s+\d+', r'^cooperative agreement', r'^cooperative agreements',
     r'\barchdiocese\b', r'\bdiocese\b', r'\bparish\b',
     r'in (ancient|roman|medieval|byzantine|ottoman)\b',
@@ -253,10 +257,32 @@ def quick_check(org):
 
 # ─── Database ─────────────────────────────────────────────────────────────────
 
+# Single-writer discipline (see data/DB-SAFETY.md). db_guard acquires the
+# shared writer lock, sets busy_timeout + WAL, and checkpoints on release, so
+# this inserter can't tear the file while other agents/readers are active.
+sys.path.insert(0, os.path.join(ROOT, 'data'))
+try:
+    import db_guard
+except ImportError:
+    db_guard = None
+
 def get_db():
-    db = sqlite3.connect(DB_PATH)
+    if db_guard is not None:
+        db_guard.acquire_lock('drip-inserter.py')
+    db = sqlite3.connect(DB_PATH, timeout=15)
+    db.execute('PRAGMA busy_timeout = 15000')
+    db.execute('PRAGMA journal_mode = WAL')
     db.row_factory = sqlite3.Row
     return db
+
+def close_db(db):
+    try:
+        db.commit()
+        db.execute('PRAGMA wal_checkpoint(TRUNCATE)')
+        db.close()
+    finally:
+        if db_guard is not None:
+            db_guard.release_lock()
 
 def norm_url(url):
     if not url: return ''
@@ -284,6 +310,23 @@ def is_duplicate(db, name, website, cc):
                 return True
     return False
 
+# Canonical framework_area values. The DB currently mixes two taxonomies
+# (map sections like 'housing_land' + framework buckets like
+# 'democratic_sovereignty') and at least one junk campaign tag
+# ('coverage repair', 9.6k rows). New inserts normalize; anything
+# unrecognized becomes 'unknown' instead of inventing a new category.
+FRAMEWORK_CANON = {
+    'healthcare', 'education', 'food', 'housing_land', 'ecology',
+    'democracy', 'cooperatives', 'conflict', 'energy_digital',
+    'recreation_arts', 'labor', 'justice',
+    'democratic_sovereignty', 'universal_sufficiency',
+    'transparency_by_default', 'unknown',
+}
+
+def canon_framework(v):
+    v = (v or 'unknown').strip().lower().replace(' ', '_').replace('-', '_')
+    return v if v in FRAMEWORK_CANON else 'unknown'
+
 def insert_org(db, c):
     oid = c.get('id') or f"drip-{sha_id(c.get('name','') + c.get('country_code','') + now_iso())}"
     ts = now_iso()
@@ -301,7 +344,7 @@ def insert_org(db, c):
             (c.get('state_province') or '')[:200],
             (c.get('country') or '')[:200],
             (c.get('country_code') or '')[:10],
-            (c.get('framework_area') or 'unknown')[:100],
+            canon_framework(c.get('framework_area'))[:100],
             (c.get('model_type') or 'unknown')[:100],
             'candidate',
             (c.get('source') or 'drip-inserter')[:200],
@@ -450,8 +493,14 @@ def main():
             time.sleep(sleep_time)
 
     save_feedback(fb)
-    db.close()
+    close_db(db)  # commit + WAL checkpoint + release writer lock
     print(f"\nDone. inserted={inserted_total}, filtered={filtered_total}, dup_skips={skipped_dup}")
 
 if __name__ == '__main__':
-    main()
+    try:
+        main()
+    finally:
+        # Never leave the writer lock behind on a crash; other agents would
+        # otherwise wait out the 30-minute stale window for nothing.
+        if db_guard is not None:
+            db_guard.release_lock()
