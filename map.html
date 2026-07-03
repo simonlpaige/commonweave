@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Commonweave Map: networks of change</title>
 <meta property="og:title" content="Commonweave Map: networks of change">
 <meta property="og:description" content="An interactive map of aligned civil society organizations. Open data, CC0. Numbers reflect what is actually verified.">
@@ -42,9 +42,9 @@
      by MapLibre's native cluster source, no GPU layer required. See
      ensureDeckLoaded() below. -->
 <!-- (deck.gl script tag intentionally omitted; injected on first use.) -->
-<!-- Turf.js: viewport spatial joins, distance calculations, used by Phase 3
-     need-pathway scoring and Phase 4 system-health calculations. -->
-<script src="https://unpkg.com/@turf/turf@7/turf.min.js"></script>
+<!-- Turf.js removed: nothing in map.html, scoring.js, or search.js calls it.
+     scoring.js ships its own haversine; viewport health is plain bbox math.
+     Removing it saves ~620KB of parser-blocking JS on first load. -->
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -599,6 +599,86 @@ html, body {
 }
 .pop-correct:hover { color: var(--text-dim); }
 
+/* "Near me" button: sits under the search box; also rendered in the mobile
+   sheet. Geolocates, switches to the geographic view, lists nearest orgs. */
+.nearme-btn {
+  display: flex; align-items: center; justify-content: center; gap: 6px;
+  width: 100%; margin-top: 8px; padding: 7px 10px;
+  border-radius: 8px; border: 1px solid var(--border-bright);
+  background: var(--bg-elevated); color: var(--accent);
+  font-family: var(--f-body); font-size: 11px; font-weight: 600;
+  cursor: pointer; transition: background 0.15s, color 0.15s;
+}
+.nearme-btn:hover { background: #1a2e1a; }
+.nearme-btn[disabled] { opacity: 0.5; cursor: wait; }
+
+/* In-map legend: available in every view mode (the sidebar disappears on
+   phones, so the map itself must explain its own encoding). Collapsed to a
+   pill by default; expands on tap/click. */
+#map-legend {
+  position: absolute; left: 12px; bottom: 12px; z-index: 20;
+  font-family: var(--f-body);
+  max-width: 240px;
+}
+#map-legend .legend-toggle {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 6px 12px; border-radius: 16px;
+  background: rgba(13,25,13,0.92); backdrop-filter: blur(10px);
+  border: 1px solid var(--border-bright); color: var(--text-secondary);
+  font-size: 11px; font-weight: 600; cursor: pointer;
+}
+#map-legend .legend-toggle:hover { color: var(--text-primary); }
+#map-legend .legend-body {
+  display: none; margin-bottom: 8px; padding: 10px 12px;
+  background: rgba(13,25,13,0.94); backdrop-filter: blur(12px);
+  border: 1px solid var(--border-bright); border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+  max-height: 46vh; overflow-y: auto;
+}
+#map-legend.open .legend-body { display: block; }
+.legend-title {
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--text-muted); margin: 8px 0 5px;
+}
+.legend-title:first-child { margin-top: 0; }
+.legend-row { display: flex; align-items: center; gap: 7px; padding: 2px 0; font-size: 11px; color: var(--text-secondary); }
+.legend-row .lg-dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+.legend-note { font-size: 10px; color: var(--text-dim); line-height: 1.5; margin-top: 3px; }
+@media (max-width: 600px) {
+  #map-legend { bottom: 86px; } /* clear the FAB */
+}
+
+/* First-visit hint: one dismissible card, localStorage-gated. */
+#first-hint {
+  position: absolute; z-index: 22;
+  left: 50%; transform: translateX(-50%); top: 14px;
+  width: min(420px, calc(100% - 24px));
+  background: rgba(13,25,13,0.95); backdrop-filter: blur(12px);
+  border: 1px solid var(--border-bright); border-radius: 12px;
+  padding: 12px 38px 12px 14px;
+  font-size: 12px; color: var(--text-secondary); line-height: 1.55;
+  box-shadow: 0 10px 36px rgba(0,0,0,0.5);
+}
+#first-hint strong { color: var(--text-primary); }
+#first-hint .fh-title {
+  font-family: var(--f-mono); font-size: 9px; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--accent); margin-bottom: 5px;
+}
+#first-hint .fh-close {
+  position: absolute; top: 8px; right: 8px;
+  width: 26px; height: 26px; border-radius: 50%;
+  background: var(--bg-elevated); border: 1px solid var(--border);
+  color: var(--text-secondary); font-size: 15px; line-height: 1;
+  cursor: pointer;
+}
+#first-hint .fh-close:hover { color: var(--accent); }
+
+/* Basemap attribution (ODbL requires it visible): keep it compact, top-left
+   of the map area, styled to survive the dark chrome. */
+.maplibregl-ctrl-top-left .maplibregl-ctrl-attrib {
+  background: rgba(242,235,220,0.88); border-radius: 6px; font-size: 10px;
+}
+
 /* ═══════════ MOBILE / NARROW ═══════════
    Below 480px (which includes the iframe-on-homepage embed) the
    sidebar collapses entirely. The canvas takes the whole viewport,
@@ -673,12 +753,29 @@ html, body {
   .sheet-tier-btn[data-tier="A"].active { border-color: #4ade80; color: #4ade80; }
   .sheet-tier-btn[data-tier="B"].active { border-color: var(--accent); color: var(--accent); }
   .sheet-tier-btn[data-tier="C"].active { border-color: #7c9e6a; color: #7c9e6a; }
+  .sheet-search-input {
+    width: 100%; padding: 9px 10px;
+    background: var(--bg-surface); border: 1px solid var(--border);
+    border-radius: 8px; color: var(--text-primary);
+    font-family: var(--f-body); font-size: 13px; outline: none;
+  }
+
+  /* Detail panel becomes a full-width overlay on phones; 320px of a 360px
+     screen was an awkward not-quite-sheet. Close button grows to a real
+     thumb target. */
+  #detail-panel { width: 100%; right: -100%; }
+  #detail-panel.open { right: 0; }
+  .detail-close { width: 38px; height: 38px; font-size: 22px; }
+  .pop-inner { padding-bottom: max(20px, env(safe-area-inset-bottom)); }
 }
 @media (max-width: 480px) {
   /* Tighter spacing on the smallest screens. */
   .vh-row { gap: 8px; font-size: 10px; }
 }
-@media (min-width: 481px) { #mobile-fab, #mobile-sheet { display: none !important; } }
+/* Was min-width:481px, which fought the 600px sidebar collapse: between 481
+   and 600px the sidebar was hidden AND the FAB/sheet were hidden, leaving no
+   controls at all. Keep both breakpoints at 600/601. */
+@media (min-width: 601px) { #mobile-fab, #mobile-sheet { display: none !important; } }
 
 @keyframes counter-up { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:translateY(0); } }
 .stat-animate { animation: counter-up 0.5s cubic-bezier(0.4,0,0.2,1) forwards; }
@@ -751,15 +848,21 @@ html, body {
     <div class="sb-scroll">
       <div class="sb-stats">
         <div class="stat-card"><div class="stat-value" id="stat-orgs">-</div><div class="stat-label">Organizations</div></div>
-        <div class="stat-card"><div class="stat-value" id="stat-edges">-</div><div class="stat-label">Shared-area links</div></div>
+        <!-- Was "Shared-area links": edges are lazy-loaded now, so that card
+             always animated to 0 at boot. Countries comes from stats.json and
+             is true at first paint. -->
+        <div class="stat-card"><div class="stat-value" id="stat-countries">-</div><div class="stat-label">Countries</div></div>
         <div class="stat-card"><div class="stat-value" id="stat-visible">-</div><div class="stat-label">Visible</div></div>
         <div class="stat-card"><div class="stat-value" id="stat-tiers">-</div><div class="stat-label">Tiers</div></div>
       </div>
       <div class="sb-search">
         <div class="search-wrap">
           <span class="search-icon">⌕</span>
-          <input type="text" class="search-input" id="search-input" placeholder="Search organizations…" autocomplete="off" spellcheck="false">
+          <input type="text" class="search-input" id="search-input" placeholder="Search name, city, country…" autocomplete="off" spellcheck="false">
         </div>
+        <button class="nearme-btn" id="nearme-btn" type="button" title="Show organizations near your location (asks for browser permission; your location never leaves this page)">
+          &#128205; What&#8217;s near me?
+        </button>
       </div>
 
       <!-- Phase 3: Need-pathway panel. Plain language box that parses out a
@@ -796,8 +899,8 @@ html, body {
       <div class="tier-legend" id="tier-legend"></div>
       <div class="sb-label">View Mode</div>
       <div class="view-mode-wrap">
-        <button class="view-btn active" id="btn-network">🕸 Network</button>
-        <button class="view-btn" id="btn-geo">🌍 Geographic</button>
+        <button class="view-btn" id="btn-network">🕸 Network</button>
+        <button class="view-btn active" id="btn-geo">🌍 Geographic</button>
         <button class="view-btn" id="btn-health">⚖️ System Health</button>
       </div>
       <div class="sb-label">Guided Views</div>
@@ -824,6 +927,11 @@ html, body {
     <div id="ml-map" style="display:none"></div>
     <!-- Network mode: existing D3 force canvas. Hidden in Geographic mode. -->
     <canvas id="viz-canvas"></canvas>
+    <!-- In-map legend: the only legend a phone user ever sees (sidebar is
+         hidden under 600px). Populated by initMapLegend(). -->
+    <div id="map-legend" aria-live="polite"></div>
+    <!-- First-visit hint, dismissible, localStorage-gated. -->
+    <div id="first-hint" hidden></div>
   </div>
 </div>
 
@@ -1190,8 +1298,8 @@ async function loadData() {
   // built by build_map_v2.py). MapLibre's native cluster source ingests the
   // same parsed object, so we pay the fetch + parse cost exactly once.
   const [orgsFC, statsData, coverageData] = await Promise.all([
-    fetch('data/map/orgs.geojson').then(r => r.json()),
-    fetch('data/map/stats.json').then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch('data/map/orgs.v3.geojson').then(r => r.json()),
+    fetch('data/map/stats.v3.json').then(r => r.ok ? r.json() : null).catch(() => null),
     fetch('audit/coverage-summary.json').then(r => r.ok ? r.json() : null).catch(() => null)
   ]);
 
@@ -1393,7 +1501,11 @@ function isNodeVisible(node) {
   if (activePresetFilterFn && !activePresetFilterFn(node)) return false;
   if (searchTerm) {
     const s = searchTerm.toLowerCase();
-    if (!(node.n || '').toLowerCase().includes(s) && !(node.cc || '').toLowerCase().includes(s)) return false;
+    // Match the placeholder's promise: name, city, state/province, country.
+    if (!(node.n || '').toLowerCase().includes(s) &&
+        !(node.ci || '').toLowerCase().includes(s) &&
+        !(node.st || '').toLowerCase().includes(s) &&
+        !(node.cc || '').toLowerCase().includes(s)) return false;
   }
   return true;
 }
@@ -1875,7 +1987,7 @@ function renderConnections(node) {
     return `
       <div class="pop-connections">
         <div class="pop-connections-label">Connections</div>
-        <div class="conn-empty">No edges found for this org. Phase 2 only renders edges between Tier A/B/C orgs in the same proximity grid or curated federations.</div>
+        <div class="conn-empty">No known connections yet. Links appear when this org shares a federation, a verified partnership, or nearby complementary work with another listed org. Know one? Use &ldquo;Suggest correction&rdquo; above to tell us.</div>
       </div>`;
   }
   const items = rows.map(r => {
@@ -3305,5 +3417,3 @@ main().catch(e => {
 </script>
 </body>
 </html>
-
-

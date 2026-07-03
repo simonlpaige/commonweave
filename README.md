@@ -16,7 +16,7 @@ Here is a thing that is true and that almost no one talks about clearly: the mac
 
 Right now the answer is: whoever owns the machines. That's a design choice, not a law of nature. You could design it differently.
 
-The directory catalogs who is already designing it differently: cooperatives, community land trusts, mutual aid networks, open-source health platforms, participatory governance experiments, community energy grids, rural/off-grid resilience groups, and connector networks. The recovered working database was verified on 2026-05-04 at 149,507 organizations, 29,422 mapped rows, and 158 countries. The public static map/search export is older and must be rebuilt before its counters match the working database. The framework maps how those pieces fit together, what can compose into practical solution circuits, and what's still missing.
+The directory catalogs who is already designing it differently: cooperatives, community land trusts, mutual aid networks, open-source health platforms, participatory governance experiments, community energy grids, rural/off-grid resilience groups, and connector networks. As of the 2026-07-03 rebuild the working database holds 165,143 candidate rows (163,625 active in the directory), 29,378 of them geocoded on the map across 102 countries. The public static export was rebuilt from an integrity-checked snapshot on the same date; the canonical public counts live in `data/map/stats.v3.json` and every page reads from it at runtime. The database grows daily, so the live site labels its numbers with their build date rather than pretending to be real-time. The framework maps how those pieces fit together, what can compose into practical solution circuits, and what's still missing.
 
 It's not a manifesto. It's more like an engineering problem with a lot of political and historical constraints. The goal is to figure out what needs to be true for people to have food, shelter, healthcare, and a say in their own lives -- and then figure out how to make those things true.
 
@@ -47,7 +47,7 @@ This section matches ambition to evidence. Here is the concrete state of the pro
 
 ### The Directory
 
-The primary deliverable is a searchable database of organizations working in the framework's 10 areas. Numbers from the recovered working database at `data/commonweave_directory.db`, verified 2026-05-04. The public static export under `data/search/` and `data/map/` is older and should not be treated as canonical until rebuilt:
+The primary deliverable is a searchable database of organizations working in the framework's 10 areas. Numbers below are from the 2026-07-03 rebuild (see `data/map/stats.v3.json` for the current canonical counts; the static export under `data/search/` and `data/map/` was rebuilt the same day from an integrity-checked snapshot):
 
 - **164,783 candidate organizations** across **172 countries** (verified 2026-04-25 against `data/commonweave_directory.db`)
 - **27,217 geocoded points** visible on the interactive map; network edges are regenerated periodically

@@ -455,9 +455,14 @@ const DOCS = {
 };
 
 // ── Parse query param ──
+// SECURITY: `file` is attacker-controlled. Allowlist it to known docs so it
+// can't be used for path traversal (?file=../x) or to render arbitrary
+// same-origin files through the markdown pipeline. Unknown values fall back
+// to README rather than echoing the input anywhere.
 const params = new URLSearchParams(location.search);
-const file = params.get("file") || "README";
-const meta = DOCS[file] || { title: file, prev: null, next: null };
+const requested = params.get("file") || "README";
+const file = Object.prototype.hasOwnProperty.call(DOCS, requested) ? requested : "README";
+const meta = DOCS[file];
 
 // Set page title
 document.title = `${meta.title} - Commonweave`;
@@ -638,15 +643,4 @@ function initScrollSpy() {
     entries.forEach(entry => {
       const id = entry.target.id;
       const link = document.querySelector(`#toc-list a[href="#${id}"]`);
-      if (!link) return;
-      if (entry.isIntersecting) {
-        document.querySelectorAll("#toc-list a").forEach(a => a.classList.remove("toc-active"));
-        link.classList.add("toc-active");
-      }
-    });
-  }, { rootMargin: "-20% 0px -70% 0px" });
-  headings.forEach(h => observer.observe(h));
-}
-</script>
-</body>
-</html>
+      
