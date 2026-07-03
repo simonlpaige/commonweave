@@ -2,1925 +2,3930 @@
   "countries": {
     "AE": {
       "total": 18,
-      "mapped": 0
+      "verified": 0,
+      "quality": 18,
+      "sections": {
+        "unknown": 17,
+        "cooperatives": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "AF": {
-      "total": 32,
-      "mapped": 0
+      "total": 188,
+      "verified": 0,
+      "quality": 187,
+      "sections": {
+        "unknown": 187,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "AG": {
-      "total": 16,
-      "mapped": 0
+      "total": 201,
+      "verified": 0,
+      "quality": 200,
+      "sections": {
+        "unknown": 201
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "AL": {
-      "total": 17,
-      "mapped": 0
+      "total": 165,
+      "verified": 0,
+      "quality": 163,
+      "sections": {
+        "unknown": 162,
+        "democracy": 3
+      },
+      "completeness": 9.9,
+      "sections_present": 1
     },
     "AM": {
       "total": 8,
-      "mapped": 2
+      "verified": 0,
+      "quality": 8,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2,
+        "housing_land": 1,
+        "food": 2,
+        "unknown": 2
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "AO": {
-      "total": 23,
-      "mapped": 0
+      "total": 22,
+      "verified": 0,
+      "quality": 7,
+      "sections": {
+        "democracy": 2,
+        "unknown": 20
+      },
+      "completeness": 6.6,
+      "sections_present": 1
     },
     "AR": {
-      "total": 27,
-      "mapped": 10
+      "total": 24,
+      "verified": 0,
+      "quality": 23,
+      "sections": {
+        "democracy": 5,
+        "cooperatives": 16,
+        "housing_land": 1,
+        "food": 2
+      },
+      "completeness": 39.2,
+      "sections_present": 4
     },
     "AT": {
-      "total": 285,
-      "mapped": 140
+      "total": 162,
+      "verified": 0,
+      "quality": 158,
+      "sections": {
+        "democracy": 71,
+        "ecology": 6,
+        "cooperatives": 17,
+        "education": 6,
+        "energy_digital": 1,
+        "food": 58,
+        "housing_land": 3
+      },
+      "completeness": 69.1,
+      "sections_present": 7
     },
     "AU": {
-      "total": 48627,
-      "mapped": 85
+      "total": 45813,
+      "verified": 0,
+      "quality": 44549,
+      "sections": {
+        "democracy": 16674,
+        "ecology": 1882,
+        "cooperatives": 307,
+        "education": 5,
+        "energy_digital": 2,
+        "food": 26937,
+        "healthcare": 1,
+        "housing_land": 5
+      },
+      "completeness": 78.9,
+      "sections_present": 8
     },
     "AZ": {
-      "total": 77,
-      "mapped": 0
+      "total": 168,
+      "verified": 0,
+      "quality": 168,
+      "sections": {
+        "unknown": 168
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "BA": {
-      "total": 16,
-      "mapped": 0
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "unknown": 3
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "BD": {
       "total": 17,
-      "mapped": 7
+      "verified": 0,
+      "quality": 17,
+      "sections": {
+        "cooperatives": 8,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 7
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "BE": {
-      "total": 91,
-      "mapped": 43
+      "total": 61,
+      "verified": 0,
+      "quality": 61,
+      "sections": {
+        "democracy": 22,
+        "ecology": 3,
+        "cooperatives": 19,
+        "energy_digital": 2,
+        "food": 13,
+        "housing_land": 2
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "BF": {
-      "total": 115,
-      "mapped": 0
+      "total": 111,
+      "verified": 0,
+      "quality": 103,
+      "sections": {
+        "democracy": 1,
+        "unknown": 110
+      },
+      "completeness": 9.6,
+      "sections_present": 1
     },
     "BG": {
-      "total": 2195,
-      "mapped": 12
+      "total": 1673,
+      "verified": 0,
+      "quality": 1668,
+      "sections": {
+        "democracy": 1656,
+        "cooperatives": 7,
+        "education": 1,
+        "food": 6,
+        "housing_land": 1,
+        "recreation_arts": 2
+      },
+      "completeness": 59.9,
+      "sections_present": 6
     },
     "BH": {
       "total": 2,
-      "mapped": 0
+      "verified": 0,
+      "quality": 2,
+      "sections": {
+        "democracy": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "BI": {
       "total": 106,
-      "mapped": 0
+      "verified": 0,
+      "quality": 104,
+      "sections": {
+        "unknown": 106
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "BJ": {
-      "total": 112,
-      "mapped": 0
+      "total": 105,
+      "verified": 0,
+      "quality": 104,
+      "sections": {
+        "democracy": 1,
+        "unknown": 104
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "BN": {
-      "total": 12,
-      "mapped": 0
+      "total": 182,
+      "verified": 0,
+      "quality": 182,
+      "sections": {
+        "unknown": 181,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "BO": {
-      "total": 26,
-      "mapped": 8
+      "total": 18,
+      "verified": 0,
+      "quality": 17,
+      "sections": {
+        "democracy": 12,
+        "cooperatives": 2,
+        "education": 1,
+        "energy_digital": 1,
+        "housing_land": 1,
+        "food": 1
+      },
+      "completeness": 58.3,
+      "sections_present": 6
     },
     "BR": {
-      "total": 64755,
-      "mapped": 30
+      "total": 64510,
+      "verified": 0,
+      "quality": 64510,
+      "sections": {
+        "democracy": 47817,
+        "ecology": 3,
+        "cooperatives": 43,
+        "education": 3,
+        "food": 16642,
+        "housing_land": 1,
+        "recreation_arts": 1
+      },
+      "completeness": 70.0,
+      "sections_present": 7
     },
     "BW": {
-      "total": 17,
-      "mapped": 0
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 1,
+        "food": 1
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "BY": {
-      "total": 4,
-      "mapped": 0
+      "total": 174,
+      "verified": 0,
+      "quality": 174,
+      "sections": {
+        "unknown": 172,
+        "democracy": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "BZ": {
       "total": 2,
-      "mapped": 0
+      "verified": 0,
+      "quality": 2,
+      "sections": {
+        "democracy": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CA": {
-      "total": 294,
-      "mapped": 93
+      "total": 230,
+      "verified": 0,
+      "quality": 226,
+      "sections": {
+        "democracy": 76,
+        "ecology": 20,
+        "cooperatives": 23,
+        "education": 3,
+        "energy_digital": 1,
+        "food": 92,
+        "healthcare": 9,
+        "housing_land": 6
+      },
+      "completeness": 79.3,
+      "sections_present": 8
     },
     "CD": {
-      "total": 6,
-      "mapped": 0
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "CF": {
       "total": 99,
-      "mapped": 0
+      "verified": 0,
+      "quality": 99,
+      "sections": {
+        "unknown": 99
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "CG": {
-      "total": 103,
-      "mapped": 0
+      "total": 100,
+      "verified": 0,
+      "quality": 100,
+      "sections": {
+        "democracy": 1,
+        "unknown": 99
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CH": {
-      "total": 589,
-      "mapped": 302
+      "total": 347,
+      "verified": 0,
+      "quality": 73,
+      "sections": {
+        "democracy": 26,
+        "ecology": 10,
+        "cooperatives": 268,
+        "energy_digital": 2,
+        "food": 29,
+        "housing_land": 12
+      },
+      "completeness": 36.3,
+      "sections_present": 6
     },
     "CI": {
-      "total": 110,
-      "mapped": 1
+      "total": 109,
+      "verified": 0,
+      "quality": 107,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 3,
+        "unknown": 105
+      },
+      "completeness": 19.8,
+      "sections_present": 2
     },
     "CL": {
-      "total": 26,
-      "mapped": 12
+      "total": 21,
+      "verified": 0,
+      "quality": 20,
+      "sections": {
+        "democracy": 6,
+        "ecology": 1,
+        "cooperatives": 6,
+        "energy_digital": 1,
+        "food": 6,
+        "housing_land": 1
+      },
+      "completeness": 58.6,
+      "sections_present": 6
     },
     "CM": {
       "total": 111,
-      "mapped": 3
+      "verified": 0,
+      "quality": 111,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 6,
+        "unknown": 104
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "CN": {
-      "total": 32,
-      "mapped": 3
+      "total": 30,
+      "verified": 0,
+      "quality": 27,
+      "sections": {
+        "democracy": 1,
+        "ecology": 1,
+        "cooperatives": 6,
+        "housing_land": 2,
+        "food": 1,
+        "unknown": 19
+      },
+      "completeness": 47.5,
+      "sections_present": 5
     },
     "CO": {
-      "total": 38,
-      "mapped": 13
+      "total": 34,
+      "verified": 0,
+      "quality": 31,
+      "sections": {
+        "democracy": 6,
+        "ecology": 4,
+        "cooperatives": 16,
+        "education": 2,
+        "energy_digital": 1,
+        "housing_land": 1,
+        "food": 4
+      },
+      "completeness": 66.9,
+      "sections_present": 7
     },
     "CR": {
-      "total": 42,
-      "mapped": 6
+      "total": 38,
+      "verified": 0,
+      "quality": 38,
+      "sections": {
+        "democracy": 1,
+        "ecology": 15,
+        "cooperatives": 10,
+        "housing_land": 1,
+        "food": 11
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "CU": {
       "total": 157,
-      "mapped": 1
+      "verified": 0,
+      "quality": 125,
+      "sections": {
+        "democracy": 2,
+        "unknown": 155
+      },
+      "completeness": 9.0,
+      "sections_present": 1
     },
     "CY": {
       "total": 6,
-      "mapped": 1
+      "verified": 0,
+      "quality": 6,
+      "sections": {
+        "cooperatives": 2,
+        "unknown": 4
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CZ": {
-      "total": 33,
-      "mapped": 17
+      "total": 22,
+      "verified": 0,
+      "quality": 22,
+      "sections": {
+        "democracy": 10,
+        "ecology": 1,
+        "cooperatives": 6,
+        "food": 5
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "DE": {
-      "total": 749,
-      "mapped": 389
+      "total": 478,
+      "verified": 0,
+      "quality": 358,
+      "sections": {
+        "democracy": 235,
+        "ecology": 10,
+        "cooperatives": 50,
+        "education": 13,
+        "energy_digital": 2,
+        "food": 98,
+        "healthcare": 3,
+        "housing_land": 67
+      },
+      "completeness": 70.0,
+      "sections_present": 8
     },
     "DJ": {
-      "total": 39,
-      "mapped": 0
+      "total": 189,
+      "verified": 0,
+      "quality": 187,
+      "sections": {
+        "unknown": 188,
+        "democracy": 1
+      },
+      "completeness": 9.9,
+      "sections_present": 1
     },
     "DK": {
-      "total": 54,
-      "mapped": 25
+      "total": 38,
+      "verified": 0,
+      "quality": 31,
+      "sections": {
+        "democracy": 25,
+        "cooperatives": 3,
+        "education": 1,
+        "energy_digital": 1,
+        "food": 7,
+        "housing_land": 1
+      },
+      "completeness": 54.5,
+      "sections_present": 6
     },
     "DO": {
       "total": 142,
-      "mapped": 2
+      "verified": 0,
+      "quality": 119,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 5,
+        "energy_digital": 1,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 133
+      },
+      "completeness": 46.0,
+      "sections_present": 5
     },
     "DZ": {
       "total": 184,
-      "mapped": 0
+      "verified": 0,
+      "quality": 120,
+      "sections": {
+        "democracy": 1,
+        "food": 183
+      },
+      "completeness": 16.5,
+      "sections_present": 2
     },
     "EC": {
       "total": 27,
-      "mapped": 9
+      "verified": 0,
+      "quality": 25,
+      "sections": {
+        "democracy": 5,
+        "ecology": 5,
+        "cooperatives": 4,
+        "energy_digital": 1,
+        "recreation_arts": 1,
+        "food": 11
+      },
+      "completeness": 57.8,
+      "sections_present": 6
     },
     "EE": {
-      "total": 74,
-      "mapped": 36
+      "total": 42,
+      "verified": 0,
+      "quality": 42,
+      "sections": {
+        "democracy": 17,
+        "ecology": 1,
+        "cooperatives": 7,
+        "education": 2,
+        "food": 14,
+        "housing_land": 1
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "EG": {
       "total": 14,
-      "mapped": 5
+      "verified": 0,
+      "quality": 13,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 4,
+        "energy_digital": 1,
+        "food": 2,
+        "housing_land": 1,
+        "unknown": 5
+      },
+      "completeness": 48.2,
+      "sections_present": 5
     },
     "ER": {
-      "total": 13,
-      "mapped": 0
+      "total": 178,
+      "verified": 0,
+      "quality": 178,
+      "sections": {
+        "unknown": 177,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "ES": {
-      "total": 261,
-      "mapped": 125
+      "total": 189,
+      "verified": 0,
+      "quality": 172,
+      "sections": {
+        "democracy": 61,
+        "ecology": 8,
+        "cooperatives": 52,
+        "education": 20,
+        "food": 41,
+        "housing_land": 5,
+        "recreation_arts": 2
+      },
+      "completeness": 66.9,
+      "sections_present": 7
     },
     "ET": {
       "total": 14,
-      "mapped": 4
+      "verified": 0,
+      "quality": 14,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 6,
+        "education": 1,
+        "healthcare": 1,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 3
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "FI": {
-      "total": 71,
-      "mapped": 34
+      "total": 47,
+      "verified": 0,
+      "quality": 46,
+      "sections": {
+        "democracy": 25,
+        "ecology": 1,
+        "cooperatives": 9,
+        "education": 1,
+        "food": 10,
+        "housing_land": 1
+      },
+      "completeness": 59.4,
+      "sections_present": 6
     },
     "FJ": {
-      "total": 18,
-      "mapped": 2
+      "total": 5,
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "democracy": 1,
+        "ecology": 1,
+        "cooperatives": 1,
+        "housing_land": 1,
+        "food": 1
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "FR": {
-      "total": 285,
-      "mapped": 150
+      "total": 171,
+      "verified": 0,
+      "quality": 161,
+      "sections": {
+        "democracy": 71,
+        "ecology": 18,
+        "cooperatives": 28,
+        "education": 1,
+        "energy_digital": 8,
+        "food": 44,
+        "recreation_arts": 1
+      },
+      "completeness": 68.0,
+      "sections_present": 7
     },
     "GA": {
       "total": 117,
-      "mapped": 0
+      "verified": 0,
+      "quality": 111,
+      "sections": {
+        "unknown": 116,
+        "democracy": 1
+      },
+      "completeness": 9.7,
+      "sections_present": 1
     },
     "GB": {
-      "total": 13786,
-      "mapped": 13316
+      "total": 13518,
+      "verified": 0,
+      "quality": 11681,
+      "sections": {
+        "democracy": 3579,
+        "ecology": 1378,
+        "cooperatives": 223,
+        "education": 3766,
+        "energy_digital": 4,
+        "food": 507,
+        "healthcare": 3384,
+        "housing_land": 563,
+        "recreation_arts": 114
+      },
+      "completeness": 83.9,
+      "sections_present": 9
     },
     "GE": {
-      "total": 64,
-      "mapped": 0
+      "total": 5,
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "unknown": 4,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GH": {
-      "total": 30,
-      "mapped": 2
+      "total": 29,
+      "verified": 0,
+      "quality": 29,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2,
+        "energy_digital": 1,
+        "healthcare": 1,
+        "unknown": 24
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "GM": {
-      "total": 12,
-      "mapped": 0
+      "total": 6,
+      "verified": 0,
+      "quality": 6,
+      "sections": {
+        "democracy": 6
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GN": {
-      "total": 107,
-      "mapped": 0
+      "total": 104,
+      "verified": 0,
+      "quality": 104,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 1,
+        "unknown": 102
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "GR": {
-      "total": 96,
-      "mapped": 47
+      "total": 65,
+      "verified": 0,
+      "quality": 61,
+      "sections": {
+        "democracy": 32,
+        "ecology": 4,
+        "cooperatives": 14,
+        "education": 4,
+        "energy_digital": 4,
+        "food": 6,
+        "housing_land": 1
+      },
+      "completeness": 67.8,
+      "sections_present": 7
     },
     "GT": {
       "total": 42,
-      "mapped": 8
+      "verified": 0,
+      "quality": 14,
+      "sections": {
+        "democracy": 4,
+        "cooperatives": 4,
+        "education": 1,
+        "energy_digital": 1,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 30
+      },
+      "completeness": 40.0,
+      "sections_present": 6
     },
     "GW": {
-      "total": 12,
-      "mapped": 0
+      "total": 165,
+      "verified": 0,
+      "quality": 165,
+      "sections": {
+        "unknown": 164,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GY": {
       "total": 5,
-      "mapped": 1
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "democracy": 3,
+        "unknown": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "HN": {
       "total": 35,
-      "mapped": 6
+      "verified": 0,
+      "quality": 15,
+      "sections": {
+        "democracy": 3,
+        "cooperatives": 8,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 22
+      },
+      "completeness": 28.6,
+      "sections_present": 4
     },
     "HR": {
-      "total": 62,
-      "mapped": 31
+      "total": 37,
+      "verified": 0,
+      "quality": 37,
+      "sections": {
+        "democracy": 12,
+        "ecology": 3,
+        "cooperatives": 7,
+        "education": 1,
+        "food": 14
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "HT": {
       "total": 110,
-      "mapped": 4
+      "verified": 0,
+      "quality": 110,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 4,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 103
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "HU": {
-      "total": 69,
-      "mapped": 37
+      "total": 46,
+      "verified": 0,
+      "quality": 46,
+      "sections": {
+        "democracy": 25,
+        "ecology": 2,
+        "cooperatives": 7,
+        "food": 10,
+        "housing_land": 1,
+        "recreation_arts": 1
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "ID": {
-      "total": 37,
-      "mapped": 7
+      "total": 105,
+      "verified": 0,
+      "quality": 82,
+      "sections": {
+        "unknown": 94,
+        "democracy": 1,
+        "ecology": 1,
+        "cooperatives": 3,
+        "energy_digital": 3,
+        "food": 2,
+        "housing_land": 1
+      },
+      "completeness": 53.4,
+      "sections_present": 6
     },
     "IE": {
-      "total": 60,
-      "mapped": 30
+      "total": 41,
+      "verified": 0,
+      "quality": 39,
+      "sections": {
+        "democracy": 21,
+        "ecology": 5,
+        "cooperatives": 4,
+        "education": 1,
+        "food": 9,
+        "housing_land": 1
+      },
+      "completeness": 58.5,
+      "sections_present": 6
     },
     "IL": {
       "total": 11,
-      "mapped": 0
+      "verified": 0,
+      "quality": 11,
+      "sections": {
+        "unknown": 11
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "IN": {
-      "total": 81,
-      "mapped": 22
+      "total": 622,
+      "verified": 0,
+      "quality": 584,
+      "sections": {
+        "unknown": 531,
+        "cooperatives": 48,
+        "democracy": 26,
+        "ecology": 2,
+        "energy_digital": 2,
+        "food": 8,
+        "healthcare": 3,
+        "housing_land": 2
+      },
+      "completeness": 67.9,
+      "sections_present": 7
     },
     "IQ": {
-      "total": 33,
-      "mapped": 0
+      "total": 216,
+      "verified": 0,
+      "quality": 216,
+      "sections": {
+        "unknown": 216
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "IR": {
-      "total": 14,
-      "mapped": 2
+      "total": 13,
+      "verified": 0,
+      "quality": 13,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 8,
+        "unknown": 4
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "IS": {
-      "total": 5,
-      "mapped": 0
+      "total": 2,
+      "verified": 0,
+      "quality": 2,
+      "sections": {
+        "unknown": 2
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "IT": {
-      "total": 321,
-      "mapped": 157
+      "total": 281,
+      "verified": 0,
+      "quality": 280,
+      "sections": {
+        "democracy": 131,
+        "ecology": 8,
+        "cooperatives": 52,
+        "education": 2,
+        "food": 86,
+        "housing_land": 1,
+        "recreation_arts": 1
+      },
+      "completeness": 69.9,
+      "sections_present": 7
     },
     "JM": {
       "total": 19,
-      "mapped": 3
+      "verified": 0,
+      "quality": 18,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 2,
+        "energy_digital": 1,
+        "healthcare": 1,
+        "food": 2,
+        "unknown": 11
+      },
+      "completeness": 48.7,
+      "sections_present": 5
     },
     "JO": {
       "total": 11,
-      "mapped": 2
+      "verified": 0,
+      "quality": 11,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 4,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 4
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "JP": {
-      "total": 105,
-      "mapped": 54
+      "total": 76,
+      "verified": 0,
+      "quality": 61,
+      "sections": {
+        "democracy": 24,
+        "ecology": 4,
+        "cooperatives": 28,
+        "food": 7,
+        "healthcare": 1,
+        "housing_land": 12
+      },
+      "completeness": 54.1,
+      "sections_present": 6
     },
     "KE": {
-      "total": 87,
-      "mapped": 39
+      "total": 57,
+      "verified": 0,
+      "quality": 54,
+      "sections": {
+        "democracy": 22,
+        "ecology": 7,
+        "cooperatives": 6,
+        "education": 4,
+        "energy_digital": 2,
+        "food": 7,
+        "healthcare": 8,
+        "housing_land": 1
+      },
+      "completeness": 77.9,
+      "sections_present": 8
     },
     "KG": {
-      "total": 18,
-      "mapped": 0
+      "total": 358,
+      "verified": 0,
+      "quality": 358,
+      "sections": {
+        "unknown": 355,
+        "democracy": 1,
+        "cooperatives": 1,
+        "food": 1
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "KH": {
       "total": 19,
-      "mapped": 4
+      "verified": 0,
+      "quality": 19,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 4,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 12
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "KI": {
       "total": 7,
-      "mapped": 0
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "unknown": 7
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "KN": {
       "total": 7,
-      "mapped": 0
+      "verified": 0,
+      "quality": 7,
+      "sections": {
+        "unknown": 7
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "KR": {
       "total": 30,
-      "mapped": 4
+      "verified": 0,
+      "quality": 30,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 10,
+        "housing_land": 1,
+        "unknown": 18
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "KW": {
-      "total": 32,
-      "mapped": 0
+      "total": 193,
+      "verified": 0,
+      "quality": 193,
+      "sections": {
+        "unknown": 192,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "KZ": {
       "total": 7,
-      "mapped": 2
+      "verified": 0,
+      "quality": 7,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2,
+        "unknown": 4
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "LA": {
-      "total": 37,
-      "mapped": 0
+      "total": 317,
+      "verified": 0,
+      "quality": 316,
+      "sections": {
+        "unknown": 316,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "LB": {
       "total": 103,
-      "mapped": 2
+      "verified": 0,
+      "quality": 103,
+      "sections": {
+        "democracy": 1,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 100
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "LI": {
       "total": 30,
-      "mapped": 0
+      "verified": 0,
+      "quality": 26,
+      "sections": {
+        "unknown": 30
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "LK": {
       "total": 19,
-      "mapped": 5
+      "verified": 0,
+      "quality": 18,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 9,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 7
+      },
+      "completeness": 38.9,
+      "sections_present": 4
     },
     "LR": {
-      "total": 9,
-      "mapped": 0
+      "total": 8,
+      "verified": 0,
+      "quality": 7,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 1,
+        "unknown": 6
+      },
+      "completeness": 18.8,
+      "sections_present": 2
     },
     "LS": {
-      "total": 3,
-      "mapped": 0
+      "total": 2,
+      "verified": 0,
+      "quality": 2,
+      "sections": {
+        "democracy": 1,
+        "food": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "LT": {
-      "total": 12,
-      "mapped": 0
+      "total": 10,
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 1,
+        "unknown": 7
+      },
+      "completeness": 15.0,
+      "sections_present": 2
     },
     "LU": {
-      "total": 16,
-      "mapped": 1
+      "total": 12,
+      "verified": 0,
+      "quality": 10,
+      "sections": {
+        "democracy": 3,
+        "unknown": 9
+      },
+      "completeness": 9.2,
+      "sections_present": 1
     },
     "LV": {
-      "total": 8,
-      "mapped": 3
+      "total": 5,
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "democracy": 3,
+        "ecology": 1,
+        "food": 1
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "LY": {
       "total": 5,
-      "mapped": 0
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "democracy": 2,
+        "unknown": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "MA": {
-      "total": 125,
-      "mapped": 3
+      "total": 124,
+      "verified": 0,
+      "quality": 109,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 3,
+        "food": 1,
+        "unknown": 119
+      },
+      "completeness": 28.2,
+      "sections_present": 3
     },
     "MD": {
-      "total": 27,
-      "mapped": 0
+      "total": 25,
+      "verified": 0,
+      "quality": 2,
+      "sections": {
+        "unknown": 25
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "ME": {
       "total": 38,
-      "mapped": 0
+      "verified": 0,
+      "quality": 36,
+      "sections": {
+        "unknown": 37,
+        "democracy": 1
+      },
+      "completeness": 9.7,
+      "sections_present": 1
     },
     "MG": {
       "total": 120,
-      "mapped": 4
+      "verified": 0,
+      "quality": 111,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 4,
+        "unknown": 115
+      },
+      "completeness": 19.2,
+      "sections_present": 2
     },
     "MK": {
-      "total": 5,
-      "mapped": 1
+      "total": 4,
+      "verified": 0,
+      "quality": 4,
+      "sections": {
+        "democracy": 2,
+        "food": 2
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "ML": {
-      "total": 29,
-      "mapped": 0
+      "total": 20,
+      "verified": 0,
+      "quality": 10,
+      "sections": {
+        "democracy": 5,
+        "unknown": 15
+      },
+      "completeness": 7.5,
+      "sections_present": 1
     },
     "MM": {
       "total": 13,
-      "mapped": 2
+      "verified": 0,
+      "quality": 13,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 3,
+        "unknown": 9
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "MN": {
       "total": 6,
-      "mapped": 0
+      "verified": 0,
+      "quality": 6,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 2,
+        "unknown": 2
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "MR": {
       "total": 103,
-      "mapped": 0
+      "verified": 0,
+      "quality": 103,
+      "sections": {
+        "unknown": 103
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "MT": {
-      "total": 52,
-      "mapped": 24
+      "total": 29,
+      "verified": 0,
+      "quality": 29,
+      "sections": {
+        "democracy": 20,
+        "ecology": 1,
+        "cooperatives": 5,
+        "food": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MU": {
       "total": 29,
-      "mapped": 0
+      "verified": 0,
+      "quality": 22,
+      "sections": {
+        "unknown": 29
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "MW": {
-      "total": 9,
-      "mapped": 0
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "democracy": 2,
+        "food": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "MX": {
-      "total": 36,
-      "mapped": 12
+      "total": 45,
+      "verified": 0,
+      "quality": 45,
+      "sections": {
+        "democracy": 20,
+        "ecology": 4,
+        "cooperatives": 10,
+        "food": 10,
+        "housing_land": 1
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "MY": {
-      "total": 40,
-      "mapped": 3
+      "total": 39,
+      "verified": 0,
+      "quality": 17,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 5,
+        "unknown": 32
+      },
+      "completeness": 14.4,
+      "sections_present": 2
     },
     "MZ": {
-      "total": 19,
-      "mapped": 2
+      "total": 181,
+      "verified": 0,
+      "quality": 181,
+      "sections": {
+        "unknown": 176,
+        "democracy": 1,
+        "cooperatives": 2,
+        "housing_land": 1,
+        "food": 1
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NA": {
-      "total": 13,
-      "mapped": 0
+      "total": 11,
+      "verified": 0,
+      "quality": 11,
+      "sections": {
+        "democracy": 2,
+        "unknown": 9
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "NE": {
-      "total": 120,
-      "mapped": 0
+      "total": 116,
+      "verified": 0,
+      "quality": 106,
+      "sections": {
+        "democracy": 1,
+        "unknown": 115
+      },
+      "completeness": 9.6,
+      "sections_present": 1
     },
     "NG": {
-      "total": 68,
-      "mapped": 13
+      "total": 52,
+      "verified": 0,
+      "quality": 51,
+      "sections": {
+        "democracy": 19,
+        "ecology": 7,
+        "cooperatives": 22,
+        "energy_digital": 1,
+        "food": 3
+      },
+      "completeness": 49.5,
+      "sections_present": 5
     },
     "NI": {
-      "total": 147,
-      "mapped": 6
+      "total": 146,
+      "verified": 0,
+      "quality": 130,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 4,
+        "housing_land": 1,
+        "food": 3,
+        "unknown": 136
+      },
+      "completeness": 37.8,
+      "sections_present": 4
     },
     "NL": {
-      "total": 21,
-      "mapped": 8
+      "total": 17,
+      "verified": 0,
+      "quality": 17,
+      "sections": {
+        "democracy": 4,
+        "ecology": 1,
+        "cooperatives": 4,
+        "education": 1,
+        "food": 6,
+        "housing_land": 1
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "NO": {
-      "total": 91,
-      "mapped": 50
+      "total": 77,
+      "verified": 0,
+      "quality": 68,
+      "sections": {
+        "democracy": 42,
+        "cooperatives": 18,
+        "education": 1,
+        "food": 3,
+        "housing_land": 13
+      },
+      "completeness": 47.1,
+      "sections_present": 5
     },
     "NP": {
-      "total": 26,
-      "mapped": 7
+      "total": 13,
+      "verified": 0,
+      "quality": 13,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 8,
+        "education": 1,
+        "housing_land": 1,
+        "food": 1
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "NZ": {
-      "total": 32,
-      "mapped": 14
+      "total": 29,
+      "verified": 0,
+      "quality": 28,
+      "sections": {
+        "democracy": 5,
+        "ecology": 6,
+        "cooperatives": 2,
+        "energy_digital": 3,
+        "food": 12,
+        "housing_land": 1
+      },
+      "completeness": 59.0,
+      "sections_present": 6
     },
     "OM": {
-      "total": 11,
-      "mapped": 0
+      "total": 203,
+      "verified": 0,
+      "quality": 203,
+      "sections": {
+        "unknown": 203
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "PA": {
       "total": 35,
-      "mapped": 7
+      "verified": 0,
+      "quality": 22,
+      "sections": {
+        "democracy": 2,
+        "ecology": 2,
+        "cooperatives": 6,
+        "energy_digital": 1,
+        "housing_land": 1,
+        "food": 3,
+        "unknown": 20
+      },
+      "completeness": 48.9,
+      "sections_present": 6
     },
     "PE": {
       "total": 21,
-      "mapped": 14
+      "verified": 0,
+      "quality": 18,
+      "sections": {
+        "democracy": 10,
+        "ecology": 1,
+        "cooperatives": 4,
+        "energy_digital": 2,
+        "housing_land": 1,
+        "recreation_arts": 1,
+        "food": 2
+      },
+      "completeness": 65.0,
+      "sections_present": 7
     },
     "PG": {
-      "total": 4,
-      "mapped": 0
+      "total": 166,
+      "verified": 0,
+      "quality": 166,
+      "sections": {
+        "unknown": 164,
+        "democracy": 1,
+        "cooperatives": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "PH": {
-      "total": 36,
-      "mapped": 15
+      "total": 40,
+      "verified": 0,
+      "quality": 38,
+      "sections": {
+        "democracy": 5,
+        "ecology": 1,
+        "cooperatives": 26,
+        "energy_digital": 1,
+        "healthcare": 1,
+        "housing_land": 2,
+        "food": 4
+      },
+      "completeness": 68.2,
+      "sections_present": 7
     },
     "PK": {
       "total": 26,
-      "mapped": 3
+      "verified": 0,
+      "quality": 26,
+      "sections": {
+        "cooperatives": 4,
+        "unknown": 22
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "PL": {
-      "total": 38,
-      "mapped": 18
+      "total": 28,
+      "verified": 0,
+      "quality": 25,
+      "sections": {
+        "democracy": 13,
+        "ecology": 2,
+        "cooperatives": 7,
+        "education": 2,
+        "food": 3,
+        "housing_land": 1
+      },
+      "completeness": 56.8,
+      "sections_present": 6
     },
     "PR": {
       "total": 4,
-      "mapped": 4
+      "verified": 0,
+      "quality": 4,
+      "sections": {
+        "cooperatives": 4
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "PS": {
-      "total": 11,
-      "mapped": 3
+      "total": 10,
+      "verified": 0,
+      "quality": 10,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 7,
+        "food": 1
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "PT": {
-      "total": 64,
-      "mapped": 28
+      "total": 45,
+      "verified": 0,
+      "quality": 45,
+      "sections": {
+        "democracy": 12,
+        "ecology": 6,
+        "cooperatives": 10,
+        "food": 16,
+        "housing_land": 1
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "PY": {
-      "total": 63,
-      "mapped": 6
+      "total": 62,
+      "verified": 0,
+      "quality": 36,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 13,
+        "housing_land": 1,
+        "food": 2,
+        "unknown": 45
+      },
+      "completeness": 31.6,
+      "sections_present": 4
     },
     "QA": {
-      "total": 11,
-      "mapped": 0
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "unknown": 2,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "RO": {
-      "total": 69,
-      "mapped": 36
+      "total": 42,
+      "verified": 0,
+      "quality": 42,
+      "sections": {
+        "democracy": 26,
+        "ecology": 2,
+        "cooperatives": 7,
+        "education": 2,
+        "food": 4,
+        "housing_land": 1
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "RS": {
       "total": 9,
-      "mapped": 2
+      "verified": 0,
+      "quality": 8,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 3,
+        "unknown": 5
+      },
+      "completeness": 18.9,
+      "sections_present": 2
     },
     "RU": {
-      "total": 17,
-      "mapped": 1
+      "total": 14,
+      "verified": 0,
+      "quality": 13,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 1,
+        "food": 1,
+        "unknown": 11
+      },
+      "completeness": 28.9,
+      "sections_present": 3
     },
     "RW": {
       "total": 115,
-      "mapped": 4
+      "verified": 0,
+      "quality": 107,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 5,
+        "unknown": 109
+      },
+      "completeness": 19.3,
+      "sections_present": 2
     },
     "SA": {
-      "total": 10,
-      "mapped": 0
+      "total": 9,
+      "verified": 0,
+      "quality": 9,
+      "sections": {
+        "unknown": 9
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "SC": {
       "total": 19,
-      "mapped": 0
+      "verified": 0,
+      "quality": 12,
+      "sections": {
+        "unknown": 19
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "SD": {
       "total": 9,
-      "mapped": 0
+      "verified": 0,
+      "quality": 9,
+      "sections": {
+        "unknown": 8,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SE": {
-      "total": 114,
-      "mapped": 51
+      "total": 81,
+      "verified": 0,
+      "quality": 81,
+      "sections": {
+        "democracy": 56,
+        "ecology": 2,
+        "cooperatives": 10,
+        "education": 1,
+        "energy_digital": 1,
+        "food": 9,
+        "healthcare": 2
+      },
+      "completeness": 70.0,
+      "sections_present": 7
     },
     "SI": {
-      "total": 45,
-      "mapped": 22
+      "total": 23,
+      "verified": 0,
+      "quality": 23,
+      "sections": {
+        "democracy": 9,
+        "ecology": 9,
+        "cooperatives": 1,
+        "education": 1,
+        "food": 3
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "SK": {
-      "total": 7,
-      "mapped": 2
+      "total": 5,
+      "verified": 0,
+      "quality": 5,
+      "sections": {
+        "democracy": 3,
+        "food": 2
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "SL": {
-      "total": 18,
-      "mapped": 0
+      "total": 7,
+      "verified": 0,
+      "quality": 6,
+      "sections": {
+        "democracy": 5,
+        "unknown": 2
+      },
+      "completeness": 9.3,
+      "sections_present": 1
     },
     "SM": {
-      "total": 2,
-      "mapped": 0
+      "total": 171,
+      "verified": 0,
+      "quality": 171,
+      "sections": {
+        "unknown": 171
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "SN": {
-      "total": 22,
-      "mapped": 5
+      "total": 13,
+      "verified": 0,
+      "quality": 13,
+      "sections": {
+        "democracy": 8,
+        "cooperatives": 5
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "SO": {
       "total": 38,
-      "mapped": 0
+      "verified": 0,
+      "quality": 32,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 1,
+        "unknown": 35
+      },
+      "completeness": 18.4,
+      "sections_present": 2
     },
     "SR": {
       "total": 29,
-      "mapped": 9
+      "verified": 0,
+      "quality": 15,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 9,
+        "unknown": 19
+      },
+      "completeness": 15.2,
+      "sections_present": 2
     },
     "SS": {
-      "total": 14,
-      "mapped": 0
+      "total": 1,
+      "verified": 0,
+      "quality": 1,
+      "sections": {
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "ST": {
       "total": 30,
-      "mapped": 0
+      "verified": 0,
+      "quality": 29,
+      "sections": {
+        "unknown": 30
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "SV": {
       "total": 130,
-      "mapped": 0
+      "verified": 0,
+      "quality": 117,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 1,
+        "food": 1,
+        "unknown": 126
+      },
+      "completeness": 28.5,
+      "sections_present": 3
     },
     "SY": {
-      "total": 72,
-      "mapped": 0
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "democracy": 1,
+        "unknown": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SZ": {
       "total": 4,
-      "mapped": 0
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "democracy": 2,
+        "cooperatives": 2
+      },
+      "completeness": 17.5,
+      "sections_present": 2
     },
     "TD": {
-      "total": 106,
-      "mapped": 0
+      "total": 104,
+      "verified": 0,
+      "quality": 103,
+      "sections": {
+        "democracy": 1,
+        "unknown": 103
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "TG": {
-      "total": 122,
-      "mapped": 0
+      "total": 119,
+      "verified": 0,
+      "quality": 105,
+      "sections": {
+        "democracy": 1,
+        "unknown": 118
+      },
+      "completeness": 9.4,
+      "sections_present": 1
     },
     "TH": {
-      "total": 20,
-      "mapped": 10
+      "total": 19,
+      "verified": 0,
+      "quality": 17,
+      "sections": {
+        "democracy": 3,
+        "ecology": 1,
+        "cooperatives": 7,
+        "energy_digital": 2,
+        "food": 5,
+        "housing_land": 1
+      },
+      "completeness": 56.8,
+      "sections_present": 6
     },
     "TJ": {
-      "total": 4,
-      "mapped": 0
+      "total": 198,
+      "verified": 0,
+      "quality": 198,
+      "sections": {
+        "unknown": 197,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "TL": {
-      "total": 19,
-      "mapped": 0
+      "total": 164,
+      "verified": 0,
+      "quality": 163,
+      "sections": {
+        "unknown": 162,
+        "democracy": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "TM": {
-      "total": 13,
-      "mapped": 0
+      "total": 9,
+      "verified": 0,
+      "quality": 9,
+      "sections": {
+        "democracy": 7,
+        "unknown": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "TN": {
       "total": 105,
-      "mapped": 2
+      "verified": 0,
+      "quality": 105,
+      "sections": {
+        "democracy": 3,
+        "cooperatives": 1,
+        "unknown": 101
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "TO": {
       "total": 8,
-      "mapped": 0
+      "verified": 0,
+      "quality": 6,
+      "sections": {
+        "unknown": 8
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "TR": {
-      "total": 24,
-      "mapped": 14
+      "total": 20,
+      "verified": 0,
+      "quality": 20,
+      "sections": {
+        "democracy": 8,
+        "cooperatives": 6,
+        "education": 2,
+        "food": 3,
+        "healthcare": 1
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "TT": {
-      "total": 21,
-      "mapped": 2
+      "total": 3,
+      "verified": 0,
+      "quality": 3,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "TW": {
-      "total": 20,
-      "mapped": 3
+      "total": 6,
+      "verified": 0,
+      "quality": 6,
+      "sections": {
+        "democracy": 4,
+        "ecology": 1,
+        "cooperatives": 1
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "TZ": {
       "total": 31,
-      "mapped": 5
+      "verified": 0,
+      "quality": 11,
+      "sections": {
+        "democracy": 1,
+        "ecology": 2,
+        "cooperatives": 4,
+        "education": 1,
+        "unknown": 23
+      },
+      "completeness": 27.1,
+      "sections_present": 4
     },
     "UA": {
-      "total": 41,
-      "mapped": 4
+      "total": 39,
+      "verified": 0,
+      "quality": 36,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 4,
+        "unknown": 34
+      },
+      "completeness": 19.2,
+      "sections_present": 2
     },
     "UG": {
-      "total": 37,
-      "mapped": 30
+      "total": 34,
+      "verified": 0,
+      "quality": 34,
+      "sections": {
+        "democracy": 16,
+        "ecology": 1,
+        "cooperatives": 5,
+        "education": 2,
+        "food": 6,
+        "healthcare": 2,
+        "housing_land": 2
+      },
+      "completeness": 70.0,
+      "sections_present": 7
     },
     "UK": {
-      "total": 12,
-      "mapped": 1
+      "total": 11,
+      "verified": 0,
+      "quality": 11,
+      "sections": {
+        "unknown": 10,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "US": {
-      "total": 14730,
-      "mapped": 13557
+      "total": 14427,
+      "verified": 0,
+      "quality": 2544,
+      "sections": {
+        "democracy": 4951,
+        "ecology": 925,
+        "cooperatives": 531,
+        "education": 7,
+        "energy_digital": 20,
+        "food": 3443,
+        "healthcare": 2646,
+        "housing_land": 1900,
+        "unknown": 1,
+        "recreation_arts": 3
+      },
+      "completeness": 52.9,
+      "sections_present": 9
     },
     "UY": {
       "total": 216,
-      "mapped": 0
+      "verified": 0,
+      "quality": 207,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 5,
+        "unknown": 210
+      },
+      "completeness": 19.6,
+      "sections_present": 2
     },
     "UZ": {
-      "total": 33,
-      "mapped": 0
+      "total": 381,
+      "verified": 0,
+      "quality": 381,
+      "sections": {
+        "unknown": 380,
+        "democracy": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "VE": {
       "total": 161,
-      "mapped": 2
+      "verified": 0,
+      "quality": 134,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2,
+        "food": 1,
+        "unknown": 157
+      },
+      "completeness": 27.5,
+      "sections_present": 3
     },
     "VN": {
-      "total": 13,
-      "mapped": 4
+      "total": 12,
+      "verified": 0,
+      "quality": 10,
+      "sections": {
+        "democracy": 1,
+        "cooperatives": 2,
+        "education": 1,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 6
+      },
+      "completeness": 45.8,
+      "sections_present": 5
     },
     "YE": {
       "total": 4,
-      "mapped": 0
+      "verified": 0,
+      "quality": 4,
+      "sections": {
+        "democracy": 2,
+        "unknown": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "ZA": {
-      "total": 87,
-      "mapped": 41
+      "total": 240,
+      "verified": 0,
+      "quality": 238,
+      "sections": {
+        "unknown": 178,
+        "democracy": 28,
+        "ecology": 10,
+        "cooperatives": 8,
+        "education": 5,
+        "energy_digital": 1,
+        "food": 3,
+        "healthcare": 6,
+        "housing_land": 1
+      },
+      "completeness": 79.7,
+      "sections_present": 8
     },
     "ZM": {
       "total": 18,
-      "mapped": 10
+      "verified": 0,
+      "quality": 18,
+      "sections": {
+        "democracy": 4,
+        "ecology": 2,
+        "cooperatives": 1,
+        "education": 1,
+        "healthcare": 2,
+        "housing_land": 1,
+        "food": 1,
+        "unknown": 6
+      },
+      "completeness": 70.0,
+      "sections_present": 7
     },
     "ZW": {
-      "total": 22,
-      "mapped": 0
+      "total": 7,
+      "verified": 0,
+      "quality": 7,
+      "sections": {
+        "democracy": 2,
+        "food": 1,
+        "unknown": 4
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     }
   },
   "us_states": {
-    "AA": {
-      "total": 1,
-      "mapped": 0
-    },
-    "AE": {
-      "total": 38,
-      "mapped": 0
+    "": {
+      "total": 2360,
+      "sections": {
+        "democratic_sovereignty": 2249,
+        "ecology": 9,
+        "economic_democracy": 44,
+        "education": 5,
+        "energy_digital": 2,
+        "food": 51
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "AK": {
       "total": 65,
-      "mapped": 57
+      "sections": {
+        "democratic_sovereignty": 12,
+        "ecology": 8,
+        "economic_democracy": 1,
+        "food": 12,
+        "healthcare": 14,
+        "housing_land": 10,
+        "universal_sufficiency": 8
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "AL": {
-      "total": 129,
-      "mapped": 121
+      "total": 128,
+      "sections": {
+        "democratic_sovereignty": 31,
+        "ecological_equilibrium": 1,
+        "ecology": 7,
+        "economic_democracy": 6,
+        "food": 23,
+        "healthcare": 36,
+        "housing_land": 18,
+        "universal_sufficiency": 6
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "AMATLAN DE QUETZACOATL": {
       "total": 1,
-      "mapped": 1
-    },
-    "AP": {
-      "total": 30,
-      "mapped": 0
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "AR": {
-      "total": 92,
-      "mapped": 87
+      "total": 91,
+      "sections": {
+        "democratic_sovereignty": 17,
+        "ecological_equilibrium": 1,
+        "ecology": 6,
+        "economic_democracy": 1,
+        "food": 33,
+        "healthcare": 19,
+        "housing_land": 12,
+        "universal_sufficiency": 2
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "AS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "AZ": {
-      "total": 206,
-      "mapped": 186
+      "total": 200,
+      "sections": {
+        "democratic_sovereignty": 44,
+        "ecological_equilibrium": 3,
+        "ecology": 22,
+        "economic_democracy": 4,
+        "food": 43,
+        "healthcare": 50,
+        "housing_land": 23,
+        "universal_sufficiency": 11
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "BAS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "BERKSHIRE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "BERNE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "BIR": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "BKM": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 1,
+        "energy_digital": 1,
+        "food": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "BST": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "BUCKINGHAMSHIRE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CA": {
-      "total": 1306,
-      "mapped": 1162
+      "total": 1268,
+      "sections": {
+        "democratic_sovereignty": 288,
+        "ecological_equilibrium": 12,
+        "ecology": 118,
+        "economic_democracy": 50,
+        "education": 1,
+        "food": 99,
+        "healthcare": 324,
+        "housing_land": 289,
+        "recreation_arts": 1,
+        "universal_sufficiency": 86
+      },
+      "completeness": 60.0,
+      "sections_present": 6
     },
     "CAITHNESS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CAM": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CEREDIGION": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CHESHIRE": {
       "total": 6,
-      "mapped": 6
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 4,
+        "recreation_arts": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "CHESHIRE EAST": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CHS": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CMA": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CO": {
-      "total": 258,
-      "mapped": 218
+      "total": 257,
+      "sections": {
+        "democratic_sovereignty": 63,
+        "ecological_equilibrium": 1,
+        "ecology": 32,
+        "economic_democracy": 16,
+        "food": 27,
+        "healthcare": 49,
+        "housing_land": 37,
+        "universal_sufficiency": 32
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "CON": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CORNWALL": {
       "total": 5,
-      "mapped": 5
+      "sections": {
+        "democratic_sovereignty": 2,
+        "food": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "COV": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "CRF": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "CT": {
-      "total": 128,
-      "mapped": 118
+      "total": 125,
+      "sections": {
+        "democratic_sovereignty": 26,
+        "ecology": 6,
+        "economic_democracy": 5,
+        "food": 25,
+        "healthcare": 32,
+        "housing_land": 27,
+        "universal_sufficiency": 4
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "CT14 7DD": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "CUMBRIA": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "food": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "DBY": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "energy_digital": 1,
+        "food": 2
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "DC": {
-      "total": 132,
-      "mapped": 126
+      "total": 130,
+      "sections": {
+        "democratic_sovereignty": 56,
+        "ecology": 24,
+        "economic_democracy": 11,
+        "food": 9,
+        "healthcare": 16,
+        "housing_land": 11,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "DE": {
-      "total": 50,
-      "mapped": 45
+      "total": 49,
+      "sections": {
+        "democratic_sovereignty": 8,
+        "ecology": 11,
+        "food": 6,
+        "healthcare": 11,
+        "housing_land": 9,
+        "universal_sufficiency": 4
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "DERBYSHIRE": {
       "total": 4,
-      "mapped": 4
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "DEV": {
       "total": 4,
-      "mapped": 4
+      "sections": {
+        "democratic_sovereignty": 2,
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "DEVON": {
       "total": 5,
-      "mapped": 5
+      "sections": {
+        "ecology": 2,
+        "energy_digital": 1,
+        "food": 2
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "DOR": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 2,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "DORSET": {
       "total": 5,
-      "mapped": 5
+      "sections": {
+        "democratic_sovereignty": 2,
+        "food": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "DUMFRIES AND GALLOWAY": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "DUMFRIESSHIRE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "EAST AFRICA": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "EAST SUSSEX": {
       "total": 4,
-      "mapped": 4
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "ENGLAND": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "energy_digital": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "ESS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "ESSEX": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "ESX": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "EX17 1DS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "FIFE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "FL": {
-      "total": 521,
-      "mapped": 482
+      "total": 511,
+      "sections": {
+        "democratic_sovereignty": 112,
+        "ecological_equilibrium": 7,
+        "ecology": 40,
+        "economic_democracy": 13,
+        "energy_digital": 1,
+        "food": 54,
+        "healthcare": 163,
+        "housing_land": 101,
+        "universal_sufficiency": 20
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "FLN": {
       "total": 1,
-      "mapped": 1
-    },
-    "FM": {
-      "total": 2,
-      "mapped": 0
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "GA": {
-      "total": 271,
-      "mapped": 258
+      "total": 267,
+      "sections": {
+        "democratic_sovereignty": 54,
+        "ecology": 18,
+        "economic_democracy": 3,
+        "food": 59,
+        "healthcare": 70,
+        "housing_land": 54,
+        "universal_sufficiency": 9
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "GLASGOW": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GLOS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GLOUCESTERSHIRE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "energy_digital": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GLS": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GREATER LONDON": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "energy_digital": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "GREATER MANCHESTER": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "GU": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "GUAIRA'": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "HAMPSHIRE": {
       "total": 6,
-      "mapped": 6
+      "sections": {
+        "democratic_sovereignty": 2,
+        "ecology": 1,
+        "food": 3
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "HERTS": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "energy_digital": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "HI": {
-      "total": 79,
-      "mapped": 58
+      "total": 73,
+      "sections": {
+        "democratic_sovereignty": 12,
+        "ecological_equilibrium": 6,
+        "ecology": 8,
+        "food": 5,
+        "healthcare": 20,
+        "housing_land": 13,
+        "universal_sufficiency": 9
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "HLD": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "HRT": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "IA": {
-      "total": 158,
-      "mapped": 151
+      "total": 155,
+      "sections": {
+        "democratic_sovereignty": 20,
+        "ecological_equilibrium": 1,
+        "ecology": 6,
+        "economic_democracy": 8,
+        "food": 66,
+        "healthcare": 36,
+        "housing_land": 15,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "ID": {
       "total": 93,
-      "mapped": 85
+      "sections": {
+        "democratic_sovereignty": 30,
+        "ecological_equilibrium": 1,
+        "ecology": 6,
+        "economic_democracy": 1,
+        "food": 23,
+        "healthcare": 15,
+        "housing_land": 10,
+        "universal_sufficiency": 7
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "IL": {
-      "total": 462,
-      "mapped": 444
+      "total": 459,
+      "sections": {
+        "democratic_sovereignty": 132,
+        "ecological_equilibrium": 1,
+        "ecology": 18,
+        "economic_democracy": 28,
+        "food": 135,
+        "healthcare": 77,
+        "housing_land": 55,
+        "universal_sufficiency": 13
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "IN": {
-      "total": 247,
-      "mapped": 236
+      "total": 243,
+      "sections": {
+        "democratic_sovereignty": 56,
+        "ecology": 11,
+        "economic_democracy": 6,
+        "food": 62,
+        "healthcare": 60,
+        "housing_land": 42,
+        "universal_sufficiency": 6
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "ISLE OF WIGHT": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "ISLES OF SCILLY": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "JSY": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "KA": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "KANAGAWA-KEN": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "KENT": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "KIGOMA": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "ecology": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "KS": {
       "total": 109,
-      "mapped": 105
+      "sections": {
+        "democratic_sovereignty": 19,
+        "ecological_equilibrium": 1,
+        "ecology": 6,
+        "economic_democracy": 3,
+        "food": 24,
+        "healthcare": 41,
+        "housing_land": 12,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "KY": {
-      "total": 130,
-      "mapped": 122
+      "total": 129,
+      "sections": {
+        "democratic_sovereignty": 18,
+        "ecological_equilibrium": 1,
+        "ecology": 5,
+        "economic_democracy": 4,
+        "food": 33,
+        "healthcare": 27,
+        "housing_land": 35,
+        "universal_sufficiency": 6
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "LA": {
-      "total": 109,
-      "mapped": 104
+      "total": 107,
+      "sections": {
+        "democratic_sovereignty": 21,
+        "ecology": 6,
+        "economic_democracy": 2,
+        "food": 16,
+        "healthcare": 36,
+        "housing_land": 23,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "LANCASHIRE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "LANCS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "LEC": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 2,
+        "energy_digital": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "LEICESTERSHIRE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "LIN": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "LINCOLNSHIRE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "LIVERPOOL CITY REGION": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "LND": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "LONDON": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "MA": {
-      "total": 440,
-      "mapped": 393
+      "total": 435,
+      "sections": {
+        "democratic_sovereignty": 138,
+        "ecological_equilibrium": 1,
+        "ecology": 20,
+        "economic_democracy": 19,
+        "food": 69,
+        "healthcare": 71,
+        "housing_land": 79,
+        "universal_sufficiency": 38
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MD": {
-      "total": 261,
-      "mapped": 245
+      "total": 260,
+      "sections": {
+        "democratic_sovereignty": 94,
+        "ecological_equilibrium": 2,
+        "ecology": 19,
+        "economic_democracy": 11,
+        "food": 20,
+        "healthcare": 69,
+        "housing_land": 33,
+        "universal_sufficiency": 12
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "ME": {
-      "total": 152,
-      "mapped": 135
+      "total": 149,
+      "sections": {
+        "democratic_sovereignty": 27,
+        "ecological_equilibrium": 1,
+        "ecology": 10,
+        "economic_democracy": 7,
+        "food": 57,
+        "healthcare": 22,
+        "housing_land": 13,
+        "universal_sufficiency": 12
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MERSEYSIDE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "energy_digital": 1,
+        "food": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "MI": {
-      "total": 394,
-      "mapped": 360
+      "total": 389,
+      "sections": {
+        "democratic_sovereignty": 110,
+        "ecological_equilibrium": 1,
+        "ecology": 23,
+        "economic_democracy": 23,
+        "food": 81,
+        "healthcare": 72,
+        "housing_land": 59,
+        "universal_sufficiency": 20
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MN": {
-      "total": 302,
-      "mapped": 274
+      "total": 299,
+      "sections": {
+        "democratic_sovereignty": 52,
+        "ecological_equilibrium": 1,
+        "ecology": 21,
+        "economic_democracy": 20,
+        "food": 88,
+        "healthcare": 53,
+        "housing_land": 45,
+        "universal_sufficiency": 19
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MO": {
-      "total": 229,
-      "mapped": 206
+      "total": 223,
+      "sections": {
+        "democratic_sovereignty": 33,
+        "ecological_equilibrium": 7,
+        "ecology": 10,
+        "economic_democracy": 12,
+        "food": 58,
+        "healthcare": 51,
+        "housing_land": 42,
+        "universal_sufficiency": 10
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MON": {
       "total": 1,
-      "mapped": 1
-    },
-    "MP": {
-      "total": 42,
-      "mapped": 0
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "MS": {
       "total": 80,
-      "mapped": 77
+      "sections": {
+        "democratic_sovereignty": 17,
+        "ecology": 7,
+        "economic_democracy": 5,
+        "food": 23,
+        "healthcare": 13,
+        "housing_land": 12,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "MT": {
       "total": 125,
-      "mapped": 116
+      "sections": {
+        "democratic_sovereignty": 22,
+        "ecological_equilibrium": 2,
+        "ecology": 8,
+        "economic_democracy": 1,
+        "food": 50,
+        "healthcare": 19,
+        "housing_land": 16,
+        "universal_sufficiency": 7
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "Missouri": {
       "total": 1,
-      "mapped": 0
+      "sections": {
+        "participation": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "NBL": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "NC": {
-      "total": 365,
-      "mapped": 315
+      "total": 361,
+      "sections": {
+        "democratic_sovereignty": 55,
+        "ecological_equilibrium": 7,
+        "ecology": 20,
+        "economic_democracy": 8,
+        "education": 1,
+        "food": 67,
+        "healthcare": 89,
+        "housing_land": 77,
+        "universal_sufficiency": 37
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "ND": {
       "total": 62,
-      "mapped": 62
+      "sections": {
+        "democratic_sovereignty": 11,
+        "ecology": 1,
+        "economic_democracy": 3,
+        "food": 27,
+        "healthcare": 8,
+        "housing_land": 12
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NE": {
       "total": 70,
-      "mapped": 70
+      "sections": {
+        "democratic_sovereignty": 6,
+        "ecology": 2,
+        "economic_democracy": 4,
+        "food": 18,
+        "healthcare": 22,
+        "housing_land": 18
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NFK": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "NH": {
-      "total": 87,
-      "mapped": 76
+      "total": 86,
+      "sections": {
+        "democratic_sovereignty": 12,
+        "ecological_equilibrium": 4,
+        "ecology": 8,
+        "economic_democracy": 3,
+        "food": 23,
+        "healthcare": 17,
+        "housing_land": 13,
+        "universal_sufficiency": 6
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NJ": {
-      "total": 254,
-      "mapped": 247
+      "total": 252,
+      "sections": {
+        "democratic_sovereignty": 54,
+        "ecology": 22,
+        "economic_democracy": 8,
+        "food": 48,
+        "healthcare": 56,
+        "housing_land": 59,
+        "universal_sufficiency": 5
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NM": {
-      "total": 109,
-      "mapped": 89
+      "total": 106,
+      "sections": {
+        "democratic_sovereignty": 37,
+        "ecological_equilibrium": 1,
+        "ecology": 5,
+        "economic_democracy": 4,
+        "food": 14,
+        "healthcare": 17,
+        "housing_land": 14,
+        "universal_sufficiency": 14
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NONE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "NORTH SOMERSET": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "NORTH STAFFS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "NORTH YORKSHIRE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "NSM": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "NTH": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "NV": {
-      "total": 83,
-      "mapped": 76
+      "total": 82,
+      "sections": {
+        "democratic_sovereignty": 17,
+        "ecological_equilibrium": 2,
+        "ecology": 2,
+        "economic_democracy": 7,
+        "food": 10,
+        "healthcare": 24,
+        "housing_land": 17,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "NY": {
-      "total": 757,
-      "mapped": 698
+      "total": 740,
+      "sections": {
+        "democratic_sovereignty": 218,
+        "ecology": 44,
+        "economic_democracy": 39,
+        "food": 155,
+        "healthcare": 121,
+        "housing_land": 124,
+        "universal_sufficiency": 39
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "OH": {
-      "total": 335,
-      "mapped": 319
+      "total": 333,
+      "sections": {
+        "democratic_sovereignty": 68,
+        "ecological_equilibrium": 2,
+        "ecology": 19,
+        "economic_democracy": 18,
+        "energy_digital": 2,
+        "food": 80,
+        "healthcare": 90,
+        "housing_land": 42,
+        "universal_sufficiency": 12
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "OK": {
-      "total": 359,
-      "mapped": 353
+      "total": 357,
+      "sections": {
+        "democratic_sovereignty": 21,
+        "ecology": 7,
+        "economic_democracy": 1,
+        "food": 265,
+        "healthcare": 43,
+        "housing_land": 16,
+        "universal_sufficiency": 4
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "OR": {
-      "total": 258,
-      "mapped": 202
+      "total": 251,
+      "sections": {
+        "democratic_sovereignty": 58,
+        "ecological_equilibrium": 4,
+        "ecology": 19,
+        "economic_democracy": 11,
+        "food": 39,
+        "healthcare": 40,
+        "housing_land": 38,
+        "universal_sufficiency": 42
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "OXF": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 1,
+        "ecology": 1,
+        "energy_digital": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "OXFORDSHIRE": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 2,
+        "energy_digital": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "OXON": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "OXON.": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "PA": {
-      "total": 418,
-      "mapped": 384
+      "total": 409,
+      "sections": {
+        "democratic_sovereignty": 90,
+        "ecological_equilibrium": 2,
+        "ecology": 31,
+        "economic_democracy": 17,
+        "food": 98,
+        "healthcare": 101,
+        "housing_land": 50,
+        "universal_sufficiency": 20
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "PEM": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "PEMBS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "PLEASE SELECT A REGION, STATE OR PROVINCE.": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "PLEASE SELECT A STATE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "POWYS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "PR": {
       "total": 17,
-      "mapped": 16
+      "sections": {
+        "democratic_sovereignty": 6,
+        "ecology": 2,
+        "healthcare": 7,
+        "housing_land": 2
+      },
+      "completeness": 30.0,
+      "sections_present": 3
     },
     "RH12": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "RI": {
       "total": 60,
-      "mapped": 57
+      "sections": {
+        "democratic_sovereignty": 22,
+        "ecology": 3,
+        "food": 8,
+        "healthcare": 13,
+        "housing_land": 11,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "SC": {
-      "total": 132,
-      "mapped": 127
+      "total": 131,
+      "sections": {
+        "democratic_sovereignty": 23,
+        "ecology": 7,
+        "economic_democracy": 2,
+        "food": 18,
+        "healthcare": 44,
+        "housing_land": 33,
+        "universal_sufficiency": 4
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "SCB": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "SD": {
       "total": 34,
-      "mapped": 32
+      "sections": {
+        "democratic_sovereignty": 4,
+        "ecology": 1,
+        "food": 19,
+        "healthcare": 7,
+        "housing_land": 2,
+        "universal_sufficiency": 1
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "SFK": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 2
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "SGC": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SHROPSHIRE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SOM": {
       "total": 4,
-      "mapped": 4
+      "sections": {
+        "democratic_sovereignty": 2,
+        "ecology": 1,
+        "energy_digital": 1
+      },
+      "completeness": 20.0,
+      "sections_present": 2
     },
     "SOMERSET": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SOUTH YORKSHIRE": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SRY": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "democratic_sovereignty": 2,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SUFFOLK": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "SURREY": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "TN": {
-      "total": 185,
-      "mapped": 171
+      "total": 181,
+      "sections": {
+        "democratic_sovereignty": 33,
+        "ecological_equilibrium": 1,
+        "ecology": 10,
+        "economic_democracy": 10,
+        "food": 38,
+        "healthcare": 50,
+        "housing_land": 30,
+        "universal_sufficiency": 9
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "TOTNES, SOUTH HAMS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "TX": {
-      "total": 567,
-      "mapped": 541
+      "total": 563,
+      "sections": {
+        "democratic_sovereignty": 103,
+        "ecological_equilibrium": 6,
+        "ecology": 39,
+        "economic_democracy": 15,
+        "food": 126,
+        "healthcare": 162,
+        "housing_land": 97,
+        "universal_sufficiency": 15
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "TYNE AND WEAR": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "UT": {
-      "total": 99,
-      "mapped": 93
+      "total": 98,
+      "sections": {
+        "democratic_sovereignty": 24,
+        "ecology": 6,
+        "economic_democracy": 5,
+        "food": 11,
+        "healthcare": 28,
+        "housing_land": 21,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "VA": {
-      "total": 306,
-      "mapped": 269
+      "total": 300,
+      "sections": {
+        "democratic_sovereignty": 71,
+        "ecological_equilibrium": 4,
+        "ecology": 27,
+        "economic_democracy": 14,
+        "food": 46,
+        "healthcare": 71,
+        "housing_land": 40,
+        "universal_sufficiency": 27
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "VI": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 2
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "VOJ": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "VT": {
       "total": 155,
-      "mapped": 124
+      "sections": {
+        "democratic_sovereignty": 61,
+        "ecological_equilibrium": 1,
+        "ecology": 10,
+        "economic_democracy": 1,
+        "food": 27,
+        "healthcare": 18,
+        "housing_land": 9,
+        "universal_sufficiency": 28
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "WA": {
-      "total": 381,
-      "mapped": 303
+      "total": 379,
+      "sections": {
+        "democratic_sovereignty": 61,
+        "ecological_equilibrium": 8,
+        "ecology": 27,
+        "economic_democracy": 14,
+        "food": 94,
+        "healthcare": 64,
+        "housing_land": 45,
+        "universal_sufficiency": 66
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "WAR": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "WEST SUSSEX": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "democratic_sovereignty": 1,
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "WEST YORKSHIRE": {
       "total": 3,
-      "mapped": 3
+      "sections": {
+        "food": 3
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "WI": {
-      "total": 311,
-      "mapped": 285
+      "total": 309,
+      "sections": {
+        "democratic_sovereignty": 42,
+        "ecological_equilibrium": 1,
+        "ecology": 17,
+        "economic_democracy": 38,
+        "food": 109,
+        "healthcare": 62,
+        "housing_land": 28,
+        "recreation_arts": 1,
+        "universal_sufficiency": 11
+      },
+      "completeness": 50.0,
+      "sections_present": 5
     },
     "WIL": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "WILTS": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "WILTSHIRE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "food": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "WNM": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "WOR": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "democratic_sovereignty": 1
+      },
+      "completeness": 0.0,
+      "sections_present": 0
     },
     "WORCESTERSHIRE": {
       "total": 2,
-      "mapped": 2
+      "sections": {
+        "energy_digital": 2
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "WSX": {
       "total": 1,
-      "mapped": 1
+      "sections": {
+        "food": 1
+      },
+      "completeness": 10.0,
+      "sections_present": 1
     },
     "WV": {
-      "total": 84,
-      "mapped": 80
+      "total": 83,
+      "sections": {
+        "democratic_sovereignty": 19,
+        "ecology": 4,
+        "economic_democracy": 3,
+        "food": 31,
+        "healthcare": 19,
+        "housing_land": 4,
+        "universal_sufficiency": 3
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     },
     "WY": {
       "total": 43,
-      "mapped": 40
+      "sections": {
+        "democratic_sovereignty": 8,
+        "ecological_equilibrium": 1,
+        "ecology": 6,
+        "economic_democracy": 2,
+        "food": 14,
+        "healthcare": 7,
+        "housing_land": 3,
+        "universal_sufficiency": 2
+      },
+      "completeness": 40.0,
+      "sections_present": 4
     }
   },
   "tier_counts": {
-    "candidate": 1,
-    "B": 15042,
-    "C": 4538,
-    "K31": 1546,
-    "K30": 283,
-    "F32Z": 49,
-    "L20": 508,
-    "L99": 65,
-    "F60": 47,
-    "I80": 102,
-    "E60": 131,
-    "E32C": 5,
-    "L20Z": 306,
-    "E220": 10,
-    "L82": 15,
-    "C42": 187,
-    "K28": 244,
-    "E32": 266,
-    "W61": 117,
-    "R400": 12,
-    "F42": 1,
-    "L80": 126,
-    "F30": 143,
-    "R40": 25,
-    "C01": 64,
-    "S41": 146,
-    "E70": 235,
-    "S80": 35,
-    "C340": 5,
-    "J40": 132,
-    "W01": 16,
-    "F21": 16,
-    "L202": 31,
-    "L21": 256,
-    "K99": 86,
-    "I80Z": 37,
-    "F300": 14,
-    "S43": 7,
-    "F12": 49,
-    "E21": 69,
-    "F80Z": 71,
-    "F32": 63,
-    "R23": 9,
-    "K30Z": 5,
-    "E320": 42,
-    "L22": 58,
-    "L25": 32,
-    "K31Z": 132,
-    "R20": 60,
-    "F01": 114,
-    "E30": 95,
-    "E19": 24,
-    "K05": 7,
-    "F80": 122,
-    "S21": 26,
-    "E12": 28,
-    "I20": 5,
-    "F03": 15,
-    "K26": 5,
-    "C30Z": 6,
-    "C20": 22,
-    "E80": 40,
-    "R990": 1,
-    "E62": 5,
-    "F110": 2,
-    "E31": 13,
-    "E210": 4,
-    "L03": 17,
-    "I80I": 1,
-    "L50": 12,
-    "E400": 5,
-    "S32": 10,
-    "F19": 17,
-    "W61J": 1,
-    "R99": 69,
-    "S12": 14,
-    "E63Z": 2,
-    "C27": 9,
-    "S40": 26,
-    "W11": 4,
-    "L24": 8,
-    "F32I": 1,
-    "E037": 1,
-    "E11": 52,
-    "F99": 67,
-    "S20": 204,
-    "F320": 21,
-    "W80B": 1,
-    "S30": 32,
-    "K40": 23,
-    "E20": 45,
-    "R01": 38,
-    "W22": 2,
-    "L40": 36,
-    "R23Z": 9,
-    "L19": 9,
-    "L25I": 1,
-    "E40": 15,
-    "E30Z": 32,
-    "W24": 15,
-    "E21Z": 12,
-    "J194": 2,
-    "L200": 78,
-    "R30Z": 2,
-    "J01": 13,
-    "C32": 27,
-    "L21Z": 22,
-    "E22": 23,
-    "F20": 23,
-    "E99": 48,
-    "E22Z": 7,
-    "E05": 9,
-    "I12": 4,
-    "R12": 9,
-    "L810": 1,
-    "W610": 6,
-    "J20": 11,
-    "K12": 15,
-    "R03": 3,
-    "S99": 43,
-    "C50Z": 1,
-    "L01": 21,
-    "I44": 6,
-    "E129": 2,
-    "S31": 13,
-    "S01": 20,
-    "S22": 9,
-    "S81": 10,
-    "W61C": 1,
-    "L210": 33,
-    "L410": 3,
-    "C30": 72,
-    "E20Z": 11,
-    "C12": 12,
-    "L30": 9,
-    "S20Z": 6,
-    "E113": 2,
-    "C60Z": 6,
-    "S47": 9,
-    "W12": 22,
-    "E32Z": 74,
-    "C99": 47,
-    "F33Z": 10,
-    "L81Z": 2,
-    "W99": 56,
-    "K20": 102,
-    "C35": 50,
-    "E01": 48,
-    "C60": 115,
-    "I50K": 1,
-    "L22Z": 21,
-    "F70": 22,
-    "C34": 33,
-    "I83Z": 8,
-    "C013": 15,
-    "R19": 3,
-    "W80": 39,
-    "K11": 18,
-    "S50Z": 4,
-    "C05": 15,
-    "S02": 7,
-    "F22": 9,
-    "I43": 10,
-    "K310": 22,
-    "R11": 6,
-    "R26": 8,
-    "R200": 1,
-    "E019": 1,
-    "E70Z": 15,
-    "L21I": 1,
-    "R22": 21,
-    "R00Z": 2,
-    "R30": 19,
-    "P20": 21,
-    "L99Z": 12,
-    "I01": 17,
-    "C42Z": 1,
-    "R05": 9,
-    "K36": 2,
-    "S200": 4,
-    "E32I": 1,
-    "F012": 1,
-    "E6A": 3,
-    "S11": 13,
-    "W70Z": 1,
-    "L80Z": 22,
-    "C36Z": 1,
-    "K25": 7,
-    "W03": 7,
-    "F20Z": 3,
-    "L25Z": 7,
-    "F30Z": 40,
-    "W20": 8,
-    "L81": 3,
-    "L02": 4,
-    "I40": 18,
-    "E92": 8,
-    "L220": 8,
-    "C50": 16,
-    "E03": 26,
-    "C600": 14,
-    "W70": 6,
-    "F31Z": 8,
-    "W61Z": 12,
-    "W80Z": 9,
-    "E73Z": 3,
-    "F11": 14,
-    "E39Z": 17,
-    "L11": 13,
-    "C111": 1,
-    "C40": 10,
-    "I73": 1,
-    "J122": 1,
-    "R230": 3,
-    "I51": 7,
-    "P80": 4,
-    "R29": 1,
-    "P40": 2,
-    "I21": 14,
-    "L206": 2,
-    "E300": 15,
-    "F00B": 1,
-    "F21Z": 2,
-    "S46": 5,
-    "L252": 1,
-    "K34": 5,
-    "F33": 15,
-    "F99L": 1,
-    "F99Z": 8,
-    "I99": 7,
-    "I83": 11,
-    "E50": 7,
-    "I017": 1,
-    "E02": 14,
-    "W02": 1,
-    "K03": 9,
-    "R600": 5,
-    "I50": 15,
-    "S21Z": 4,
-    "F010": 3,
-    "E42": 2,
-    "R21Z": 5,
-    "S50": 8,
-    "L112": 5,
-    "E112": 9,
-    "R60": 16,
-    "E023": 1,
-    "J99": 9,
-    "C41": 11,
-    "E90": 4,
-    "L800": 4,
-    "C033": 3,
-    "K35": 4,
-    "E86": 6,
-    "C11": 5,
-    "J40Z": 3,
-    "W30": 14,
-    "L250": 3,
-    "J03": 10,
-    "O50": 2,
-    "L80L": 1,
-    "J30": 2,
-    "L12": 14,
-    "I800": 7,
-    "E120": 3,
-    "S03": 7,
-    "I03": 3,
-    "P85": 3,
-    "J012": 4,
-    "E110": 3,
-    "I11": 3,
-    "S50I": 1,
-    "J11": 2,
-    "R26Z": 1,
-    "K022": 1,
-    "W300": 1,
-    "F31": 4,
-    "J22": 18,
-    "L82Z": 1,
-    "S40Z": 1,
-    "F02": 6,
-    "E22I": 10,
-    "R24": 14,
-    "P99": 5,
-    "P62": 2,
-    "L20I": 3,
-    "F34Z": 1,
-    "L20B": 2,
-    "E91": 4,
-    "E99Z": 6,
-    "C113": 1,
-    "K01": 10,
-    "C012": 5,
-    "J200": 2,
-    "L2OZ": 2,
-    "E90Z": 2,
-    "E030": 4,
-    "F033": 1,
-    "E91Z": 1,
-    "F112": 1,
-    "I05": 2,
-    "I50Z": 4,
-    "L400": 2,
-    "W50": 5,
-    "E192": 5,
-    "K20Z": 3,
-    "S81Z": 3,
-    "L52Z": 2,
-    "C420": 1,
-    "F123": 1,
-    "F800": 3,
-    "S21I": 1,
-    "L40Z": 3,
-    "C36": 2,
-    "P600": 1,
-    "S20P": 1,
-    "L990": 2,
-    "L22B": 1,
-    "W21Z": 1,
-    "R20Z": 3,
-    "L41": 16,
-    "P60": 5,
-    "F42Z": 1,
-    "E700": 6,
-    "L53Z": 1,
-    "W50Z": 1,
-    "R65M": 1,
-    "L20C": 1,
-    "J02": 2,
-    "O52": 1,
-    "S80Z": 5,
-    "F00A": 1,
-    "C02": 4,
-    "W90": 2,
-    "K300": 7,
-    "K112": 1,
-    "C00M": 1,
-    "F018": 1,
-    "L802": 1,
-    "W802": 1,
-    "L022": 1,
-    "R02": 4,
-    "R199": 1,
-    "E61": 1,
-    "C03": 9,
-    "E80B": 1,
-    "F22Z": 5,
-    "E70L": 1,
-    "C114": 2,
-    "J99J": 1,
-    "E122": 2,
-    "C270": 1,
-    "E32D": 1,
-    "C022": 1,
-    "I212": 1,
-    "L00J": 1,
-    "C99Z": 3,
-    "P03": 1,
-    "F113": 3,
-    "L2O2": 3,
-    "F32B": 1,
-    "L192": 2,
-    "W026": 1,
-    "E197": 1,
-    "E010": 1,
-    "E70M": 1,
-    "W05": 4,
-    "O01": 1,
-    "C126": 1,
-    "C300": 3,
-    "R40Z": 1,
-    "L80K": 2,
-    "E92Z": 6,
-    "P02": 1,
-    "E42Z": 2,
-    "I118": 1,
-    "P84": 1,
-    "L500": 2,
-    "R63": 1,
-    "C400": 2,
-    "K21Z": 1,
-    "J21": 1,
-    "I81Z": 1,
-    "W800": 1,
-    "E00F": 1,
-    "L80J": 1,
-    "L20N": 1,
-    "S30Z": 1,
-    "S43Z": 2,
-    "C034": 2,
-    "E99J": 1,
-    "F00C": 1,
-    "F31I": 1,
-    "L41Z": 1,
-    "E40Z": 2,
-    "P01": 1,
-    "E310": 1,
-    "K31N": 1,
-    "E3": 1,
-    "S05": 3,
-    "R61": 3,
-    "E20I": 1,
-    "S220": 1,
-    "C032": 2,
-    "R300": 2,
-    "F030": 1,
-    "W61P": 1,
-    "R13Z": 1,
-    "F05": 3,
-    "E127": 2,
-    "E990": 1,
-    "C115": 1,
-    "C32Z": 1,
-    "K199": 1,
-    "I80P": 1,
-    "W050": 1,
-    "R24Z": 1,
-    "E920": 1,
-    "I71": 1,
-    "E900": 1,
-    "J20Z": 2,
-    "P200": 1,
-    "P19": 1,
-    "W30Z": 2,
-    "E39I": 1,
-    "E81Z": 2,
-    "E00P": 3,
-    "C016": 1,
-    "F40": 2,
-    "F193": 1,
-    "L012": 1,
-    "L53B": 2,
-    "W012": 1,
-    "S19": 3,
-    "K2A": 2,
-    "E701": 1,
-    "P840": 1,
-    "K02": 3,
-    "F310": 1,
-    "I70": 7,
-    "K50": 2,
-    "E322": 3,
-    "E420": 1,
-    "I31": 2,
-    "E034": 1,
-    "S31Z": 2,
-    "E62Z": 1,
-    "E910": 2,
-    "K200": 1,
-    "E24": 1,
-    "K013": 1,
-    "E00B": 2,
-    "K19": 3,
-    "C036": 1,
-    "E46Z": 1,
-    "E32J": 1,
-    "E70B": 1,
-    "I60": 1,
-    "F038": 1,
-    "R62": 1,
-    "C020": 1,
-    "F80I": 1,
-    "E60Z": 2,
-    "E017": 1,
-    "F00J": 1,
-    "L23Z": 1,
-    "E058": 1,
-    "K031": 1,
-    "I023": 1,
-    "W40": 1,
-    "I51Z": 2,
-    "E83B": 1,
-    "W60": 3,
-    "E600": 3,
-    "W40Z": 1,
-    "J19": 1,
-    "F013": 1,
-    "I21J": 1,
-    "C320": 1,
-    "F118": 1,
-    "C010": 3,
-    "E91B": 1,
-    "L80M": 1,
-    "K113": 1,
-    "I99Z": 1,
-    "S99Z": 1,
-    "C200": 1,
-    "L122": 2,
-    "L20D": 1,
-    "E800": 3,
-    "W010": 1,
-    "E31Z": 1,
-    "Q33": 1,
-    "K2B": 1,
-    "E111": 2,
-    "F00E": 1,
-    "K282": 1,
-    "F32C": 1,
-    "F302": 1,
-    "R240": 1,
-    "W51Z": 1,
-    "R20M": 1,
-    "I23": 1,
-    "E00K": 1,
-    "C350": 1,
-    "F40Z": 1,
-    "K99Z": 1,
-    "E052": 1,
-    "W19": 1,
-    "L032": 1,
-    "C030": 1,
-    "C20Z": 1,
-    "K190": 1,
-    "I21Z": 1,
-    "Q30": 1,
-    "I210": 1,
-    "K36Z": 1,
-    "c030": 1,
-    "K31C": 1,
-    "L820": 1,
-    "J32": 1,
-    "E70J": 1,
-    "C30M": 1,
-    "C035": 1,
-    "E22E": 1,
-    "P99Z": 1,
-    "I82Z": 1,
-    "K40Z": 1,
-    "J402": 1,
-    "C052": 1,
-    "L05": 1,
-    "F53": 1,
-    "I30Z": 1,
-    "P24": 1,
-    "S82": 1,
-    "R00K": 1,
-    "R260": 1,
-    "J33": 1,
-    "S41Z": 1,
-    "C323": 1,
-    "F30J": 1,
-    "W00F": 1,
-    "E52E": 1,
-    "E193": 1,
-    "L00A": 1
+    "A": 0,
+    "B": 144205,
+    "C": 15620,
+    "D": 3800
   },
   "sections": [
     "democracy",
@@ -1934,5 +3939,6 @@
     "recreation_arts",
     "ecology"
   ],
-  "total_points": 29423
+  "total_points": 29378,
+  "total_edges": 4527
 }
