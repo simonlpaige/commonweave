@@ -8,7 +8,7 @@
   "release_rows": 158715,
   "release_sha256": "5c9e74a61fcf45c2e75e465716740f4dacd357aabf87466d3abb13f482cacbd1",
   "map_points": "data/map/orgs.geojson",
-  "map_points_with_valid_tier": 18050
+  "map_points_with_valid_tier": 28751
  },
  "note": "Counts of published records that match role rules, grouped by recorded city. A match is a research lead, not a confirmed activity; recorded cities can be wrong; no relationship between organizations is implied. No organization is named here.",
  "roles": {
@@ -40,7 +40,7 @@
      4
     ]
    ],
-   "map_points": 369
+   "map_points": 374
   },
   "housing_cooperative": {
    "label": "Housing cooperative or cohousing group",
@@ -100,7 +100,7 @@
      2
     ]
    ],
-   "map_points": 406
+   "map_points": 407
   },
   "affordable_housing_developer": {
    "label": "Nonprofit affordable-housing developer",
@@ -122,7 +122,7 @@
      8
     ]
    ],
-   "map_points": 682
+   "map_points": 692
   },
   "tenant_organization": {
    "label": "Tenant or resident organization",
@@ -170,7 +170,7 @@
      3
     ]
    ],
-   "map_points": 131
+   "map_points": 143
   },
   "homelessness_services": {
    "label": "Homelessness outreach or shelter",
@@ -196,7 +196,7 @@
      12
     ]
    ],
-   "map_points": 4
+   "map_points": 48
   },
   "labor_union": {
    "label": "Labor union",
@@ -226,7 +226,7 @@
      22
     ]
    ],
-   "map_points": 503
+   "map_points": 504
   },
   "worker_cooperative": {
    "label": "Worker cooperative",
@@ -256,7 +256,7 @@
      9
     ]
    ],
-   "map_points": 13
+   "map_points": 14
   },
   "cooperative_developer": {
    "label": "Cooperative developer, federation or support network",
@@ -286,7 +286,7 @@
      17
     ]
    ],
-   "map_points": 107
+   "map_points": 108
   },
   "cooperative_finance": {
    "label": "Credit union or cooperative lender",
@@ -316,7 +316,7 @@
      2
     ]
    ],
-   "map_points": 151
+   "map_points": 154
   },
   "workforce_training": {
    "label": "Workforce training or apprenticeship provider",
@@ -346,7 +346,7 @@
      1
     ]
    ],
-   "map_points": 6
+   "map_points": 9
   },
   "anchor_institution": {
    "label": "Anchor institution (hospital, university, public body)",
@@ -376,7 +376,7 @@
      7
     ]
    ],
-   "map_points": 37
+   "map_points": 65
   },
   "community_clinic": {
    "label": "Community clinic or health centre",
@@ -406,7 +406,7 @@
      3
     ]
    ],
-   "map_points": 567
+   "map_points": 571
   },
   "behavioral_health": {
    "label": "Mental health or addiction service",
@@ -436,7 +436,7 @@
      8
     ]
    ],
-   "map_points": 965
+   "map_points": 1212
   },
   "health_outreach": {
    "label": "Community health worker or health-education group",
@@ -466,7 +466,7 @@
      1
     ]
    ],
-   "map_points": 176
+   "map_points": 184
   },
   "home_care": {
    "label": "Home-care provider or carers' organization",
@@ -492,7 +492,7 @@
      15
     ]
    ],
-   "map_points": 15
+   "map_points": 66
   },
   "eldercare": {
    "label": "Older people's support organization",
@@ -518,7 +518,7 @@
      67
     ]
    ],
-   "map_points": 32
+   "map_points": 113
   },
   "time_bank": {
    "label": "Time bank or neighbour exchange",
@@ -562,7 +562,7 @@
      4
     ]
    ],
-   "map_points": 4987
+   "map_points": 4988
   },
   "food_grower": {
    "label": "Community grower or small-farm group",
@@ -592,7 +592,7 @@
      11
     ]
    ],
-   "map_points": 412
+   "map_points": 455
   },
   "food_distribution": {
    "label": "Food cooperative, hub or market",
@@ -652,7 +652,7 @@
      2
     ]
    ],
-   "map_points": 1896
+   "map_points": 1961
   },
   "compost_reuse": {
    "label": "Composting, repair or reuse group",
@@ -682,7 +682,7 @@
      13
     ]
    ],
-   "map_points": 6
+   "map_points": 9
   },
   "conservation_steward": {
    "label": "Conservation or watershed steward",
@@ -712,7 +712,7 @@
      1
     ]
    ],
-   "map_points": 34
+   "map_points": 199
   },
   "energy_cooperative": {
    "label": "Community energy group or energy cooperative",
@@ -742,7 +742,7 @@
      8
     ]
    ],
-   "map_points": 100
+   "map_points": 101
   },
   "transition_group": {
    "label": "Local transition or sustainability group",
@@ -772,7 +772,7 @@
      21
     ]
    ],
-   "map_points": 799
+   "map_points": 804
   },
   "restorative_practice": {
    "label": "Mediation or restorative-justice organization",
@@ -802,7 +802,7 @@
      1
     ]
    ],
-   "map_points": 118
+   "map_points": 153
   },
   "reentry_support": {
    "label": "Re-entry or post-prison support organization",
@@ -850,7 +850,7 @@
      5
     ]
    ],
-   "map_points": 9
+   "map_points": 19
   },
   "community_media": {
    "label": "Community media outlet",
@@ -876,7 +876,7 @@
      1
     ]
    ],
-   "map_points": 1
+   "map_points": 18
   },
   "library_or_learning": {
    "label": "Library or community learning centre",
@@ -906,7 +906,7 @@
      10
     ]
    ],
-   "map_points": 17
+   "map_points": 36
   },
   "school": {
    "label": "School or school community",
@@ -936,7 +936,7 @@
      1
     ]
    ],
-   "map_points": 24
+   "map_points": 125
   },
   "civic_association": {
    "label": "Neighbourhood or civic association",
@@ -966,7 +966,7 @@
      1
     ]
    ],
-   "map_points": 83
+   "map_points": 179
   },
   "civil_liberties": {
    "label": "Civil-liberties or digital-rights organization",
@@ -992,7 +992,7 @@
      1
     ]
    ],
-   "map_points": 4
+   "map_points": 5
   },
   "disaster_coordination": {
    "label": "Disaster preparedness or relief coordinator",
@@ -1022,7 +1022,7 @@
      2
     ]
    ],
-   "map_points": 20
+   "map_points": 24
   }
  },
  "circuits": [
