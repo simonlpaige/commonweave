@@ -1,22 +1,68 @@
 ﻿"""
-Map V2 data pipeline:
-1. Assign quality tiers (A/B/C/D) to all orgs
-2. Generate derived network edges (same-section proximity)
-3. Pre-compute country aggregates for choropleth
-4. Compute System Completeness scores per region
-5. Output: map_points_v2.json, map_edges.json, map_aggregates.json,
-           data/map/stats.json (single source of truth for public counts)
+Map data pipeline.
+
+Reads the directory database and writes the files the map loads:
+
+    data/map/orgs.geojson          the points
+    data/map/stats.json            single source of truth for public counts
+    data/map/unplaced.json         ids of tiered rows left off for want of a location
+    data/map/schema.edge.json      edge schema stub
+    data/search/map_points_v2.json compact points (input to build_hexbins.py)
+    data/search/map_edges.json     derived proximity edges (legacy alias)
+    data/search/map_aggregates.json per-country and per-state aggregates
+
+Usage:
+    COMMONWEAVE_DB=/path/to/commonweave_directory.db python data/build_map_v2.py
+    python data/build_map_v2.py --db /path/to/commonweave_directory.db
+
+The database is opened read-only. Paths are relative to this clone; nothing
+points at another checkout.
+
+Which rows go on the map is decided in map_rows.py: active, not merged,
+coordinates that mean a location, and a recorded tier of A, B or C.
+
+Tiers are read from the database. This script does not work a tier out from
+anything else, and an activity code in the tier column is not a tier. Rows
+with no recorded tier are counted in stats.json under `off_map` and left off.
+`--assign-tiers` keeps the original completeness rules for a database that
+still has the `quality_tier`, `review_status` and `scored_pass` columns; a
+database rebuilt from public exports does not, and the flag refuses there.
+
+Rows whose coordinates are only a country centroid (location_precision =
+'country') are left off the map and counted, instead of being stacked on one
+point. They stay in the directory and in search, and their ids are listed in
+data/map/unplaced.json.
+
+data/repair_map_points.py applies the same two rules to a published file when
+no database is at hand, and its --check mode runs in CI. This script's output
+passes that check with nothing left to repair.
+
+Known gap: there is no coordinate masking for sensitive groups here. Every
+exported row keeps 4-decimal coordinates (about 11 m) and `rc` (risk_context)
+is passed through for a renderer to act on, but nothing is jittered or
+withheld by this script.
+
+By default only the properties the published map already carries are written
+(id, n, f, m, t, cc, st, ci, src, rc, plus `pr`, the location precision, where
+one is recorded). `--include-details` also writes website, description, revenue,
+contact URL and verification date. Invitation links (WhatsApp, Discord,
+Telegram) are never written.
 """
-import sqlite3
+import argparse
 import json
-import os
 import math
+import os
+import sys
 from collections import defaultdict, Counter
 from datetime import datetime, timezone
+from urllib.parse import urlsplit
 
-DB_PATH = r'C:\Users\simon\.openclaw\workspace\commonweave\data\commonweave_directory.db'
-SEARCH_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave\data\search'
-MAP_DIR = r'C:\Users\simon\.openclaw\workspace\commonweave\data\map'
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import map_rows
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
+SEARCH_DIR = os.path.join(ROOT, 'data', 'search')
+MAP_DIR = os.path.join(ROOT, 'data', 'map')
 
 # Framework sections
 SECTIONS = [
@@ -33,6 +79,12 @@ COMPLEMENTARY = {
     ('education', 'democracy'), ('ecology', 'food'),
 }
 
+# Hosts whose links are invitations to join a group, not a public website.
+INVITE_HOSTS = {'chat.whatsapp.com', 'discord.gg', 't.me'}
+
+LEGACY_TIER_COLUMNS = {'quality_tier', 'review_status', 'scored_pass'}
+
+
 def haversine_km(lat1, lon1, lat2, lon2):
     """Fast haversine distance in km."""
     R = 6371
@@ -42,30 +94,19 @@ def haversine_km(lat1, lon1, lat2, lon2):
     return R * 2 * math.asin(math.sqrt(a))
 
 
-def ensure_risk_context_column(db):
-    """Add risk_context column with default 'normal' if missing.
-
-    The column lets us flag rows in repressive contexts (anti-eviction networks,
-    Indigenous land defenders) so we can later jitter or hide their precise
-    coordinates. Phase 1 only adds the field; populating sensitive flags is a
-    future pass.
-    """
-    c = db.cursor()
-    c.execute("PRAGMA table_info(organizations)")
-    cols = {row[1] for row in c.fetchall()}
-    if 'risk_context' not in cols:
-        # Older SQLite refuses non-constant defaults. 'normal' is constant.
-        c.execute("ALTER TABLE organizations ADD COLUMN risk_context TEXT DEFAULT 'normal'")
-        c.execute("UPDATE organizations SET risk_context = 'normal' WHERE risk_context IS NULL")
-        db.commit()
-        print("Added risk_context column (all rows -> 'normal').")
-    else:
-        c.execute("UPDATE organizations SET risk_context = 'normal' WHERE risk_context IS NULL")
-        db.commit()
+def is_invite_link(website):
+    if not website:
+        return False
+    raw = website if '://' in website else 'https://' + website
+    try:
+        return (urlsplit(raw).hostname or '').lower() in INVITE_HOSTS
+    except ValueError:
+        return False
 
 
 def assign_tiers(db):
-    """Assign quality tiers based on data completeness."""
+    """Original completeness rules. Only for a database that has the columns
+    they read; called only with --assign-tiers. Writes quality_tier."""
     c = db.cursor()
 
     c.execute("UPDATE organizations SET quality_tier = NULL WHERE status='active'")
@@ -97,30 +138,99 @@ def assign_tiers(db):
     c.execute("""UPDATE organizations SET quality_tier = 'tier_d'
                  WHERE status='active' AND quality_tier IS NULL""")
     tier_d = c.rowcount
-    
+
     db.commit()
-    print(f"Tier A (curated):    {tier_a:>8,}")
-    print(f"Tier B (matched):    {tier_b:>8,}")
-    print(f"Tier C (inferred):   {tier_c:>8,}")
-    print(f"Tier D (unverified): {tier_d:>8,}")
-    return {'A': tier_a, 'B': tier_b, 'C': tier_c, 'D': tier_d}
+    print(f"Assigned tiers: A {tier_a:,}  B {tier_b:,}  C {tier_c:,}  D {tier_d:,}")
 
 
-def build_map_points(db):
-    """Extract map-worthy points (Tier A, B, C only)."""
+def read_tier_counts(db, columns):
+    """Recorded tiers across active, unmerged rows. 'none' is no recorded tier."""
     c = db.cursor()
-    
-    # Get all Tier A/B/C orgs with coordinates
-    c.execute("""
+    c.execute(f"""SELECT {map_rows.tier_sql(columns)} AS t, COUNT(*)
+                  FROM organizations WHERE {map_rows.active_sql(columns)} GROUP BY t""")
+    counts = {t: 0 for t in map_rows.ALL_TIERS}
+    counts['none'] = 0
+    for tier, n in c.fetchall():
+        counts[tier if tier in map_rows.ALL_TIERS else 'none'] += n
+    print(f"Tier A (curated):    {counts['A']:>8,}")
+    print(f"Tier B (matched):    {counts['B']:>8,}")
+    print(f"Tier C (inferred):   {counts['C']:>8,}")
+    print(f"Tier D (unverified): {counts['D']:>8,}")
+    print(f"No recorded tier:    {counts['none']:>8,}")
+    return counts
+
+
+def read_off_map_counts(db, columns):
+    """Active rows with coordinates that are deliberately not drawn, and why."""
+    c = db.cursor()
+    tier = map_rows.tier_sql(columns)
+    active = map_rows.active_sql(columns)
+    tiers = ','.join(f"'{t}'" for t in map_rows.MAP_TIERS)
+    has_coords = 'lat IS NOT NULL AND lon IS NOT NULL'
+    out = {'no_recorded_tier': 0, 'tier_d': 0, 'country_centroid_only': 0}
+    c.execute(f"""SELECT COUNT(*) FROM organizations
+                  WHERE {active} AND {map_rows.located_sql(columns)} AND {tier} IS NULL""")
+    out['no_recorded_tier'] = c.fetchone()[0]
+    c.execute(f"""SELECT COUNT(*) FROM organizations
+                  WHERE {active} AND {map_rows.located_sql(columns)} AND {tier} = 'D'""")
+    out['tier_d'] = c.fetchone()[0]
+    if 'location_precision' in columns:
+        marks = ','.join(f"'{p}'" for p in map_rows.OFF_MAP_PRECISIONS)
+        c.execute(f"""SELECT COUNT(*) FROM organizations
+                      WHERE {active} AND {has_coords} AND location_precision IN ({marks})
+                        AND {tier} IN ({tiers})""")
+        out['country_centroid_only'] = c.fetchone()[0]
+        c.execute(f"""SELECT country_code, COUNT(*) FROM organizations
+                      WHERE {active} AND {has_coords} AND location_precision IN ({marks})
+                        AND {tier} IN ({tiers})
+                      GROUP BY country_code ORDER BY 2 DESC""")
+        out['country_centroid_only_by_country'] = {cc or '': n for cc, n in c.fetchall()}
+    return out
+
+
+def read_unplaced(db, columns):
+    """Rows that qualify for the map on tier but have no location to draw.
+
+    Same shape as the file data/repair_map_points.py writes: counts, sources
+    and ids per reason. Rows with no recorded tier are not listed here; they
+    are counted in stats.json under off_map.
+    """
+    out = {'counts': {}, 'by_source': {}, 'ids': {}}
+    if 'location_precision' not in columns:
+        return out
+    tiers = ','.join(f"'{t}'" for t in map_rows.MAP_TIERS)
+    marks = ','.join(f"'{p}'" for p in map_rows.OFF_MAP_PRECISIONS)
+    rows = db.execute(f"""
+        SELECT id, source FROM organizations
+        WHERE {map_rows.active_sql(columns)} AND lat IS NOT NULL AND lon IS NOT NULL
+          AND location_precision IN ({marks}) AND {map_rows.tier_sql(columns)} IN ({tiers})
+          AND id IS NOT NULL AND id != ''
+    """).fetchall()
+    if rows:
+        reason = 'no_usable_locality'
+        out['counts'][reason] = len(rows)
+        sources = Counter(source or '' for _, source in rows)
+        out['by_source'][reason] = dict(sorted(sources.items(), key=lambda kv: (-kv[1], kv[0])))
+        out['ids'][reason] = sorted(map_rows.public_id(org_id) for org_id, _ in rows)
+    return out
+
+
+def build_map_points(db, columns, include_details=False):
+    """Extract map points: the rows map_rows.map_where() selects."""
+    c = db.cursor()
+    opt = lambda name: map_rows.optional(columns, name)
+    c.execute(f"""
         SELECT id, name, lat, lon, framework_area, model_type, website, description,
-               country_code, state_province, annual_revenue, source, quality_tier, alignment_score,
-               city, contact_url, risk_context, last_verified_at
+               country_code, state_province, annual_revenue, source,
+               {map_rows.tier_sql(columns)} AS tier_letter,
+               city, {opt('contact_url')}, {opt('risk_context')}, {opt('last_verified_at')},
+               {opt('location_precision')}
         FROM organizations
-        WHERE status='active' AND lat IS NOT NULL AND lon IS NOT NULL
-          AND quality_tier IN ('tier_a', 'tier_b', 'tier_c')
+        WHERE {map_rows.map_where(columns)}
         ORDER BY
-            CASE quality_tier WHEN 'tier_a' THEN 0 WHEN 'tier_b' THEN 1 ELSE 2 END,
-            annual_revenue DESC NULLS LAST
+            CASE tier_letter WHEN 'A' THEN 0 WHEN 'B' THEN 1 ELSE 2 END,
+            annual_revenue DESC NULLS LAST,
+            id
     """)
 
     points = []
@@ -128,9 +238,7 @@ def build_map_points(db):
 
     for row in c.fetchall():
         (org_id, name, lat, lon, area, mtype, website, desc, cc, state, revenue,
-         source, tier, align, city, contact_url, risk_context, last_verified) = row
-
-        tier_letter = tier.replace('tier_', '').upper() if tier else 'D'
+         source, tier_letter, city, contact_url, risk_context, last_verified, precision) = row
 
         # Truncate fields
         if website:
@@ -143,50 +251,54 @@ def build_map_points(db):
         point = {
             # Stable id on the wire so URL state can reference an org. Used by
             # selectedId in the map's URL hash and by edge source_id/target_id.
-            'id': f'org_{org_id}',
-            '_db_id': org_id,  # internal only, stripped before export
+            'id': map_rows.public_id(org_id),
             'n': (name or '')[:80],
             'la': round(lat, 4),
             'lo': round(lon, 4),
-            'f': area or 'democracy',
+            # Empty values are passed through as 'unknown' / ''. A missing
+            # section or country is not replaced with a guess.
+            'f': map_rows.canonical_section(area),
             'm': mtype or 'nonprofit',
             't': tier_letter,
-            'cc': cc or 'US',
+            'cc': cc or '',
+            'st': state or '',
+            'ci': city or '',
         }
-        if website: point['w'] = website
-        if desc: point['d'] = desc
-        if revenue and revenue > 0: point['r'] = int(revenue)
-        if state: point['st'] = state
-        if city: point['ci'] = city
         if source: point['src'] = source
-        if contact_url: point['cu'] = contact_url
-        if last_verified: point['lv'] = last_verified
+        # `pr` is the key data/repair_map_points.py writes for a placed point.
+        if precision: point['pr'] = precision
+        if include_details:
+            if website and not is_invite_link(website): point['w'] = website
+            if desc: point['d'] = desc
+            if revenue and revenue > 0: point['r'] = int(revenue)
+            if contact_url and not is_invite_link(contact_url): point['cu'] = contact_url
+            if last_verified: point['lv'] = last_verified
         # Always include risk_context so the renderer can decide later whether
         # to jitter or hide. Default 'normal' makes the field cheap to ship.
         point['rc'] = risk_context or 'normal'
 
         points.append(point)
-        points_by_id[org_id] = point
-    
+        points_by_id[point['id']] = point
+
     print(f"\nMap points: {len(points):,}")
     tier_counts = Counter(p['t'] for p in points)
-    for t in ['A', 'B', 'C']:
+    for t in map_rows.MAP_TIERS:
         print(f"  Tier {t}: {tier_counts.get(t, 0):,}")
-    
+
     return points, points_by_id
 
 
 def build_edges(points, max_distance_km=50, max_edges_per_org=5):
     """Generate derived proximity edges between nearby same-section and complementary-section orgs."""
     print(f"\nBuilding edges (max {max_distance_km}km, max {max_edges_per_org}/org)...")
-    
+
     # Only use Tier A and B for edges (higher quality)
     tier_ab = [p for p in points if p['t'] in ('A', 'B')]
     print(f"  Using {len(tier_ab):,} Tier A/B points for edge computation")
-    
+
     if len(tier_ab) > 15000:
         print(f"  WARNING: {len(tier_ab)} points - edge computation may be slow")
-    
+
     # Spatial index: group by rough grid cell (~50km cells)
     CELL_SIZE = 0.5  # degrees, roughly 50km at mid-latitudes
     grid = defaultdict(list)
@@ -217,14 +329,14 @@ def build_edges(points, max_distance_km=50, max_edges_per_org=5):
                     neighbor_points.extend(grid[ncell])
 
         for p1 in cell_points:
-            if edge_count_per_org[p1['_db_id']] >= max_edges_per_org:
+            if edge_count_per_org[p1['id']] >= max_edges_per_org:
                 continue
 
             candidates = []
             for p2 in neighbor_points:
-                if p1['_db_id'] >= p2['_db_id']:
+                if p1['id'] >= p2['id']:
                     continue
-                pair = (p1['_db_id'], p2['_db_id'])
+                pair = (p1['id'], p2['id'])
                 if pair in seen_pairs:
                     continue
 
@@ -241,12 +353,12 @@ def build_edges(points, max_distance_km=50, max_edges_per_org=5):
                     weight = max(0.1, 1.0 - (dist / max_distance_km))
                     candidates.append((dist, weight, p2, edge_type, pair))
 
-            # Take top N closest
-            candidates.sort(key=lambda x: x[0])
+            # Take top N closest. Ids break ties so a rebuild gives the same file.
+            candidates.sort(key=lambda x: (x[0], x[2]['id']))
             for dist, weight, p2, edge_type, pair in candidates[:max_edges_per_org]:
-                if edge_count_per_org[p1['_db_id']] >= max_edges_per_org:
+                if edge_count_per_org[p1['id']] >= max_edges_per_org:
                     break
-                if edge_count_per_org[p2['_db_id']] >= max_edges_per_org:
+                if edge_count_per_org[p2['id']] >= max_edges_per_org:
                     continue
 
                 # Build human-readable explanation
@@ -255,23 +367,18 @@ def build_edges(points, max_distance_km=50, max_edges_per_org=5):
                 else:
                     explanation = f"Complementary sections ({p1['f']} + {p2['f']}) within {round(dist, 1)} km"
 
-                # Phase 1 brief task 1.8: stable edge id, source_id/target_id,
-                # explicit numeric weight separate from confidence band, evidence
-                # array (empty until Phase 2 wires real verified relationships),
-                # derived flag.
-                a_id, b_id = sorted([p1['_db_id'], p2['_db_id']])
-                edge_id = f'edge_org_{a_id}_org_{b_id}'
-                source_id = f'org_{p1["_db_id"]}'
-                target_id = f'org_{p2["_db_id"]}'
+                # Stable edge id, source_id/target_id, explicit numeric weight
+                # separate from confidence band, evidence array (empty for
+                # derived edges), derived flag.
+                a_id, b_id = sorted([p1['id'], p2['id']])
                 wnum = round(weight, 3)
 
                 edges.append({
-                    'id': edge_id,
-                    'source_id': source_id,
-                    'target_id': target_id,
+                    'id': f'edge_{a_id}_{b_id}',
+                    'source_id': p1['id'],
+                    'target_id': p2['id'],
                     # Source/target coords are kept so the existing D3 renderer
-                    # can resolve endpoints by coord hash. Phase 2 will switch
-                    # the renderer to id-keyed lookups and drop these.
+                    # can resolve endpoints by coord hash.
                     's': [p1['lo'], p1['la']],
                     't': [p2['lo'], p2['la']],
                     'edge_type': 'same_section_proximity' if edge_type == 'same_section' else 'cross_section_complementarity',
@@ -288,8 +395,8 @@ def build_edges(points, max_distance_km=50, max_edges_per_org=5):
                     'w': wnum,           # legacy alias of weight; renderer reads .w
                 })
                 seen_pairs.add(pair)
-                edge_count_per_org[p1['_db_id']] += 1
-                edge_count_per_org[p2['_db_id']] += 1
+                edge_count_per_org[p1['id']] += 1
+                edge_count_per_org[p2['id']] += 1
 
     print(f"  Generated {len(edges):,} edges")
     type_counts = Counter(e['e'] for e in edges)
@@ -299,110 +406,113 @@ def build_edges(points, max_distance_km=50, max_edges_per_org=5):
     return edges
 
 
-def build_country_aggregates(db):
+def build_country_aggregates(db, columns):
     """Pre-compute per-country stats for choropleth layer."""
     c = db.cursor()
-    
-    c.execute("""
-        SELECT country_code, framework_area, COUNT(*), SUM(CASE WHEN verified=1 THEN 1 ELSE 0 END),
-               SUM(CASE WHEN quality_tier='tier_a' THEN 1 WHEN quality_tier='tier_b' THEN 1 ELSE 0 END)
+    tier = map_rows.tier_sql(columns)
+    verified = "SUM(CASE WHEN verified=1 THEN 1 ELSE 0 END)" if 'verified' in columns else '0'
+
+    c.execute(f"""
+        SELECT country_code, framework_area, COUNT(*), {verified},
+               SUM(CASE WHEN {tier} IN ('A','B') THEN 1 ELSE 0 END)
         FROM organizations
-        WHERE status='active' AND framework_area IS NOT NULL
+        WHERE {map_rows.active_sql(columns)} AND framework_area IS NOT NULL
         GROUP BY country_code, framework_area
     """)
-    
+
     countries = defaultdict(lambda: {
         'total': 0, 'verified': 0, 'quality': 0,
         'sections': defaultdict(int), 'completeness': 0
     })
-    
-    for cc, area, count, verified, quality in c.fetchall():
+
+    for cc, area, count, verified_n, quality in c.fetchall():
         if not cc:
             continue
         countries[cc]['total'] += count
-        countries[cc]['verified'] += (verified or 0)
+        countries[cc]['verified'] += (verified_n or 0)
         countries[cc]['quality'] += (quality or 0)
-        countries[cc]['sections'][area] = count
-    
+        countries[cc]['sections'][map_rows.canonical_section(area)] += count
+
     # Compute System Completeness score (0-100)
     for cc, data in countries.items():
         sections_present = len([s for s in SECTIONS if data['sections'].get(s, 0) > 0])
         section_coverage = sections_present / len(SECTIONS)
-        
+
         # Weight by quality ratio
         quality_ratio = data['quality'] / max(data['total'], 1)
-        
+
         # Completeness = section coverage * (0.5 + 0.5 * quality_weight)
         data['completeness'] = round(section_coverage * (0.5 + 0.5 * quality_ratio) * 100, 1)
         data['sections_present'] = sections_present
-        
+
         # Convert sections defaultdict to regular dict for JSON
-        data['sections'] = dict(data['sections'])
-    
+        data['sections'] = dict(sorted(data['sections'].items()))
+
     print(f"\nCountry aggregates: {len(countries)} countries")
-    
+
     # Top 10 by completeness
     top = sorted(countries.items(), key=lambda x: -x[1]['completeness'])[:10]
     print("Top completeness:")
     for cc, data in top:
         print(f"  {cc}: {data['completeness']:.1f}% ({data['sections_present']}/{len(SECTIONS)} sections, {data['total']:,} orgs)")
-    
-    return dict(countries)
+
+    return dict(sorted(countries.items()))
 
 
-def build_state_aggregates(db):
+def build_state_aggregates(db, columns):
     """Pre-compute per-US-state stats for regional completeness."""
     c = db.cursor()
-    
-    c.execute("""
+    tiers = ','.join(f"'{t}'" for t in map_rows.MAP_TIERS)
+
+    c.execute(f"""
         SELECT state_province, framework_area, COUNT(*)
         FROM organizations
-        WHERE status='active' AND country_code='US' AND state_province IS NOT NULL
-          AND framework_area IS NOT NULL AND quality_tier IN ('tier_a', 'tier_b', 'tier_c')
+        WHERE {map_rows.active_sql(columns)} AND country_code='US' AND state_province IS NOT NULL
+          AND framework_area IS NOT NULL AND {map_rows.tier_sql(columns)} IN ({tiers})
         GROUP BY state_province, framework_area
     """)
-    
+
     states = defaultdict(lambda: {'total': 0, 'sections': defaultdict(int)})
-    
+
     for state, area, count in c.fetchall():
         states[state]['total'] += count
-        states[state]['sections'][area] = count
-    
+        states[state]['sections'][map_rows.canonical_section(area)] += count
+
     for state, data in states.items():
         sections_present = len([s for s in SECTIONS if data['sections'].get(s, 0) > 0])
         data['completeness'] = round((sections_present / len(SECTIONS)) * 100, 1)
         data['sections_present'] = sections_present
-        data['sections'] = dict(data['sections'])
-    
-    return dict(states)
+        data['sections'] = dict(sorted(data['sections'].items()))
+
+    return dict(sorted(states.items()))
 
 
-def compute_db_totals(db):
+def compute_db_totals(db, columns):
     """Counts that describe the database, not just the map."""
     c = db.cursor()
 
     # orgs_total_db: every row that has not been merged away. This is the
     # "candidates" number quoted on the homepage.
-    c.execute("SELECT COUNT(*) FROM organizations WHERE merged_into IS NULL")
+    c.execute(f"SELECT COUNT(*) FROM organizations WHERE {map_rows.not_merged_sql(columns)}")
     orgs_total_db = c.fetchone()[0]
 
-    # orgs_in_directory: post-trim active rows. A subset of total_db.
-    c.execute("SELECT COUNT(*) FROM organizations WHERE status='active'")
+    # orgs_in_directory: active rows. A subset of total_db.
+    c.execute(f"SELECT COUNT(*) FROM organizations WHERE {map_rows.active_sql(columns)}")
     orgs_in_directory = c.fetchone()[0]
 
     # countries_with_at_least_one_org: every distinct active country code.
-    c.execute("""SELECT COUNT(DISTINCT country_code)
-                 FROM organizations
-                 WHERE status='active' AND country_code IS NOT NULL AND country_code != ''""")
+    c.execute(f"""SELECT COUNT(DISTINCT country_code)
+                  FROM organizations
+                  WHERE {map_rows.active_sql(columns)}
+                    AND country_code IS NOT NULL AND country_code != ''""")
     countries_with_at_least_one_org = c.fetchone()[0]
 
-    # countries_with_geocoded_org: distinct country codes among Tier A/B/C
-    # rows that actually have lat/lon. This is the headline country count.
-    c.execute("""SELECT COUNT(DISTINCT country_code)
-                 FROM organizations
-                 WHERE status='active' AND lat IS NOT NULL AND lon IS NOT NULL
-                   AND quality_tier IN ('tier_a','tier_b','tier_c')
-                   AND country_code IS NOT NULL AND country_code != ''""")
+    # countries_with_geocoded_org: distinct country codes among the rows that
+    # are actually on the map. This is the headline country count.
+    c.execute(f"""SELECT COUNT(DISTINCT country_code)
+                  FROM organizations
+                  WHERE {map_rows.map_where(columns)}
+                    AND country_code IS NOT NULL AND country_code != ''""")
     countries_with_geocoded_org = c.fetchone()[0]
 
     return {
@@ -464,25 +574,62 @@ def write_edge_schema(path):
         json.dump(schema, f, indent=2)
 
 
+def coordinate_sharing(points):
+    """How many points sit on a coordinate that other points also use."""
+    groups = Counter((p['la'], p['lo']) for p in points)
+    largest = groups.most_common(1)[0][1] if groups else 0
+    return {
+        'distinct_coordinates': len(groups),
+        'points_sharing_a_coordinate': sum(n for n in groups.values() if n >= 2),
+        'points_on_coordinates_shared_by_10_or_more': sum(n for n in groups.values() if n >= 10),
+        'coordinates_shared_by_more_than_50': sum(1 for n in groups.values() if n > 50),
+        'largest_group': largest,
+    }
+
+
 def main():
+    parser = argparse.ArgumentParser(description='Build the map data files from the directory database.')
+    parser.add_argument('--db', help='database to read (default: COMMONWEAVE_DB, then data/commonweave_directory.db in this clone)')
+    parser.add_argument('--assign-tiers', action='store_true',
+                        help='recompute quality_tier with the original completeness rules before export; '
+                             'needs the quality_tier, review_status and scored_pass columns and writes to the database')
+    parser.add_argument('--include-details', action='store_true',
+                        help='also write website, description, revenue, contact URL and verification date')
+    args = parser.parse_args()
+
+    db_path = map_rows.resolve_db_path(args.db)
     os.makedirs(SEARCH_DIR, exist_ok=True)
     os.makedirs(MAP_DIR, exist_ok=True)
-    db = sqlite3.connect(DB_PATH)
 
     print("=" * 60)
-    print("COMMONWEAVE MAP V2 DATA PIPELINE")
+    print("COMMONWEAVE MAP DATA PIPELINE")
     print("=" * 60)
+    print(f"Database: {db_path}")
 
-    # Step 0: Make sure the risk_context column exists. Cheap and idempotent.
-    ensure_risk_context_column(db)
+    if args.assign_tiers:
+        import sqlite3
+        rw = sqlite3.connect(db_path.as_uri() + '?mode=rw', uri=True)
+        missing = LEGACY_TIER_COLUMNS - map_rows.table_columns(rw)
+        if missing:
+            rw.close()
+            sys.exit('--assign-tiers needs ' + ', '.join(sorted(missing)) + ', which this database does not have. '
+                     'Tiers here are read from the tier column; nothing was changed.')
+        print("\n--- Step 0: Assigning quality tiers (requested) ---")
+        assign_tiers(rw)
+        rw.close()
 
-    # Step 1: Assign tiers
-    print("\n--- Step 1: Assigning quality tiers ---")
-    tier_counts = assign_tiers(db)
+    db = map_rows.connect_readonly(db_path)
+    columns = map_rows.table_columns(db)
+
+    # Step 1: Read tiers
+    print("\n--- Step 1: Reading recorded tiers ---")
+    tier_counts = read_tier_counts(db, columns)
+    off_map = read_off_map_counts(db, columns)
+    unplaced = read_unplaced(db, columns)
 
     # Step 2: Build map points
     print("\n--- Step 2: Building map points ---")
-    points, points_by_id = build_map_points(db)
+    points, points_by_id = build_map_points(db, columns, include_details=args.include_details)
 
     # Step 3: Build edges
     print("\n--- Step 3: Building network edges ---")
@@ -490,26 +637,21 @@ def main():
 
     # Step 4: Country aggregates
     print("\n--- Step 4: Building country aggregates ---")
-    country_aggs = build_country_aggregates(db)
+    country_aggs = build_country_aggregates(db, columns)
 
     # Step 5: State aggregates
     print("\n--- Step 5: Building US state aggregates ---")
-    state_aggs = build_state_aggregates(db)
+    state_aggs = build_state_aggregates(db, columns)
 
     # Step 6: DB-level totals for the public-facing stats.json.
     print("\n--- Step 6: Computing DB totals ---")
-    db_totals = compute_db_totals(db)
+    db_totals = compute_db_totals(db, columns)
     for k, v in db_totals.items():
         print(f"  {k}: {v:,}")
 
     db.close()
 
-    # Strip internal _db_id from points before export. Keep the stable string
-    # id so the URL hash and the new detail-panel "share link" can target it.
-    export_points = []
-    for p in points:
-        ep = {k: v for k, v in p.items() if k != '_db_id'}
-        export_points.append(ep)
+    export_points = points
 
     # Per-section and per-country counts on the map (the visible data).
     section_counts = Counter(p['f'] for p in export_points)
@@ -521,13 +663,12 @@ def main():
     print("\n--- Writing outputs ---")
 
     pts_path = os.path.join(SEARCH_DIR, 'map_points_v2.json')
-    with open(pts_path, 'w') as f:
+    with open(pts_path, 'w', encoding='utf-8') as f:
         json.dump(export_points, f, separators=(',', ':'))
     print(f"  map_points_v2.json: {os.path.getsize(pts_path)/1024:.0f} KB ({len(export_points):,} points)")
 
-    # Phase 2: also emit data/map/orgs.geojson, the FeatureCollection the new
-    # MapLibre-based map reads. Same fields as the compact JSON above, just
-    # wrapped as Point Features so MapLibre can ingest directly.
+    # data/map/orgs.geojson, the FeatureCollection the MapLibre-based map
+    # reads. Same fields as the compact JSON above, wrapped as Point Features.
     #
     # Coordinates are explicitly clamped to 4 decimals (~11 m precision) so a
     # future regression in the upstream pipeline can't accidentally start
@@ -550,7 +691,7 @@ def main():
     print(f"  data/map/orgs.geojson: {os.path.getsize(orgs_geojson_path)/1024:.0f} KB ({len(features):,} features)")
 
     edges_path = os.path.join(SEARCH_DIR, 'map_edges.json')
-    with open(edges_path, 'w') as f:
+    with open(edges_path, 'w', encoding='utf-8') as f:
         json.dump(edges, f, separators=(',', ':'))
     print(f"  map_edges.json: {os.path.getsize(edges_path)/1024:.0f} KB ({len(edges):,} edges)")
 
@@ -558,12 +699,12 @@ def main():
     aggs = {
         'countries': country_aggs,
         'us_states': state_aggs,
-        'tier_counts': tier_counts,
+        'tier_counts': {t: tier_counts[t] for t in map_rows.ALL_TIERS},
         'sections': SECTIONS,
         'total_points': len(export_points),
         'total_edges': len(edges),
     }
-    with open(aggs_path, 'w') as f:
+    with open(aggs_path, 'w', encoding='utf-8') as f:
         json.dump(aggs, f, indent=2)
     print(f"  map_aggregates.json: {os.path.getsize(aggs_path)/1024:.0f} KB")
 
@@ -582,15 +723,20 @@ def main():
             'C_inferred': map_tier_counts.get('C', 0),
             'D_unverified_off_map': tier_counts.get('D', 0),
         },
-        # Whole-DB tier counts so consumers can show on-map vs off-map at once.
+        # Whole-directory tier counts so consumers can show on-map vs off-map
+        # at once. 'none' is rows with no recorded tier.
         'by_tier_full': {
             'A': tier_counts.get('A', 0),
             'B': tier_counts.get('B', 0),
             'C': tier_counts.get('C', 0),
             'D': tier_counts.get('D', 0),
+            'none': tier_counts.get('none', 0),
         },
-        'by_section': dict(sorted(section_counts.items(), key=lambda kv: -kv[1])),
-        'by_country': dict(sorted(country_counts_on_map.items(), key=lambda kv: -kv[1])),
+        # Active rows that have coordinates and are deliberately not drawn.
+        'off_map': off_map,
+        'coordinates': coordinate_sharing(export_points),
+        'by_section': dict(sorted(section_counts.items(), key=lambda kv: (-kv[1], kv[0]))),
+        'by_country': dict(sorted(country_counts_on_map.items(), key=lambda kv: (-kv[1], kv[0]))),
         'edges_total': len(edges),
         'edges_by_type': dict(edge_type_counts),
         'sections': SECTIONS,
@@ -603,8 +749,20 @@ def main():
         json.dump(stats, f, indent=2)
     print(f"  data/map/stats.json: {os.path.getsize(stats_path)/1024:.1f} KB")
 
-    # Edge schema stub. Phase 2 will replace this with a real schema and add
-    # the corresponding org schema.
+    # Ids of tiered rows that are not drawn because they have no location.
+    unplaced_path = os.path.join(MAP_DIR, 'unplaced.json')
+    with open(unplaced_path, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump({
+            'note': 'Organizations that have a recorded tier but no location precise enough to draw: '
+                    'their only coordinates are a country centroid. They are left off the map by '
+                    'data/build_map_v2.py and remain in the directory and search exports. Records with '
+                    'no recorded tier are counted in stats.json under off_map and are not listed here.',
+            'date': datetime.now(timezone.utc).strftime('%Y-%m-%d'),
+            **unplaced,
+        }, f, indent=1)
+    print(f"  data/map/unplaced.json: {sum(unplaced['counts'].values()):,} ids")
+
+    # Edge schema stub.
     schema_path = os.path.join(MAP_DIR, 'schema.edge.json')
     write_edge_schema(schema_path)
     print(f"  data/map/schema.edge.json: {os.path.getsize(schema_path)/1024:.1f} KB")
@@ -613,6 +771,8 @@ def main():
     print(f"  Candidates in DB:     {stats['orgs_total_db']:>8,}")
     print(f"  In directory:         {stats['orgs_in_directory']:>8,}")
     print(f"  On the map:           {stats['orgs_on_map']:>8,}")
+    print(f"  Off the map, no tier: {off_map['no_recorded_tier']:>8,}")
+    print(f"  Off the map, country centroid only: {off_map['country_centroid_only']:>8,}")
     print(f"  Countries (any):      {stats['countries_with_at_least_one_org']:>8,}")
     print(f"  Countries (mapped):   {stats['countries_with_geocoded_org']:>8,}")
     print(f"  Edges:                {stats['edges_total']:>8,}")

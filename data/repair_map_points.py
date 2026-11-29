@@ -2,10 +2,17 @@
 repair_map_points.py: repair the published map points file in place, without
 the directory database.
 
-Why this exists: the script that last wrote data/map/orgs.geojson
-(stats.json names it as tools/rebuild_map_data.py) is not in this repository,
-and the directory database is not either. Two defects in the published file
-can still be repaired from data that is in the repository:
+Why this exists: when this was written, the script that last wrote
+data/map/orgs.geojson (stats.json named it as tools/rebuild_map_data.py) was
+not in this repository, and the directory database is not either. Two defects
+in the published file can still be repaired from data that is in the
+repository.
+
+Since then data/build_map_v2.py writes the file from the database, where the
+same two repairs have been applied (data/restore_tiers_from_export.py and
+data/place_centroid_rows.py), and it also writes data/map/unplaced.json.
+This script stays as the CI check (--check) and for repairing a published
+file when no database is at hand:
 
   1. Tier field. Features whose `t` is not A/B/C/D (activity codes copied into
      the tier column) get the tier they carried in a reference export made

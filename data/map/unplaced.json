@@ -1,22 +1,18 @@
 {
- "note": "Organizations taken off the map by data/repair_map_points.py. They remain in the directory and search exports.",
+ "note": "Organizations that have a recorded tier but no location precise enough to draw: their only coordinates are a country centroid. They are left off the map by data/build_map_v2.py and remain in the directory and search exports. Records with no recorded tier are counted in stats.json under off_map and are not listed here.",
  "date": "2026-11-29",
  "counts": {
-  "no_usable_locality": 11388,
-  "tier_not_in_reference": 1
+  "no_usable_locality": 11367
  },
  "by_source": {
   "no_usable_locality": {
-   "Field research + Wikidata": 11264,
+   "Field research + Wikidata": 11259,
    "uk_charity_commission": 96,
-   "wikidata_land_trusts": 10,
-   "wikidata_unions": 8,
-   "grounded_solutions": 4,
-   "construction_coops": 4,
-   "habitat_affiliates": 2
-  },
-  "tier_not_in_reference": {
-   "country-broad-scraper:wikipedia-fr": 1
+   "wikidata_unions": 5,
+   "wikidata_land_trusts": 4,
+   "construction_coops": 1,
+   "grounded_solutions": 1,
+   "habitat_affiliates": 1
   }
  },
  "ids": {
@@ -118,33 +114,17 @@
    "org_760284",
    "org_761275",
    "org_763577",
-   "org_763779",
-   "org_763784",
-   "org_763807",
    "org_763815",
    "org_763843",
    "org_763873",
    "org_763878",
-   "org_764340",
-   "org_764351",
-   "org_764352",
-   "org_764353",
    "org_764553",
-   "org_764559",
    "org_764569",
    "org_764598",
-   "org_764600",
    "org_764621",
-   "org_764665",
-   "org_764666",
-   "org_764668",
    "org_764669",
    "org_764695",
-   "org_764719",
    "org_764796",
-   "org_764798",
-   "org_764799",
-   "org_764802",
    "rec_000357d2fe00fd0f",
    "rec_0011ff2ed7bfff4e",
    "rec_00126babda77fc42",
@@ -890,7 +870,6 @@
    "rec_10d5ce0929c0ac1c",
    "rec_10d8a06203f3e668",
    "rec_10d96cfe974e44db",
-   "rec_10d98c6e936b890b",
    "rec_10df19fd0e3af840",
    "rec_10df1c2a288a340a",
    "rec_10e57a5dba465e09",
@@ -4390,7 +4369,6 @@
    "rec_606fecb72cc9388d",
    "rec_607284660484f607",
    "rec_6072c3f44d0e0bf1",
-   "rec_607ce0b6cc7e7fa2",
    "rec_6086b87e5f02be0b",
    "rec_60900ed582f676e5",
    "rec_60959ef740b5e3bc",
@@ -6280,7 +6258,6 @@
    "rec_8abfe14067f378f4",
    "rec_8ac6cfb56d1a5e62",
    "rec_8ad321d818cd8136",
-   "rec_8ad6ab34e6e129b2",
    "rec_8ad90344f1a097c6",
    "rec_8ada10a61a92d7ea",
    "rec_8ade20b2b54376f4",
@@ -8180,7 +8157,6 @@
    "rec_b6e8e51be686e300",
    "rec_b6edc081aae5a792",
    "rec_b6f22fc3900fed96",
-   "rec_b6f4dd7f87fd5008",
    "rec_b6f9b6fa89651bc5",
    "rec_b701301b442b9117",
    "rec_b7025c25e4f4dc32",
@@ -8732,7 +8708,6 @@
    "rec_c29eb9da83235370",
    "rec_c2a8f8799274c577",
    "rec_c2aee3fc7b66dbef",
-   "rec_c2b4467fa4e6271d",
    "rec_c2b754788e8fcfd8",
    "rec_c2b9b5f96aee7022",
    "rec_c2c2d9c5f5b47127",
@@ -11409,9 +11384,6 @@
    "rec_ffe2fb0b7ff416e6",
    "rec_ffed236f34f8afa0",
    "rec_fff3970c50b593bb"
-  ],
-  "tier_not_in_reference": [
-   "broad-wp-fr-d9aeb6a536827828"
   ]
  }
 }

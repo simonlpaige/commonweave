@@ -225,7 +225,7 @@ def audit(repo, as_of):
                "country_code": prop.get("cc"), "source": prop.get("src"), "framework_area": prop.get("f"),
                "website": prop.get("w"), "description": prop.get("d"), "lat": lat, "lon": lon, "tier": prop.get("t"),
                "evidence_url": prop.get("evidence_url", prop.get("source_url")),
-               "last_verified_at": prop.get("last_verified_at"), "location_precision": prop.get("location_precision")}
+               "last_verified_at": prop.get("last_verified_at"), "location_precision": prop.get("location_precision", prop.get("pr"))}
         points.append(row)
         if coordinate_state(lat, lon) == "present":
             positions[(round(float(lat), 4), round(float(lon), 4))].append(row)

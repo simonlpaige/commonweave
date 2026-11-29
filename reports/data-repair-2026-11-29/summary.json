@@ -1,0 +1,264 @@
+{
+  "date": "2026-11-29",
+  "tasks": [
+    "cw-ingest-murmurations-run-001",
+    "cw-map-tier-field-repair-001",
+    "cw-map-gb-centroid-pile-001"
+  ],
+  "database": {
+    "what": "commonweave_directory.db, the working database (not in git)",
+    "origin": "rebuilt from public exports on 2026-05-04T12:20:31Z (recovery_meta)",
+    "rows_before": 179555,
+    "rows_after": 186408,
+    "backup_taken_before_any_write": "commonweave_directory.db.backup-2026-11-29",
+    "backup_taken_before_the_second_tier_run": "commonweave_directory.db.backup-2026-11-29-before-tier-alignment",
+    "backup_rows": 179555,
+    "backup_sha256": "e61688b112457cb02e9427dd2a7fbe78ee7be0a00090dee24c344a5f5ffbb406",
+    "integrity_check_after": "ok",
+    "status_after": {
+      "active": 183957,
+      "candidate": 1471,
+      "merged": 914,
+      "quarantine": 66
+    }
+  },
+  "steps_in_order": [
+    "data/migrations/005_recovered_schema_columns.py",
+    "data/restore_tiers_from_export.py",
+    "data/ingest_murmurations.py",
+    "data/place_centroid_rows.py --country GB",
+    "data/dedup_merge.py --source murmurations --website-evidence",
+    "data/restore_tiers_from_export.py again, with the rule PR #59 uses",
+    "data/build_map_v2.py, build_edges.py, build_hexbins.py, build_regions.py, build_city_centroids.py, build_circuits.py"
+  ],
+  "murmurations_ingest": {
+    "index": "https://index.murmurations.network/v2/nodes?schema=organizations_schema-v1.0.0",
+    "pages_fetched": "2026-11-27 (cached pages; not refreshed for this run)",
+    "nodes_in_index": 7242,
+    "inserted": 6853,
+    "updated": 0,
+    "with_coordinates": 6704,
+    "with_website": 6848,
+    "without_country_code_left_blank": 1012,
+    "profiles_not_ingested_because_another_profile_has_the_same_source_id": 287,
+    "tier_assigned": "none; rows are off the map until a tier is recorded",
+    "active_after_merging": 5939,
+    "active_with_coordinates_and_no_tier": 5824
+  },
+  "dedup": {
+    "source_scope": "murmurations",
+    "website_evidence": true,
+    "countries_scanned": 133,
+    "non_merged_rows_before": 186408,
+    "non_merged_rows_after": 185494,
+    "auto_merge_groups": 805,
+    "rows_merged": 914,
+    "groups_left_for_review": 480,
+    "source_rows_without_country_not_grouped": 1012,
+    "groups_considered": 928,
+    "rows_in_groups_considered": 2337,
+    "source_rows_in_groups": 1122,
+    "merged_by_website": 102,
+    "merged_by_location": 812,
+    "rows_left_for_review": 966,
+    "source_rows_left_for_review": 43,
+    "merges_that_gave_the_surviving_row_coordinates": 125,
+    "rows_without_id_skipped": 470,
+    "merged_rows_by_evidence": {
+      "same_web_address_one_row_without_location": 102,
+      "coordinates_within_5_km": 756,
+      "same_city": 41,
+      "same_state_no_city_on_either_row": 15
+    },
+    "merged_rows_by_destination": {
+      "into_a_row_already_in_the_directory": 736,
+      "into_another_murmurations_row": 178
+    },
+    "merged_rows_by_source": {
+      "murmurations": 914
+    },
+    "rows_without_id_merged": 0,
+    "surviving_rows_with_a_tier_that_gained_coordinates": 18,
+    "merge_list": "merges.json"
+  },
+  "tier_restore": {
+    "export": "data/map/orgs.geojson at commit a33bb86",
+    "export_features": 29566,
+    "rule": "coordinates + name + source; every export feature with the key carries the same tier",
+    "rows_with_activity_code_in_tier": 9970,
+    "restored": 9842,
+    "restored_by_tier": {
+      "B": 135,
+      "C": 9707
+    },
+    "restored_by_match": {
+      "one_export_feature_one_database_row": 8879,
+      "shared_key_more_database_rows_than_export_features": 689,
+      "shared_key_same_or_fewer_database_rows": 274
+    },
+    "left_without_tier": 128,
+    "left_without_tier_reasons": {
+      "no coordinates to match on": 128
+    },
+    "note": "Two runs. The first restored only one-feature-one-row matches. The second, after PR #59 was merged, applied the rule that PR uses on the published file, so the database and the map agree."
+  },
+  "gb_centroid": {
+    "country": "GB",
+    "centroid": {
+      "lat": 55.38,
+      "lon": -3.44
+    },
+    "rows_on_centroid": 11399,
+    "placed_at_city_centroid": 27,
+    "placed_by_city": {
+      "Aberystwyth": 1,
+      "Belfast": 1,
+      "Birmingham": 2,
+      "Brighton": 1,
+      "Bristol": 1,
+      "Edinburgh": 4,
+      "Glasgow": 1,
+      "Leeds": 4,
+      "Liverpool": 1,
+      "London": 9,
+      "Manchester": 1,
+      "Sheffield": 1
+    },
+    "left_off_map_country_precision": 11372,
+    "left_off_map_with_a_city_value_the_database_cannot_place": {
+      "Beeston": 1,
+      "Burlington House": 1,
+      "Cambuslang": 1,
+      "Chicago": 1,
+      "Dreadnought Building": 1,
+      "Elland": 1,
+      "Granton": 1,
+      "Plaistow": 1,
+      "Portobello": 1,
+      "Slough": 1,
+      "South West England": 1,
+      "University of Hertfordshire": 1
+    },
+    "left_off_map_with_no_city": 11360,
+    "min_supporting_rows_for_a_city_centroid": 3,
+    "rows_still_marked_country_precision_after_merges": 11368,
+    "note": "Four rows left on the centroid later took real coordinates from a merged Murmurations profile."
+  },
+  "map": {
+    "before": {
+      "commit": "4b483ef, the state the September audit described",
+      "points_in_file": 29423,
+      "points_with_a_tier_of_A_to_D": 19580,
+      "points_with_another_value_in_the_tier_field": 9843,
+      "by_tier": {
+        "B": 15042,
+        "C": 4538
+      },
+      "points_sharing_a_coordinate": 21716,
+      "points_on_a_coordinate_shared_by_10_or_more": 16175,
+      "coordinates_with_more_than_50_points": 15,
+      "largest_group": {
+        "lat": 55.38,
+        "lon": -3.44,
+        "points": 11399
+      },
+      "points_with_a_recorded_location_precision": 0,
+      "points_in_GB": 13316,
+      "edges": 20474,
+      "edges_by_type": {
+        "same_section_proximity": 11918,
+        "cross_section_complementarity": 8259,
+        "federation_membership": 260,
+        "verified_relationship": 37
+      },
+      "edges_with_an_endpoint_missing_from_the_points": 16397
+    },
+    "master_after_pr_59": {
+      "commit": "3bc19a5, the published file repaired in place by data/repair_map_points.py",
+      "points_in_file": 18034,
+      "points_with_a_tier_of_A_to_D": 18034,
+      "points_with_another_value_in_the_tier_field": 0,
+      "by_tier": {
+        "B": 3879,
+        "C": 14155
+      },
+      "points_sharing_a_coordinate": 10327,
+      "points_on_a_coordinate_shared_by_10_or_more": 4786,
+      "coordinates_with_more_than_50_points": 14,
+      "largest_group": {
+        "lat": 35.3337,
+        "lon": -97.4922,
+        "points": 263
+      },
+      "points_with_a_recorded_location_precision": 11,
+      "points_in_GB": 1928,
+      "edges": 20474,
+      "edges_by_type": {
+        "same_section_proximity": 11918,
+        "cross_section_complementarity": 8259,
+        "federation_membership": 260,
+        "verified_relationship": 37
+      },
+      "edges_with_an_endpoint_missing_from_the_points": 16397
+    },
+    "after": {
+      "points_in_file": 18050,
+      "points_with_a_tier_of_A_to_D": 18050,
+      "points_with_another_value_in_the_tier_field": 0,
+      "by_tier": {
+        "B": 3899,
+        "C": 14151
+      },
+      "points_sharing_a_coordinate": 10337,
+      "points_on_a_coordinate_shared_by_10_or_more": 4776,
+      "coordinates_with_more_than_50_points": 14,
+      "largest_group": {
+        "lat": 35.3337,
+        "lon": -97.4922,
+        "points": 263
+      },
+      "points_with_a_recorded_location_precision": 27,
+      "points_in_GB": 1953,
+      "edges": 21673,
+      "edges_by_type": {
+        "same_section_proximity": 14030,
+        "cross_section_complementarity": 7631,
+        "verified_relationship": 12
+      },
+      "edges_with_an_endpoint_missing_from_the_points": 0
+    },
+    "change_from_the_audit_state": {
+      "points_dropped": {
+        "gb_rows_with_only_the_country_centroid": 11368,
+        "quarantined_rows_the_old_export_still_published": 18,
+        "tier_value_candidate": 1,
+        "total": 11387
+      },
+      "points_added": {
+        "rows_already_tiered_that_had_no_coordinates_and_took_them_from_a_merged_profile": 14
+      },
+      "points_kept": {
+        "total": 18036,
+        "tier_restored_from_the_a33bb86_export": 9842,
+        "moved_from_the_gb_centroid_to_a_city_centroid": 27,
+        "moved_from_the_gb_centroid_to_a_merged_profile_coordinates": 4
+      },
+      "check": "29423 - 11387 + 14 = 18050"
+    },
+    "change_from_master_after_pr_59": {
+      "points_dropped": {
+        "quarantined_rows": 18
+      },
+      "points_added": {
+        "gb_rows_placed_at_a_city_centroid_the_database_can_derive": 16,
+        "rows_with_coordinates_from_a_merged_murmurations_profile": 18
+      },
+      "points_kept": {
+        "total": 18016,
+        "tier_differences": 0,
+        "gb_rows_pr_59_placed_now_at_the_database_city_median": 11
+      },
+      "check": "18034 - 18 + 34 = 18050"
+    }
+  }
+}

@@ -232,66 +232,24 @@
     },
     {
       "id": "cw-map-gb-unplaced-locality-001",
-      "title": "Find a locality for the 11,388 UK organizations taken off the map",
+      "title": "Find a locality for the 11,367 UK organizations left off the map",
       "type": "data",
       "agent_ready": true,
       "difficulty": "hard",
-      "goal": "On 2026-11-29, data/repair_map_points.py took 11,388 GB rows off the map because they sat on the country centroid (-3.44, 55.38) with no usable locality (ids in data/map/unplaced.json; 11,264 come from 'Field research + Wikidata', 96 from 'uk_charity_commission'). The database has no town, postcode or charity number for them. Match them to a public register (Charity Commission for England and Wales, OSCR, CCNI) or to Wikidata coordinates, and put back only the rows with a confident match.",
+      "goal": "11,367 GB rows have a recorded tier but are not on the map, because their only coordinates were the country centroid (-3.44, 55.38). Their ids are in data/map/unplaced.json, which data/build_map_v2.py writes; in the database they carry location_precision='country' (11,259 come from 'Field research + Wikidata', 96 from 'uk_charity_commission'). The database has a name, usually a description and a website for them, and no town, postcode or charity number. In the last export from the original database (commit a33bb86) 11,360 of the points on that coordinate had the source uk_charity_commission. Match them to a public register (Charity Commission for England and Wales, OSCR, CCNI) or to Wikidata coordinates, and put back only the rows with a confident match.",
       "files": [
         "data/map/unplaced.json",
+        "data/place_centroid_rows.py",
+        "data/build_map_v2.py",
         "data/repair_map_points.py",
-        "data/search/GB.json",
-        "data/phase1_geocode.py"
+        "data/search/GB.json"
       ],
       "acceptance_criteria": [
         "A row is placed only on an exact, unique match (registered number, Wikidata id, or normalized name that is unique in the register); near matches are listed for review, not placed",
-        "Each placed point records a precision value (postcode_district, city) in the `pr` property and the register it came from",
+        "Each placed row records its precision (postcode_district, city) in the database column location_precision, which the exporter writes as the `pr` property, and the register it came from",
         "python data/repair_map_points.py --check still passes",
-        "The PR reports how many rows were placed, how many remain unplaced, and the false-match rate on a hand-checked sample of at least 50"
-      ]
-    },
-    {
-      "id": "cw-map-exporter-missing-001",
-      "title": "Put the map exporter in the repository and make it write valid tiers",
-      "type": "map",
-      "agent_ready": true,
-      "difficulty": "medium",
-      "goal": "data/map/stats.json names tools/rebuild_map_data.py as the script that writes data/map/orgs.geojson, but that file is not in the repository, and data/build_map_v2.py writes a different format and expects columns (quality_tier, review_status, scored_pass) that the recovered database lacks. The database's own tier column holds activity codes for about 9,843 rows; data/repair_map_points.py repaired the published file from the a33bb86 export, but the next export from the database will reintroduce the defect.",
-      "files": [
-        "data/build_map_v2.py",
-        "data/repair_map_points.py",
-        "data/map/orgs.geojson",
-        "MAP-BUILD-GUIDE.md"
-      ],
-      "acceptance_criteria": [
-        "The script that writes data/map/orgs.geojson is committed and has no hardcoded machine paths",
-        "The restored tiers are written into the database tier column with their provenance, so the exporter reads them and never infers a tier from an activity code",
-        "Rows on a country centroid with no locality are left off the map by the exporter itself",
-        "python data/repair_map_points.py --check passes on the exporter's output with nothing left to repair",
-        "Requires the canonical database; state which snapshot was used"
-      ]
-    },
-    {
-      "id": "cw-ingest-murmurations-run-001",
-      "title": "Run the Murmurations ingest against the canonical database and dedupe",
-      "type": "data",
-      "agent_ready": true,
-      "difficulty": "medium",
-      "goal": "data/ingest_murmurations.py dry-ran on 2026-11-26 at 6,853 usable rows (6,704 with coordinates, 6,848 with a website, 133 countries). 477 share a normalized name and country with a row in the April release. Run it against the canonical database, then resolve those overlaps with data/dedup_merge.py before any export.",
-      "files": [
-        "data/ingest_murmurations.py",
-        "data/dedup_merge.py",
-        "DATA.md"
-      ],
-      "acceptance_criteria": [
-        "Ingest is run with COMMONWEAVE_DB set explicitly and the row counts are recorded",
-        "Name+country overlaps are reviewed; merged rows keep both source identities",
-        "1,012 rows without a country code are either resolved from coordinates or left blank, not guessed",
-        "DATA.md source table is updated with the real inserted count"
-      ],
-      "blockers": [
-        "Found 2026-11-27: the only surviving database is a 2026-05-04 rebuild from public exports (see its recovery_meta table). Its organizations table lacks source_id, alignment_score, date_added, tags and merged_into, id is free text, and 470 rows have no id. The ingest fails with 'no such column: source_id' and data/dedup_merge.py assumes integer ids.",
-        "Add a committed, idempotent migration for the missing columns before running; exclude rows with no id from merging rather than inventing ids."
+        "The PR reports how many rows were placed, how many remain unplaced, and the false-match rate on a hand-checked sample of at least 50",
+        "Run against a backed-up copy of the canonical database; state which snapshot was used"
       ]
     },
     {
@@ -458,6 +416,120 @@
         "The first point of confusion is recorded in their words",
         "One change is proposed, and the largest obstacle is fixed or filed",
         "No outreach is sent by an automated agent"
+      ]
+    },
+    {
+      "id": "cw-map-murmurations-tier-review-001",
+      "title": "Decide how Murmurations rows earn a map tier",
+      "type": "data",
+      "agent_ready": true,
+      "difficulty": "medium",
+      "goal": "The 2026-11-29 ingest added 6,853 Murmurations rows (5,939 active after merging). 5,824 active rows have publisher-supplied coordinates and no recorded tier, so the map build leaves them off. A profile in an opt-in index is not a review. Propose the rule or review step that gives such a row a tier, and apply it to a sample first.",
+      "files": [
+        "data/ingest_murmurations.py",
+        "data/build_map_v2.py",
+        "data/CONTRIBUTING-DATA.md"
+      ],
+      "acceptance_criteria": [
+        "The rule is written down and says what evidence a tier rests on; an index listing alone is not enough for Tier B",
+        "At least 50 rows across five upstream publishers are checked by hand against their own pages before the rule is applied in bulk",
+        "Placeholder coordinates are excluded (5 rows sit on the geographic centre of the United States, 37.09024, -95.712891)",
+        "Demo, test and spam profiles are removed or quarantined, with counts",
+        "Before and after map point counts are reported"
+      ]
+    },
+    {
+      "id": "cw-ingest-murmurations-source-id-001",
+      "title": "Stop the Murmurations ingest dropping profiles that share a file name",
+      "type": "code",
+      "agent_ready": true,
+      "difficulty": "medium",
+      "goal": "data/ingest_murmurations.py uses the last segment of the profile URL as source_id. 287 distinct profiles are therefore skipped on every run because another profile has the same last segment: about 240 French and Belgian local exchange groups published as <site>/murmurations.json, 26 Hylo groups, and a few numeric ids shared between two publishers. The script now counts these and refuses to rename an existing row, but still does not ingest them.",
+      "files": [
+        "data/ingest_murmurations.py",
+        "tests/test_map_repair.py"
+      ],
+      "acceptance_criteria": [
+        "source identity is unique per profile (for example host plus path) without changing the id of rows already ingested",
+        "The 287 newly reachable profiles are screened before insert: the set includes demo sites, default-named instances ('SEL' Ann') and spam",
+        "Language variants of one Transition Network group (/es/, /fr/ paths) do not become separate rows",
+        "Dry-run count before and after is reported"
+      ]
+    },
+    {
+      "id": "cw-map-centroid-piles-remaining-001",
+      "title": "Resolve the remaining country and state centroid piles on the map",
+      "type": "data",
+      "agent_ready": true,
+      "difficulty": "medium",
+      "goal": "After the UK pile was removed, 14 coordinates in data/map/orgs.geojson still carry more than 50 points each. Two are country centroids from data/phase1_geocode.py (Switzerland 46.82, 8.23 with 258 points; Germany 51.17, 10.45 with 234) and two are US state centroids (Florida 27.8, -81.6 with 107; California 36.8, -119.4 with 70). The largest, 263 points at 35.3337, -97.4922 in Oklahoma City, is chapters of one organization geocoded to one city centroid. The rest are city or ZIP centroids in New York, Washington, Los Angeles, Chicago, Atlanta, Houston, Philadelphia and Seattle. data/place_centroid_rows.py handles one country at a time and can be run for CH and DE; state centroids need a 'region' precision. data/repair_map_points.py --check passes today only because the regenerated city_centroids.json lists these coordinates.",
+      "files": [
+        "data/place_centroid_rows.py",
+        "data/phase1_geocode.py",
+        "data/map_rows.py",
+        "data/repair_map_points.py"
+      ],
+      "acceptance_criteria": [
+        "Rows on a country centroid are marked location_precision='country' and left off the map, or placed where the database knows their city",
+        "Rows on a US state centroid are marked location_precision='region'; whether region-precision rows are drawn is decided and documented",
+        "City and ZIP centroid piles are marked location_precision='city' so the audit stops reporting their precision as unknown",
+        "Before and after counts of points sharing a coordinate are reported"
+      ]
+    },
+    {
+      "id": "cw-map-tier-shared-key-review-001",
+      "title": "Check the 689 restored tiers that rest on a shared key",
+      "type": "data",
+      "agent_ready": true,
+      "difficulty": "medium",
+      "goal": "9,842 rows had an activity code in the tier column and got their tier back from the a33bb86 map export, in the database (data/restore_tiers_from_export.py) and in the published file (data/repair_map_points.py), on the rule that every export feature with the same coordinates, name and source carries one tier. For 8,879 the match is one export feature and one database row. For 963 several rows share the key, mostly chapters of one US organization placed on one city centroid, and for 689 of those the database has more such rows than the export had features, so some of them may never have been on the map. Each row's tier_source says which case it is. 128 further rows have no coordinates and no tier.",
+      "files": [
+        "data/restore_tiers_from_export.py",
+        "data/repair_map_points.py",
+        "data/map/orgs.geojson"
+      ],
+      "acceptance_criteria": [
+        "A second recorded key (EIN, or city plus state) is used to tell the rows apart where one exists, with the count it resolves",
+        "No tier is assigned from an activity code",
+        "Rows shown to be extra copies are proposed for merging through data/dedup_merge.py, not deleted",
+        "The database and the published file still agree, and python data/repair_map_points.py --check passes"
+      ]
+    },
+    {
+      "id": "cw-map-federation-ids-001",
+      "title": "Re-point federation and relationship files at ids that exist",
+      "type": "data",
+      "agent_ready": true,
+      "difficulty": "easy",
+      "goal": "data/federations.yaml and data/relationships.csv name organizations by the integer ids of the original database. In the rebuilt database most rows have rec_ ids, so data/build_edges.py finds no hub for the International Cooperative Alliance (org_762096) or Habitat for Humanity International (org_4012), finds no ituc_affiliates rows, and skips 27 of 39 verified relationships. The 2026-11-29 edges file therefore has 12 verified_relationship edges and no federation_membership edges, where the earlier file listed 37 and 260.",
+      "files": [
+        "data/federations.yaml",
+        "data/relationships.csv",
+        "data/build_edges.py"
+      ],
+      "acceptance_criteria": [
+        "Each hub and endpoint is matched to a current id by name and country, one match only, with the source URL already in the file as evidence",
+        "Entries that cannot be matched to exactly one current row are listed, not guessed",
+        "Edge counts by type are reported before and after"
+      ]
+    },
+    {
+      "id": "cw-map-sensitive-coordinate-masking-001",
+      "title": "Add coordinate masking for sensitive groups to the map export",
+      "type": "code",
+      "agent_ready": true,
+      "difficulty": "hard",
+      "goal": "data/build_map_v2.py on master writes 4-decimal coordinates (about 11 m) for every exported row and passes risk_context through, but masks nothing; every row currently reads risk_context='normal'. An exporter with masking for high-risk contexts exists only on the branch preserve/old-checkout-master-2026-07-03 (commit 5184c41) and was never reviewed. Review that approach against THREAT-MODEL.md and port what holds up.",
+      "files": [
+        "data/build_map_v2.py",
+        "data/map_rows.py",
+        "THREAT-MODEL.md"
+      ],
+      "acceptance_criteria": [
+        "The rule for which rows are masked or withheld is written down and does not rely on a country list alone",
+        "Mutual aid, migrant support and survivor services get no more precision than their own public pages give",
+        "Withheld and coarsened counts are published in data/map/stats.json",
+        "Tests cover a masked row, a withheld row and an untouched row"
       ]
     }
   ]

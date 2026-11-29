@@ -7,28 +7,34 @@ up location strings against this file before falling back to country bounds.
 
 Output: data/map/city_centroids.json
 """
+import argparse
 import json
 import os
-import sqlite3
 import statistics
+import sys
 from collections import defaultdict
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import map_rows
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-DB_PATH = os.path.join(ROOT, 'data', 'commonweave_directory.db')
 OUT_PATH = os.path.join(ROOT, 'data', 'map', 'city_centroids.json')
 
 MIN_ORGS = 3
 
 
 def main():
-    db = sqlite3.connect(DB_PATH)
+    parser = argparse.ArgumentParser(description='Build data/map/city_centroids.json.')
+    parser.add_argument('--db', help="database to read (default: COMMONWEAVE_DB, then this clone's data directory)")
+    args = parser.parse_args()
+    db = map_rows.connect_readonly(map_rows.resolve_db_path(args.db))
     c = db.cursor()
-    c.execute("""
+    c.execute(f"""
         SELECT city, state_province, country_code, lat, lon
         FROM organizations
-        WHERE status='active' AND lat IS NOT NULL AND lon IS NOT NULL
-          AND quality_tier IN ('tier_a','tier_b','tier_c')
+        WHERE {map_rows.map_where(map_rows.table_columns(db))}
           AND city IS NOT NULL AND city != ''
+        ORDER BY id
     """)
     buckets = defaultdict(list)
     for city, state, cc, lat, lon in c.fetchall():
@@ -51,7 +57,7 @@ def main():
             'count': len(pts),
         })
 
-    centroids.sort(key=lambda r: -r['count'])
+    centroids.sort(key=lambda r: (-r['count'], r['country'], r['region'], r['city']))
 
     os.makedirs(os.path.dirname(OUT_PATH), exist_ok=True)
     with open(OUT_PATH, 'w', encoding='utf-8') as f:
