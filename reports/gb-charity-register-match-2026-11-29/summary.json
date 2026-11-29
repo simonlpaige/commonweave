@@ -1,0 +1,59 @@
+{
+  "country": "GB",
+  "register": {
+    "name": "Charity Commission for England and Wales, register of charities (publicextract.charity)",
+    "page": "https://register-of-charities.charitycommission.gov.uk/register/full-register-download",
+    "url": "https://ccewuksprdoneregsadata1.blob.core.windows.net/data/json/publicextract.charity.zip",
+    "licence": "Open Government Licence v3.0",
+    "date_of_extract": "2026-11-29",
+    "records": 399397,
+    "charities_on_the_register": 172049,
+    "file": "publicextract.charity.zip",
+    "file_sha256": "a86249a8a27d6ffd5ef11e006d616407f9c6a7f132d2beb0610c934471ac12ce"
+  },
+  "rows_considered": 11367,
+  "rows_skipped_because_not_active": 1,
+  "matched_exactly_one_registered_charity": 10892,
+  "placed": 10701,
+  "outcomes": {
+    "placed_at_postcode_district": 10521,
+    "placed_at_city_centroid": 180,
+    "matched_but_no_usable_location": 191,
+    "name_matches_several_registered_charities": 141,
+    "several_rows_match_one_charity": 10,
+    "charity_number_already_on_another_row": 0,
+    "name_matches_only_a_linked_charity": 89,
+    "name_matches_only_removed_charities": 164,
+    "no_match_in_the_register": 71
+  },
+  "left_off_the_map": 666,
+  "matched_through_a_name_cut_at_80_characters": 58,
+  "matched_but_not_placed_because": {
+    "district_not_in_the_great_britain_table": 2,
+    "no_postcode_published": 65,
+    "postcode_not_a_uk_shape": 124
+  },
+  "postcode_districts_used": 2045,
+  "largest_number_of_rows_in_one_postcode_district": 109,
+  "check_on_matched_rows": {
+    "description": 2583,
+    "description+website": 8099,
+    "neither": 34,
+    "nothing_to_compare": 61,
+    "website": 115
+  },
+  "check_explained": "For each matched row, whether its description is the start of the register entry's activities text and whether its website equals the registered one. Not used to match.",
+  "no_match_rows_that_mention_a_scottish_place": 1,
+  "no_match_rows_that_mention_a_northern_irish_place": 0,
+  "several_charities_rows_where_one_candidate_agrees_on_description_or_website": 51,
+  "no_match_by_source": {
+    "Field research + Wikidata": 61,
+    "construction_coops": 1,
+    "grounded_solutions": 1,
+    "wikidata_land_trusts": 4,
+    "wikidata_unions": 4
+  },
+  "dry_run": false,
+  "database": "commonweave_directory.db",
+  "postcode_district_table": "uk_postcode_districts.json"
+}

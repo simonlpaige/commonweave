@@ -1,0 +1,90 @@
+{
+  "what": "Facts about the 2026-11-29 run that data/match_charity_register.py does not write itself. summary.json, placed.csv and not_placed.csv in this folder are the script's own output.",
+  "database": {
+    "what": "commonweave_directory.db, the working database (not in git)",
+    "backup_taken_before_any_write": "commonweave_directory.db.backup-2026-11-29-1905-before-charity-register-match",
+    "backup_rows": 186408,
+    "backup_sha256": "c1b3053c1c3092303ed89b0c249c79669de4f1a84039dd082807b5803a47b5be",
+    "rows_after": 186408,
+    "rows_changed": 10892,
+    "rows_changed_outside_gb": 0,
+    "columns_added_by_migration_006": [
+      "registration_id",
+      "registration_type"
+    ],
+    "columns_changed": {
+      "lat": 10701,
+      "lon": 10701,
+      "location_precision": 10701,
+      "geo_source": 10701,
+      "city": 180,
+      "registration_id": 10892,
+      "registration_type": 10892,
+      "updated_at": 10892
+    },
+    "rehearsal": "Dry run, real run and a second run were rehearsed on a scratch copy first; the second run placed nothing more."
+  },
+  "sources": {
+    "register": {
+      "file": "publicextract.charity.zip",
+      "url": "https://ccewuksprdoneregsadata1.blob.core.windows.net/data/json/publicextract.charity.zip",
+      "page": "https://register-of-charities.charitycommission.gov.uk/register/full-register-download",
+      "date_of_extract": "2026-11-29",
+      "downloaded": "2026-11-29",
+      "sha256": "a86249a8a27d6ffd5ef11e006d616407f9c6a7f132d2beb0610c934471ac12ce",
+      "licence": "Open Government Licence v3.0"
+    },
+    "postcode_districts": {
+      "file": "codepo_gb.zip (Ordnance Survey Code-Point Open, CSV)",
+      "url": "https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect",
+      "version": "2026-11 (copyright date 2026-10-19)",
+      "md5": "4c0935d67129402dd0719e063676d9ae",
+      "sha256": "2b1718d5f63d4eabb44c61c7b801586908f0cc7cf820844affa97ed2ce4c439a",
+      "licence": "Open Government Licence v3.0",
+      "table_built_from_it": "data/sources/uk_postcode_districts.json"
+    }
+  },
+  "map": {
+    "points_before": 18050,
+    "points_after": 28751,
+    "gb_points_before": 1953,
+    "gb_points_after": 12654,
+    "left_off_for_want_of_a_location_before": 11367,
+    "left_off_for_want_of_a_location_after": 666,
+    "points_sharing_a_coordinate_before": 10337,
+    "points_sharing_a_coordinate_after": 20616,
+    "distinct_coordinates_before": 9761,
+    "distinct_coordinates_after": 11880,
+    "coordinates_with_more_than_50_points_before": 14,
+    "coordinates_with_more_than_50_points_after": 20,
+    "new_coordinates_with_more_than_50_points": {
+      "SE1 postcode district centroid": 109,
+      "E1 postcode district centroid": 70,
+      "London city centroid": 66,
+      "N1 postcode district centroid": 61,
+      "NW1 postcode district centroid": 53,
+      "BN1 postcode district centroid": 51
+    },
+    "coordinates_with_more_than_50_points_and_no_recorded_precision": {
+      "before": 14,
+      "after": 14,
+      "note": "None is in the UK and none was changed by this run: nine US city coordinates, two US state centroids, and the country centroids of Switzerland (258 points) and Germany (234). See task cw-map-centroid-piles-remaining-001."
+    }
+  },
+  "hand_check": {
+    "random_sample": {
+      "how": "50 rows drawn from placed.csv sorted by id, Python random.Random(20261129).sample; each row's name, description and website were read beside the register entry's name, activities text, website and town.",
+      "rows": 50,
+      "same_description_text_as_the_register": 49,
+      "no_description_but_an_80_character_name_matching_one_long_registered_name": 1,
+      "false_matches": 0
+    },
+    "placed_rows_where_neither_description_nor_website_agreed": {
+      "rows": 32,
+      "same_charity_by_subject_matter": 31,
+      "could_not_be_confirmed_from_text_alone": 1,
+      "unconfirmed": "rec_06fdaa060d0ba704, charity 1147472: the registered activities text has been rewritten; the name is held by one registered charity."
+    },
+    "limits": "Read by the agent that ran the match, from the register extract and the database only. No charity's website was opened and no pin was checked on the map page."
+  }
+}

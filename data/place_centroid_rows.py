@@ -50,9 +50,9 @@ def city_key(value):
     return ' '.join((value or '').split()).casefold()
 
 
-def city_centroids(db, country, centroid, columns):
-    """city -> (lat, lon, supporting rows), from rows with coordinates of their own."""
-    precision = "AND (location_precision IS NULL OR location_precision NOT IN ('country','city'))" \
+def city_points(db, country, centroid, columns):
+    """city -> [(lat, lon), ...] for rows with coordinates of their own."""
+    precision = "AND (location_precision IS NULL OR location_precision NOT IN ('country','city','postcode_district'))" \
         if 'location_precision' in columns else ''
     rows = db.execute(
         f"""SELECT city, lat, lon FROM organizations
@@ -64,9 +64,14 @@ def city_centroids(db, country, centroid, columns):
     buckets = defaultdict(list)
     for city, lat, lon in rows:
         buckets[city_key(city)].append((lat, lon))
+    return buckets
+
+
+def city_centroids(db, country, centroid, columns):
+    """city -> (lat, lon, supporting rows), from rows with coordinates of their own."""
     return {key: (round(statistics.median(p[0] for p in pts), 4),
                   round(statistics.median(p[1] for p in pts), 4), len(pts))
-            for key, pts in buckets.items() if len(pts) >= MIN_SUPPORT}
+            for key, pts in city_points(db, country, centroid, columns).items() if len(pts) >= MIN_SUPPORT}
 
 
 def place(db, country='GB', dry_run=False):

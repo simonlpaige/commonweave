@@ -1,0 +1,667 @@
+id,name,source,outcome,charity_number,not_placed_because,looks_scottish,looks_northern_irish,one_candidate_agrees
+rec_388b4cb9c904c4a9,ACTION FOR INGWAVUMA,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_b1d0ae371d55ccde,ENVIRONMENTAL JUSTICE FOUNDATION CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,1088128,postcode_not_a_uk_shape,,,
+rec_3ed83ac0e4409c85,THE KC FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1165579,no_postcode_published,,,
+rec_8b5757b85a0d7990,Wirral Arts and Culture Community Land Trust,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_b3ee8c09102144a2,FRIENDS OF INTI WARA YASSI,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_ab1dc15ad7606293,LINDENGATE,Field research + Wikidata,matched_but_no_usable_location,1153868,postcode_not_a_uk_shape,,,
+rec_5649ee81068ea255,SALIFU DAGARTI FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1131516,no_postcode_published,,,
+rec_1ac905b74dbe6258,THE SANDALS FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1158252,no_postcode_published,,,
+rec_c4a475eca2669a9e,WICKHAM COMMUNITY LAND TRUST,Field research + Wikidata,several_rows_match_one_charity,1134897,,,,
+rec_c51263731a9f5b45,CURLY'S LEGACY,Field research + Wikidata,matched_but_no_usable_location,1182633,postcode_not_a_uk_shape,,,
+rec_0aa18541b264aafd,Equinox Housing Co-operative,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_c243a089bbcdb85e,FAIR FROME,Field research + Wikidata,matched_but_no_usable_location,1156185,no_postcode_published,,,
+rec_edd1bf8b9f7a4db3,GIFT FOR AFRICA,Field research + Wikidata,matched_but_no_usable_location,1160654,postcode_not_a_uk_shape,,,
+rec_c2fc0324473fa370,Gung Ho Housing Co-operative,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_88cbc498e66df389,Nutclough Housing Co-operative,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_8583d88bec589493,Rockdove Rising Housing Co-operative,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_a57ad84f71f63b1a,Talamh Housing Co-operative,Field research + Wikidata,no_match_in_the_register,,,True,False,
+rec_6b743117673d4e97,Xanadu Housing Co-operative,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_9cb4a63a0ef48be3,Arcus Foundation,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_488a06ea06671c05,BORA SHABAA REFUGEE COMMUNITY ORGANISATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_63debbc29510b216,BRIDGEMERE AND DISTRICT WOMEN'S INSTITUTE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c59c1257b22cf20b,CAMPS FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1125858,postcode_not_a_uk_shape,,,
+rec_2c81f55f1395e268,CINDERFORD ARTSPACE,Field research + Wikidata,matched_but_no_usable_location,1053492,no_postcode_published,,,
+rec_729c98f4859d99ea,DERWENTSIDE TRUST,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_9d60a8e05f6b34d3,HARTLEPOOL UNITED COMMUNITY SPORTS FOUNDATION,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_58e3f424f35df46d,HOLY ISLAND OF LINDISFARNE COMMUNITY DEVELOPMENT TRUST,Field research + Wikidata,several_rows_match_one_charity,1128208,,,,
+rec_07b1896514a34576,METHODIST LOCAL PREACHERS MUTUAL AID ASSOCIATION,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_53aba78075e34f11,NDANIFOR GARDENS UK TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4b12b1a8f7374668,National Association of Co-operative Officials,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_b4e74788883a3cc1,National Union of Co-operative Insurance Society Employees,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_a09cb17e51558449,THE HUTTS FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1152430,no_postcode_published,,,
+rec_73bbf18b374a1516,THE TROUTSDALE CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,1165224,postcode_not_a_uk_shape,,,
+rec_60295b7ac48335b0,THE TRUSTED EXECUTIVE CHARITABLE FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4e177766fa938aab,TRANSITION HOMES COMMUNITY LAND TRUST,Field research + Wikidata,several_rows_match_one_charity,1161033,,,,
+rec_cf1f4fc5d1f0fa29,VANISHING WORLDS FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_8a0810389d2e54fd,AFRICAN REFUGEE COMMUNITY,Field research + Wikidata,matched_but_no_usable_location,1120861,postcode_not_a_uk_shape,,,
+rec_f9ff88fc3c4c21c7,ALAUDDIN SIDDIQUI TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_357e15be82e2bf6b,ANLABY COMMUNITIES TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_81beb12d3c00e672,Action Change (Formally GVI Trust),Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_edde41667c2ff03d,BIRMINGHAM CARE GROUP,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_4b772ae150e28b64,BUCKLAND NEWTON COMMUNITY PROPERTY TRUST,Field research + Wikidata,several_rows_match_one_charity,1153817,,,,
+rec_221d98fef815e385,CENTRAL COMMUNITY HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_79806dca9b8f8001,CENTRALLY MANAGED COMMUNITY HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_7f5fe1e48408364f,CHAPMAN CHARITABLE TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_d2d87a5a20dfa092,CHASE AFRICA (Community Health and Sustainable Environment),Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_0ef4d230158bdd44,COMMUNITY HEALTH CARE DIRECT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_6248f4cafe210cd3,COMMUNITY HEALTH FUND CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_8197d5edb44583c5,EAST COMMUNITY HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_58636338e3cf3e83,FAIR WAYS FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_99f057524ed872eb,FAMILY RESTORATION CENTRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_eaae7ff3b5e2cf15,HAMMERSMITH AND FULHAM COMMUNITY LAW CENTRE LIMITED,Field research + Wikidata,matched_but_no_usable_location,287462,no_postcode_published,,,
+rec_ca1c732edf1e1c0e,HEALTH ORIENTED PREVENTIVE EDUCATION UK CIO,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c6951aaef1e29727,HORN OF AFRICA FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1161800,postcode_not_a_uk_shape,,,
+rec_ae8635b9891185f0,KENT COMMUNITY HEALTH CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_465ee31e827be435,KENT COMMUNITY HEALTH CHARITABLE FUND AND OTHER RELATED CHARITIES,Field research + Wikidata,matched_but_no_usable_location,1139134,postcode_not_a_uk_shape,,,
+rec_6ffb0d36a3d1212f,"LAMBETH, SOUTHWARK AND LEWISHAM COMMUNITY HEALTH FUND",Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_5b3c769c2e21e4f1,LIVING LIGHTS CHRISTIAN OUTREACH,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ea1dbf72e252c96b,LYVENNET COMMUNITY TRUST,Field research + Wikidata,several_rows_match_one_charity,1139327,,,,
+rec_9b6bc80013713ed5,MCGINLEY FAMILY CHARITABLE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_af3d9452306fbb7e,MUMBLES COMMUNITY ASSOCIATION,Field research + Wikidata,matched_but_no_usable_location,1164553,postcode_not_a_uk_shape,,,
+rec_a02b3c48d583189a,NORTH EAST LONDON COMMUNITY HEALTH CARE CHARITY,Field research + Wikidata,matched_but_no_usable_location,1048931,postcode_not_a_uk_shape,,,
+rec_1962ee509bf483dd,OADBY AND WIGSTON MUSLIM ASSOCIATION,Field research + Wikidata,matched_but_no_usable_location,1108355,postcode_not_a_uk_shape,,,
+rec_83b7008a8b662d8b,PENSFORD FIELD ENVIROMENTAL TRUST LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c8aa01f16bf426f0,ROBERT AND FELICITY WALEY-COHEN CHARITABLE TRUST,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_56d3282df6c33826,SALTBURN IN BLOOM,Field research + Wikidata,matched_but_no_usable_location,1161127,no_postcode_published,,,
+rec_fb71980a370b417a,SHIPLEY MASJID ASSOCIATION,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_430e97187226415b,SHROPSHIRE COMMUNITY HEALTH NHS TRUST BISHOPS CASTLE PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_ed0e3a601fe9d6c3,SHROPSHIRE COMMUNITY HEALTH NHS TRUST BRIDGNORTH HOSPITAL STAFF WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_4a994a0c6e7a6012,SHROPSHIRE COMMUNITY HEALTH NHS TRUST BRIDGNORTH PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_d0c42711531d0a81,SHROPSHIRE COMMUNITY HEALTH NHS TRUST CHARITABLE FUND FOR PATIENT WELFARE,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_fd23da89ddd9affa,SHROPSHIRE COMMUNITY HEALTH NHS TRUST CHARITABLE FUND FOR STAFF WELFARE,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_a08e117ac6fae77d,SHROPSHIRE COMMUNITY HEALTH NHS TRUST CHILDRENS SERVICES PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_6dce3503a4cb28d9,SHROPSHIRE COMMUNITY HEALTH NHS TRUST EAST LOCALITY PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_68887005d22ec999,SHROPSHIRE COMMUNITY HEALTH NHS TRUST LUDLOW HOSPITAL PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_87209574e1d530cd,SHROPSHIRE COMMUNITY HEALTH NHS TRUST LUDLOW HOSPITAL STAFF WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_89dda46877232ca1,SHROPSHIRE COMMUNITY HEALTH NHS TRUST NORTH LOCALITY PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_93498c668d6127e9,SHROPSHIRE COMMUNITY HEALTH NHS TRUST SOUTH LOCALITY PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_4bc6b8d27e5ae81c,SHROPSHIRE COMMUNITY HEALTH NHS TRUST STONE HOUSE STAFF WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_ab0e67ae962320f2,SHROPSHIRE COMMUNITY HEALTH NHS TRUST WEST LOCALITY PATIENTS WELFARE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_0ad3978a6a4f084c,SIKH RESOURCE AND COMMUNITY DEVELOPMENT CENTRE,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_b9a199e1c7517273,SKILLS ACTIVE FORWARD,Field research + Wikidata,matched_but_no_usable_location,1124643,no_postcode_published,,,
+rec_873b7d8dda8069d7,STOCKPORT MUSLIM FOUNDATION LIMITED,Field research + Wikidata,matched_but_no_usable_location,1163915,postcode_not_a_uk_shape,,,
+rec_70c6dbca46d0bfbc,THE M M WYLLIE CHARITABLE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_0ddddf24c038bd38,THE MBILI CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,1173476,no_postcode_published,,,
+rec_33a7eb3d58cfdbf2,THE REGIONAL REFUGEE FORUM NORTH EAST,Field research + Wikidata,matched_but_no_usable_location,1109815,no_postcode_published,,,
+rec_d0f2405fc8ce3022,THE STEPHEN CLARK CHARITABLE SETTLEMENT 1965,Field research + Wikidata,matched_but_no_usable_location,266998,no_postcode_published,,,
+rec_14e3976702b09a29,The Central Lakes Medical Group Community Health Fund,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c09b5e523bbcb412,WEST COMMUNITY HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_f8924b5b8da6a451,WHITE ROCK ROSE LIMITED,Field research + Wikidata,matched_but_no_usable_location,1145186,district_not_in_the_great_britain_table,,,
+rec_5ceb9c32ddfeed30,YEOVIL RIVERS COMMUNITY TRUST,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_40bd05ace9067a8c,2GETHER NHS FOUNDATION TRUST COUNTYWIDE MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_87dce42ad65ade38,A WAY OUT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2116de0bb14aef0c,ADARA DEVELOPMENT (UK),Field research + Wikidata,matched_but_no_usable_location,1098152,no_postcode_published,,,
+rec_973e316543aafcde,AFRICAN EDUCATIONAL CULTURAL AND HEALTH ORGANISATION LIMITED,Field research + Wikidata,matched_but_no_usable_location,1111023,postcode_not_a_uk_shape,,,
+rec_ce706017e8d7cd8e,ANGEL SHED THEATRE COMPANY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_beb12ce01a101b54,ARUN COUNTRYSIDE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_cff40ad679da9046,African Rights Action,Field research + Wikidata,matched_but_no_usable_location,1178064,postcode_not_a_uk_shape,,,
+rec_12beb881f11a35bc,BOYS' AND GIRLS' CLUBS OF WALES,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_b9279c81df71d967,BRIDGE COMMUNITY WELLNESS GARDENS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_77830dc5c7349250,Buckland Newton Community Property Trust,Field research + Wikidata,several_rows_match_one_charity,1153817,,,,
+rec_dbae6d0f7eb3291b,CAMBRIDGE HOUSE AND TALBOT,Field research + Wikidata,matched_but_no_usable_location,265103,postcode_not_a_uk_shape,,,
+rec_0e052f777a44bf7c,CASTAWAY COMMUNITY DEVELOPMENT FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_71b2d73c7410a035,CENTAURUS HOUSING TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_6273430224c4245b,CHAFFORD GORGES LIMITED,Field research + Wikidata,matched_but_no_usable_location,1113511,postcode_not_a_uk_shape,,,
+rec_9608ffb2a2d2fe69,CHOMAK ALI FOUNDATION,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_555a5babce568063,CISV INTERNATIONAL PEACE FUND,Field research + Wikidata,matched_but_no_usable_location,1005161,no_postcode_published,,,
+rec_22c2ee462c653508,COMMUNITY INTEGRATION GROUP,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_ff8198949951399b,Community Voices Matter Limited,Field research + Wikidata,matched_but_no_usable_location,1159968,postcode_not_a_uk_shape,,,
+rec_d861881a8c880179,EVEXIA FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_5a02f4fe6292ec09,FRIENDS OF WARDEN ABBEY VINEYARD,Field research + Wikidata,matched_but_no_usable_location,1176602,no_postcode_published,,,
+rec_5f58fa61b8574dda,FYLDE FOOD BANK,Field research + Wikidata,matched_but_no_usable_location,1157247,no_postcode_published,,,
+rec_5c095b62ad0c5b99,GLOBAL EDUCATIONAL TRUST,Field research + Wikidata,matched_but_no_usable_location,1144969,postcode_not_a_uk_shape,,,
+rec_b2c676c7d992c5fe,Glenkerry House,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_c8a696e47c68f840,HYSON GREEN YOUTH CLUB,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_f18151fc58582456,Holy Island of Lindisfarne Community Development Trust,Field research + Wikidata,several_rows_match_one_charity,1128208,,,,
+rec_b04899a026bd7221,ILAYS,Field research + Wikidata,matched_but_no_usable_location,1118016,no_postcode_published,,,
+rec_a656855ebce9eabd,INTERNATIONAL YOUTH HOSTEL FEDERATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_d5787f163785466c,JOHN MILLS CHARITABLE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_0795e4a88c3d9991,KELLIE CHARITABLE FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1169684,postcode_not_a_uk_shape,,,
+rec_b5168837c96a5fb6,KINGDOM STOREHOUSE LTD,Field research + Wikidata,matched_but_no_usable_location,1153554,postcode_not_a_uk_shape,,,
+rec_097ab81e46b50fb7,KISES UK,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_f572da746e249796,LIVING WORDS ARTS,Field research + Wikidata,matched_but_no_usable_location,1157780,no_postcode_published,,,
+rec_9c9ce633f5ba12b9,LONGLEIGH FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1169016,postcode_not_a_uk_shape,,,
+rec_08e73409f17c0bd8,LOWER TEST VALLEY ARCHAEOLOGICAL STUDY GROUP,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_96ae73f60c48c154,Lyvennet Community Trust,Field research + Wikidata,several_rows_match_one_charity,1139327,,,,
+rec_877647c20bf312c9,MANCHESTER BANGLADESHI WOMEN'S PROJECT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_8a77485fef66cb72,MENTAL HEALTH RESEARCH FOUNDATION,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_79d9d48774cb99f0,MILLOM NETWORK CENTRE LIMITED,Field research + Wikidata,matched_but_no_usable_location,1117218,postcode_not_a_uk_shape,,,
+rec_21fce01f79490737,NETLEY CHRISTIAN FELLOWSHIP,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_eb6c21796c654c79,NEWCASTLE UNIVERSITY OF THE THIRD AGE (NEWCASTLE U3A),Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_0c20116d92f85878,PACE CHARITABLE TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_801acea5e2437f86,PETER TATCHELL FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1178107,postcode_not_a_uk_shape,,,
+rec_438201fb98cc32f5,PONTEFRACT FOOD BANK,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_0824930f1563a078,REFLECTION NETWORK LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4850644fe0729518,SOCIETY FOR HORTICULTURAL THERAPY,Field research + Wikidata,matched_but_no_usable_location,277570,postcode_not_a_uk_shape,,,
+rec_ca298049844581f3,SOROPTIMIST INTERNATIONAL OF RUGBY CHARITABLE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_b94a2a8c3f6f8030,TEIGN HOUSING,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_60bae6abaceec4c4,THE BANGLADESH CENTRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_4dc6bc1233fce71a,THE BRUNSWICK TOWN CHARITABLE TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_4071fbbad7afa9c2,THE BUTTERFLY TREE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_581ee497ed0b7cf3,THE COOPERS' COMPANY AND COBORN EDUCATIONAL FOUNDATION PRIZE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_8908fa59288031d4,THE FOUNDATION FOR RIBBLE VALLEY FAMILIES,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_20ca47960a6d8df3,THE GREAT DIXTER CHARITABLE TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_1a38a463e78a593d,THE HORTON ALMSHOUSES,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_dcc7f1ea0297ad5f,THE LITTLE ORCHARD CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,1169417,postcode_not_a_uk_shape,,,
+rec_b39d4dc76389caeb,THE MERCURY CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,1154128,no_postcode_published,,,
+rec_9059ed57f882334b,THE MIND AND SOUL FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_816c5417fc458689,THE MITTAL FOUNDATION,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_a0da5bfa86809d96,THE ORCHARD FOOD BANK,Field research + Wikidata,matched_but_no_usable_location,1172151,postcode_not_a_uk_shape,,,
+rec_7d97c0c07f58cbca,THE REDEEMED EVANGELICAL MISSION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_2d1a7d8338b421bb,THE RHONDDA NETBALL FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1170778,postcode_not_a_uk_shape,,,
+rec_e838d482bc71c2d9,THE SANELA DIANA JENKINS FOUNDATION FOR BOSNIA (IN MEMORY OF IRNIS CATIC),Field research + Wikidata,matched_but_no_usable_location,1097999,no_postcode_published,,,
+rec_bfefb003bcd1d968,THE SHERWOOD FOREST TRUST,Field research + Wikidata,matched_but_no_usable_location,1119614,postcode_not_a_uk_shape,,,
+rec_57c52dd114c4e4eb,THE STATHERN CHILDREN'S HOLIDAY FUND,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_81871292863425a8,THE STEVEN GERRARD FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_fcb14209314fa944,Transition Homes Community Land Trust,Field research + Wikidata,several_rows_match_one_charity,1161033,,,,
+rec_2f878b572e174f06,Wickham Community Land Trust,Field research + Wikidata,several_rows_match_one_charity,1134897,,,,
+rec_2eb2be1b4ca963bd,ADVOCACY SERVICES NORTH EAST WALES,Field research + Wikidata,matched_but_no_usable_location,1110143,postcode_not_a_uk_shape,,,
+rec_6febea2b5e91f738,ADVOCACY SUPPORT IN CYMRU LTD,Field research + Wikidata,matched_but_no_usable_location,1141999,postcode_not_a_uk_shape,,,
+rec_c947da6c9a6e9457,ARTHUR JAMES COOPER SCIENCE SCHOLARSHIP,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_6e328139110bec51,"BARNET, ENFIELD AND HARINGEY MENTAL HEALTH NHS TRUST CHARITY",Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_bbab4eb99ee66ff7,BILBY'S AND COOPER'S RELIEF IN NEED CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_690bf36d75092798,CARIBBEAN BIODIVERSITY FUND,Field research + Wikidata,matched_but_no_usable_location,1149889,no_postcode_published,,,
+rec_8b368caccb10274b,CHEETAH CONSERVATION FUND - UK,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_4d3186b9485dabf1,CHILDREN OF PROMISE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_6aa15ef51aa37665,CHILDREN TODAY CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,1137436,postcode_not_a_uk_shape,,,
+rec_c09193d3dbc25217,CHINESE IN WALES ASSOCIATION,Field research + Wikidata,matched_but_no_usable_location,1175444,postcode_not_a_uk_shape,,,
+rec_a43695f6011f4432,COMMUNITY DRUG AND ALCOHOL RECOVERY SERVICES,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_71f448704181d4cf,COMMUNITY MENTAL HEALTH GENERAL CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_4f4e37b991c1ad7d,COOPER PATTIN EXHIBITION FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_ab3836da24829b49,COOPER PATTINSON'S TRUST HOMES,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_18f0b11f2e97120d,COOPERS HILL WAR MEMORIAL,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_c43ff58c7a025fac,Council of Arab International Relations,Field research + Wikidata,matched_but_no_usable_location,1112430,no_postcode_published,,,
+rec_367689a1d44c008d,DAME MARY COOPER'S CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_28f6e964980f9a7d,DH FOUNDATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_0bd674313f683253,DULWICH INTERNATIONAL SCHOOLS FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1166897,no_postcode_published,,,
+rec_5a6763ae7bd2b3be,Diversity  Rights,Field research + Wikidata,matched_but_no_usable_location,1098916,postcode_not_a_uk_shape,,,
+rec_567f6ae7cb75591a,ELS FOR AUTISM (UK),Field research + Wikidata,matched_but_no_usable_location,1145274,postcode_not_a_uk_shape,,,
+rec_9ad23410c9bc9d1a,FAKENHAM COMMUNITY SUPPORT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_fa480a8ff2396da5,FIGHTBACK (SOCIETY FOR DISABLED REFUGEES AND ASYLUM SEEKERS),Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_7d54b82ab1290811,FINCHALE TRAINING COLLEGE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4258a70521fe58fa,FOSTER CARE ORGANISATION INTERNATIONAL LIMITED,Field research + Wikidata,matched_but_no_usable_location,1081324,postcode_not_a_uk_shape,,,
+rec_0c4f594559185497,FRANCES MILDRED COOPER,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_3816d498fcbc8290,FREEDOM NETWORK INTERNATIONAL,Field research + Wikidata,matched_but_no_usable_location,1122937,postcode_not_a_uk_shape,,,
+rec_3d48b6a125846376,FUEL ALLOTMENT,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_e6e1fb965fbf0bfc,GEORGE COOPER'S BEQUEST,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_1e43192031c13cb1,GLOBAL ASSOCIATION FOR PKU,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c7a7a2b7e9f65c1d,GRAPEVINE PROJECT,Field research + Wikidata,matched_but_no_usable_location,1099746,no_postcode_published,,,
+rec_81e212f12ab2f9db,GT YARMOUTH AND GORLESTON YOUNG CARERS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_eb62ce9d23c38229,HARROW ASSOCIATION OF SOMALI VOLUNTARY ORGANIZATIONS (HASVO),Field research + Wikidata,matched_but_no_usable_location,1129442,no_postcode_published,,,
+rec_c9da5d80158453e2,HENRY COOPER HENDERSON,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_a61e94551760bbae,HESTERS WAY NEIGHBOURHOOD PROJECT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_a1b3bed10ab1e863,HIAS+JCORE,Field research + Wikidata,matched_but_no_usable_location,1132666,no_postcode_published,,,
+rec_bebc3942a587fe86,HIGHER GROUND CHRISTIAN CENTRE(HOLY LAND),Field research + Wikidata,matched_but_no_usable_location,1149177,no_postcode_published,,,
+rec_45a3f48e6d5d8d05,HORNE AND COOPER (ELEEMOSYNARY),Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_eaee0b71afdb67ba,INDEPENDENT HOUSING UK LTD,Field research + Wikidata,matched_but_no_usable_location,1121825,no_postcode_published,,,
+rec_e6f134132a1dd5e4,INDO-BRITISH CULTURAL EXCHANGE LTD.,Field research + Wikidata,matched_but_no_usable_location,1092670,no_postcode_published,,,
+rec_1362c812be54df9e,JAMES COOPER,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_f6015ddb915c5d43,JAMES COOPER FOR ALMSHOUSES,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_6a2aaffd2719fd58,JAMES COOPER FOR POOR,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_5fab35ea0856d1c8,JOHN COOPER,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_225adf489447987c,JOHN WHITAKER COOPER,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_9613d58982235218,JUSTICE MEXICO NOW,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c4387fd3e2e67a39,LEE GREEN LIVES,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_62c67d50b3a15e35,LIGHT4LIFE,Field research + Wikidata,matched_but_no_usable_location,1123383,postcode_not_a_uk_shape,,,
+rec_71f601884b07058a,LILIAN COOPER MEMORIAL PRIZE,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_6c4174a2a7f085c5,LOADER COOPER SCHOLARSHIP FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_5d098416f35362bb,LOCAL WELCOME CIO,Field research + Wikidata,matched_but_no_usable_location,1180770,postcode_not_a_uk_shape,,,
+rec_1eab15212a165f80,MARIA ALICIA COOPER AND OTHERS,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_fee20a5a2c56d954,MAURICE S C COOPER SCHOLARSHIP,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_b52b6728597d5e08,MENTAL HEALTH ACTION GROUP REDDITCH (MHAGR),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_b08777d98e8cd0c7,MERSEYSIDE REFUGEE SUPPORT NETWORK,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_9e1d0b5c200ff286,MITSUBISHI CORPORATION FUND FOR EUROPE AND AFRICA,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2289847514a84b35,MORTON VILLAGE HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_2812a6b039e7a4b9,NEW ACROPOLIS CULTURAL ASSOCIATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_8d8bdfbfe04b486a,NUNEATON & BEDWORTH HEALTHY LIVING NETWORK,Field research + Wikidata,matched_but_no_usable_location,1149396,postcode_not_a_uk_shape,,,
+rec_18f1d80adcf60c65,OMER-COOPER FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_daab31d75e8318d4,OUR FATHER'S HEART,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ea4b0cbf9f33a55f,OUR VILLAGES CRAWCROOK AND GREENSIDE CIO,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_f24fa878419f5d5a,PENNY BEALE MEMORIAL FUND,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_6a28b0515b2aad9f,PENSYCHNANT FOUNDATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_71cdafd83acab30d,PIERS ROAD NEW COMMUNITIES CENTRE ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_670cf459b5427ca7,PROJECT AWARE (UK),Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_c5c25fe4e539430b,PUSHING CHANGE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ec4bd01abe0daaa5,QUEEN'S WALK COMMUNITY ASSOCIATION CIO,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_67cbd3c3b833b6d4,R W FOSH AWARDS IN CONNECTION WITH THE COOPERS' COMPANY AND COBORN SCHOOL,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_4afb7dee22af31ba,REACH COMMUNITY PROJECTS,Field research + Wikidata,matched_but_no_usable_location,1169108,postcode_not_a_uk_shape,,,
+rec_ae0cce60b58a1817,REFUGEE RESPONSE FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_feba1d35579c3f4e,REVEREND MELBOURNE KER COOPER,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_8e38b652bb86e1da,REVEREND ROBERT COOPER,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_d42072c32dee76d9,ROCKNATIONS YOUTH FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_72524a8148362796,SANGHA TRI-NATIONAL TRUST FUND LIMITED,Field research + Wikidata,matched_but_no_usable_location,1123276,no_postcode_published,,,
+rec_b02b709fadded7fa,SHEFFIELD YOUNG CARERS PROJECT,Field research + Wikidata,matched_but_no_usable_location,1140105,postcode_not_a_uk_shape,,,
+rec_d5c38f9d289f5f42,SHREWSBURY ROMAN CATHOLIC DIOCESAN TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_7ff3764b1a7326a6,SING FOR YOUR LIFE (SOUTH EAST) LTD,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c10ab481e1d02756,SOUNDWELL MUSIC THERAPY TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c7f068bb2916b4ac,SOUTH BRENT & DISTRICT CARING,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_385617b989c6b0e3,SOUTH STAFFORDSHIRE COMMUNITY & MENTAL HEALTH SERVICES CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_513f6f6a7f2a7ef7,SOUTH SUDANESE EAST BANK COMMUNITY ASSOCIATION,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_0fe2eb1928d140a6,STUDY GUATEMALA,Field research + Wikidata,matched_but_no_usable_location,1099834,no_postcode_published,,,
+rec_f0d0fd00a3b0f55a,TALBOT HOUSE CHILDREN’S CHARITY LIMITED,Field research + Wikidata,matched_but_no_usable_location,1076317,no_postcode_published,,,
+rec_b84ee3e61f14b701,THE ANITA AND PETER LAVERACK FAMILY TRUST,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_385d9edada0fcb34,THE BANISTER CHARITABLE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_e295febc6cd41664,THE BAY TRUST,Field research + Wikidata,matched_but_no_usable_location,1026765,postcode_not_a_uk_shape,,,
+rec_f208ca34e1ac9e7f,THE BOOTH CENTRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_3993bcf022bedee7,THE DIANE ABBOTT FOUNDATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ab13a6f908f76751,THE DROP IN AND SHARE CENTRE (DISC) NEWQUAY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_501fad85e61015cb,THE FOREST OF MARSTON VALE TRUST,Field research + Wikidata,matched_but_no_usable_location,1069229,postcode_not_a_uk_shape,,,
+rec_e111a39fa6159980,THE HAVEN PROJECT,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_106b0c489bad44c8,THE HERPETOLOGICAL CONSERVATION TRUST ENDOWMENT FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_682118aee63e37c8,THE HOPE FOUNDATION LIMITED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_ae271ae228301db1,THE LUNAR SOCIETY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_7edbe48ae01f904b,THE MANGA COMMUNITY DEVELOPMENT PROGRAMME,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_45a1b8584dc68bec,THE NOOR FOUNDATION UK,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_bf82ff0348ccca0b,THE OXFORD CONCERT PARTY LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_d85db6a72b05e11c,THE RIVER WEY TRUST,Field research + Wikidata,matched_but_no_usable_location,1177871,postcode_not_a_uk_shape,,,
+rec_34b3dc97038d38d1,THE SIR COOPER RAWSON FOUNDATION,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_1d04ca59c3770cdb,"THE SOCIAL, EMOTIONAL AND BEHAVIOURAL DIFFICULTIES ASSOCIATION (SEBDA)",Field research + Wikidata,matched_but_no_usable_location,258730,postcode_not_a_uk_shape,,,
+rec_12e0635011d807f0,THE TAYLOR COOPER AND SPENCER CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_012e151f24e9b7b4,THE UNIVERSITY OF NEWCASTLE UPON TYNE DEVELOPMENT TRUST - MAC COOPER APPEAL,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_aa7082524e484a0c,THE YORK FOUNDATION FOR CONSERVATION AND CRAFTSMANSHIP,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c7fd9f436498ed85,TRANSITIONS UK,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_f19ce9fe9f9503cc,The Live Room,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_03ebbe44b082c60a,URBAN DESIGN GROUP,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_b088f1bebd9c9352,VISIONS TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_aa4137cc910d0df9,WOMEN FOR REFUGEE WOMEN,Field research + Wikidata,matched_but_no_usable_location,1165320,no_postcode_published,,,
+rec_4cd613a2c94a5625,WOODSIDE CRAFTS,Field research + Wikidata,matched_but_no_usable_location,1169693,no_postcode_published,,,
+rec_cd8db5da5430e09f,Young People's Counselling Service,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_927e45220a217806,ADULT MENTAL HEALTH SERVICES CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_e52e7c092dad0e60,ADULT MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_915721364a17c676,ADULT TRAINING NETWORK LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_39047ffbb08a0690,AFRICAN YOUTH DEVELOPMENT ASSOCIATION,Field research + Wikidata,matched_but_no_usable_location,1123021,postcode_not_a_uk_shape,,,
+rec_8f5e9c37ea002a66,AGE UK TRAFFORD,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ad148b172ae7a1e6,AIRFIELDS OF BRITAIN CONSERVATION TRUST,Field research + Wikidata,matched_but_no_usable_location,1156877,postcode_not_a_uk_shape,,,
+rec_e79cde331a9eac77,AL-AYN SOCIAL CARE FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1163706,postcode_not_a_uk_shape,,,
+rec_5cf2dcaebd2b964e,ARCHIF MENYWOD CYMRU / WOMEN'S ARCHIVE OF WALES,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_3b23431e6a3ed1d3,AVERT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ab2f47322d8f8607,BARNSLEY BIODIVERSITY TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_02ea9af480b9f975,BERINSFIELD INFORMATION AND VOLUNTEER CENTRE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_324d0388910dee00,BIOSPHERE ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2ca643d534116cd7,BIRMINGHAM COMMUNITY HEALTHCARE NHS TRUST GENERAL CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_c4905a4a76361c4f,BIRMINGHAM COMMUNITY HOSTING NETWORK,Field research + Wikidata,matched_but_no_usable_location,1151763,postcode_not_a_uk_shape,,,
+rec_28c9492be9b2c1c3,BODMIN HOSPITAL MENTAL HEALTH FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_8615797c85634b1c,BOOKS FOR LIFE CHARITY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ec0d183490176ea9,BRUNO MEMORIAL TRUST,Field research + Wikidata,matched_but_no_usable_location,1155790,no_postcode_published,,,
+rec_643eed5d26a170eb,Burton Wheelchair Rugby,Field research + Wikidata,matched_but_no_usable_location,1143129,postcode_not_a_uk_shape,,,
+rec_a33fbff9d5866d5b,CALNE WORDFEST,Field research + Wikidata,matched_but_no_usable_location,1179429,no_postcode_published,,,
+rec_15da4f65a96ec53b,CENTRAL LONDON COMMUNITY HEALTHCARE NHS TRUST CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_066d0e22833329b3,CHAMPION BOWLAND,Field research + Wikidata,matched_but_no_usable_location,1177246,postcode_not_a_uk_shape,,,
+rec_ce9895bdc7d0a5a3,CHILD AND ADOLESCENT MENTAL HEALTH FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_b634afce56f31109,CHOICES AND RIGHTS DISABILITY COALITION,Field research + Wikidata,matched_but_no_usable_location,1106462,postcode_not_a_uk_shape,,,
+rec_c55e7c2439257f34,CHRESTOS MISSION,Field research + Wikidata,matched_but_no_usable_location,1095325,no_postcode_published,,,
+rec_67e06e913c815231,COMMUNITY TRANSPORT HELPLINE LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4f57dad4f3478bcf,CONWY AND DENBIGHSHIRE MENTAL HEALTH ADVOCACY SERVICE LTD,Field research + Wikidata,matched_but_no_usable_location,1128582,postcode_not_a_uk_shape,,,
+rec_0e5a8b76c85710cb,CORALI DANCE COMPANY,Field research + Wikidata,matched_but_no_usable_location,1067832,postcode_not_a_uk_shape,,,
+rec_0593fb5332e37d85,CYNLLUN ADFOCATIAETH IECHYD MEDDWL THE MENTAL HEALTH ADVOCACY SCHEME,Field research + Wikidata,matched_but_no_usable_location,1054623,postcode_not_a_uk_shape,,,
+rec_b4b0719bf61728d8,DADS UNLIMITED,Field research + Wikidata,matched_but_no_usable_location,1174832,postcode_not_a_uk_shape,,,
+rec_895d425171f6e23b,DENMAN CHARITABLE TRUST,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_083e2d2810995f36,DURRELL WILDLIFE CONSERVATION TRUST - UK,Field research + Wikidata,matched_but_no_usable_location,1121989,no_postcode_published,,,
+rec_22bf961d026613a0,"EAST CHESHIRE MENTAL HEALTH, LEARNING DISABILITIES AND ASSOCIATED SERVICES FUND",Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_588217c4add04b35,EAST MIDLANDS CENTRE FOR FORENSIC MENTAL HEALTH SERVICE CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_2194a9f15ea78956,EDEN PLACE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2d4f78f250db30ff,ELDERLY MENTAL HEALTH CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_3ec0e9f8465a4589,ELDERLY MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_d87a9a0c21ccacc5,EMBRACE CHILD VICTIMS OF CRIME,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_8e7d0e0b50b6c5ef,ETHIOPIAN WOMEN'S EMPOWERMENT GROUP,Field research + Wikidata,matched_but_no_usable_location,1120326,postcode_not_a_uk_shape,,,
+rec_b8705ab1eaaae4af,FAMILY CENTRE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_e6850a1aade51d6a,FREDERICKS FOUNDATION,Field research + Wikidata,matched_but_no_usable_location,1086562,postcode_not_a_uk_shape,,,
+rec_ea7c3b407c121344,FRIENDS OF MKOMBOZI,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_7e3dd6dec4c3c982,FRIENDS OF THE HOLY LAND,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_19ee42098fb8c040,GENISYS ARCT,Field research + Wikidata,matched_but_no_usable_location,1180872,postcode_not_a_uk_shape,,,
+rec_33a9be266eb173ad,GLOBAL CHALLENGE,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_4a8b94a57004559f,GOSPORT SOCIETY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_947113ab3b8537ed,GREATER RUSHMOOR NEPALI COMMUNITY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_ab8812ce7b1c50f6,GREENER BEXLEY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_45c2ad402cd18967,HEALTH ACTION,Field research + Wikidata,matched_but_no_usable_location,1101235,postcode_not_a_uk_shape,,,
+rec_aa4ab4d55e82c34e,HEDLEY HALL TRAINING,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ded1496dfeda3ecb,HELPING HAND FUND,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_b2342db540653fdc,HEREFORDSHIRE MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_599847922ac77bd2,HIGH FLIGHT,Field research + Wikidata,matched_but_no_usable_location,1076819,postcode_not_a_uk_shape,,,
+rec_f923679428861df4,HOUNSLOW AND RICHMOND COMMUNITY HEALTHCARE NHS TRUST CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_7f728a83ea9a5f4f,Herts Mind Network,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_67019c448cb8c8c4,IF...,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_7618020c17613891,ILKLEY AND DISTRICT GOOD NEIGHBOURS,Field research + Wikidata,matched_but_no_usable_location,1126267,no_postcode_published,,,
+rec_c4e1e9c5d1687750,INTERNATIONAL SOCIETY OF RADIOGRAPHERS AND RADIOLOGICAL TECHNOLOGISTS,Field research + Wikidata,matched_but_no_usable_location,276218,no_postcode_published,,,
+rec_ac577a8192329930,ISLAMIC WELFARE TRUST UK,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_6cb9456b7f08b0a2,ITHAAD COMMUNITY DEVELOPMENT TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4f23722f35a400b9,Imagine This,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_01d9b08a3e3674d4,JUST AROUND THE CORNER,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_46ffe62fed559575,KENSINGTON AND CHELSEA MENTAL HEALTH ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_499e84cc0dd7de6e,KENT KINDNESS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_33bd694385b3ef10,LETS READ,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_9979c81f7fa62939,LIFE EDUCATION WESSEX,Field research + Wikidata,matched_but_no_usable_location,1071094,postcode_not_a_uk_shape,,,
+rec_b57be5599e60bc18,LINCOLNSHIRE TRAVELLER INITIATIVE,Field research + Wikidata,matched_but_no_usable_location,1165767,postcode_not_a_uk_shape,,,
+rec_60c9063f2f72423b,LITTLE FINGERS PRE SCHOOL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_b35c78317a97036d,LUTON RIGHTS LIMITED,Field research + Wikidata,matched_but_no_usable_location,1146500,no_postcode_published,,,
+rec_cfb904dafd1738a9,MARLOW REFUGEE ACTION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_bd84f24a5ceaab43,MENTAL HEALTH CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_6134b3e3650d8d45,MENTAL HEALTH FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_60e7c3008e80972c,MENTAL HEALTH GENERAL CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_f1add651ceba131c,MENTAL HEALTH MUSEUM,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_57986f317cecba9d,MENTAL HEALTH RESEARCH FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_1cf3e27560639604,MENTAL HEALTH SERVICES,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_740d641137fae43c,MERCY MISSION WELFARE SOCIETY,Field research + Wikidata,matched_but_no_usable_location,1088750,no_postcode_published,,,
+rec_90d8125920b6fe70,MERSEYSIDE YEMENI COMMUNITY ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_94fd470c2cd62152,"MID CHESHIRE MENTAL HEALTH, LEARNING DISABILITIES AND ASSOCIATED SERVICES FUND",Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_b4f6e57597f52faa,MID DEVON MOBILITY,Field research + Wikidata,matched_but_no_usable_location,1099477,no_postcode_published,,,
+rec_887fbd9b120330e2,MILESTONES TRUST,Field research + Wikidata,matched_but_no_usable_location,294377,postcode_not_a_uk_shape,,,
+rec_d294e99b64ac9980,MIRUS - WALES,Field research + Wikidata,matched_but_no_usable_location,517149,postcode_not_a_uk_shape,,,
+rec_35bbda4ee8a02bf0,Melksham Area Community Transport,Field research + Wikidata,matched_but_no_usable_location,270300,no_postcode_published,,,
+rec_d0fac9f441170795,NAMIBIAN WILDLIFE CONSERVATION TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_9f0d4589bd4d09c7,NORTH GLOUCESTERSHIRE MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_438b2423f88cef38,ONE TO ONE PROJECT,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_1146a9c5b6dcf922,PARENTS AND CARERS OF SPECIAL CHILDREN (POSCH),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_caff22afcb9b878e,PENDLE COMMUNITY ENTERPRISE LIMITED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_54c701f099e05ef1,PEOPLE'S TRUST FOR ENDANGERED SPECIES,Field research + Wikidata,matched_but_no_usable_location,274206,postcode_not_a_uk_shape,,,
+rec_3555f789aa51610d,PHOENIX COMMUNITY TRANSPORT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4224f8e77493f262,PLANT HERITAGE,Field research + Wikidata,matched_but_no_usable_location,1004009,postcode_not_a_uk_shape,,,
+rec_a7419291a556e900,QUARRY BANK COMMUNITY ASSOCIATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_c5e9abe4ddf5850f,RAEDAN INSTITUTE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_db14896f791c1d5b,RAYS OF HOPE,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_b12df069b6340001,RECREATION GROUND,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_f84883f3afece3bf,REDSTART EDUCATE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_dda11db440462db2,"RENOVARE, BRITAIN AND IRELAND",Field research + Wikidata,matched_but_no_usable_location,1094169,district_not_in_the_great_britain_table,,,
+rec_fb71d521184ce6b6,RISSHO KOSEI-KAI OF THE UK,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_409061dcb00c357c,ROYAL OAK AND BAGULEY RESIDENTS ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2e195f2afba139e7,RUUNKI DEVELOPMENT INITIATIVES (RUUDI),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2174aa1b820417c0,Refugee Women Connect,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_cc72463cac0f7571,SHROPSHIRE HILLS AONB TRUST,Field research + Wikidata,matched_but_no_usable_location,1168432,postcode_not_a_uk_shape,,,
+rec_accec1ad81899848,SNOWDON TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_7648000f800fd957,SOUTH GLOUCESTERSHIRE MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_ff8a08f2dc58d4bf,ST EDWARD'S SCHOOL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_11aedc695e088a38,STANLEY YOUNG PEOPLES CLUB,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_b96f840a8a55127a,STEM Inclusion Foundation,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_fe8102e472b837de,SUFFOLK MENTAL HEALTH PARTNERSHIP NHS TRUST CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_710bf6bf797d23c4,SUSSEX PARTNERSHIP NHS TRUST GROVE HOUSE (ELDERLY MENTAL HEALTH) CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_c5520b6054021d28,SUSSEX PARTNERSHIP NHS TRUST MENTAL HEALTH CARE CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_c37d43275f83b4f4,South Warwickshire and Worcestershire Mind Ltd,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c7eedb7e4af434be,TAVISTOCK AND DISTRICT CONSERVATION PROJECT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_f591face27c1f274,TELFORD MIND,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_c2181d888bbfae6d,TERESA BALL INTERNATIONAL SOLIDARITY FUND,Field research + Wikidata,matched_but_no_usable_location,1080521,no_postcode_published,,,
+rec_60beb685d8407d2a,TETBURY RAIL LANDS REGENERATION TRUST LIMITED,Field research + Wikidata,matched_but_no_usable_location,1092160,no_postcode_published,,,
+rec_304b834972517693,THE ANGLO JEWISH ASSOCIATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_14ab8e46f703f7e4,THE BORDER CONSORTIUM,Field research + Wikidata,matched_but_no_usable_location,1109476,postcode_not_a_uk_shape,,,
+rec_d78cff9dc0756301,THE BRITISH HEDGEHOG PRESERVATION SOCIETY,Field research + Wikidata,matched_but_no_usable_location,1164542,postcode_not_a_uk_shape,,,
+rec_c3515c19269f1968,THE CAMBRIDGESHIRE MENTAL HEALTH AND PRIMARY CARE TRUSTS CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_4e6659ba1933bad3,THE CAT SURVIVAL TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_e18d53c7cc2d89ae,THE CHARLES WALLACE INDIA TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_b002c2a6839050ab,THE CHARLIE WALLER  TRUST,Field research + Wikidata,matched_but_no_usable_location,1109984,postcode_not_a_uk_shape,,,
+rec_f64c1c886e29cb49,THE CHRISTINA AITCHISON TRUST,Field research + Wikidata,matched_but_no_usable_location,1041578,no_postcode_published,,,
+rec_259530f994f66669,THE CYRENIANS LTD,Field research + Wikidata,matched_but_no_usable_location,500640,postcode_not_a_uk_shape,,,
+rec_a586a9251b41b9d7,THE DAVID PARR HOUSE,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_5abe9d181be50aea,THE DISABILITY RESOURCE CENTRE,Field research + Wikidata,matched_but_no_usable_location,1041712,postcode_not_a_uk_shape,,,
+rec_1fb329870e0f52f9,THE ELLIOTT CHARITY,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_38940a6d25c3d434,THE GLOUCESTERSHIRE GARDENS AND LANDSCAPE TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ad029ce604fa3e39,THE IAN FLEMING CHARITABLE TRUST,Field research + Wikidata,matched_but_no_usable_location,263327,postcode_not_a_uk_shape,,,
+rec_0adb82da1c79e973,THE LEONARD TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_9607ce0342177e63,THE MARGARET MCEWEN TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_0db675bc7c952d1f,THE MORGAN MENTAL HEALTH TRUST (WILLIAM AND EDITH MORGAN),Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_17039808805a9a01,THE MULBERRY TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_3b39341af6db88c2,THE PENSIONERS ACTION GROUP EAST RIDING,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_05aff1ff435a2a56,THE PENSTHORPE CONSERVATION TRUST LIMITED,Field research + Wikidata,matched_but_no_usable_location,1100589,postcode_not_a_uk_shape,,,
+rec_fdd56a3c00a58e12,THE POOR'S ALLOTMENT,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_14ca083c250696c2,THE REFUGEE AND MIGRANT CENTRE LIMITED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_5cee81918ddec1d0,THE ROYAL AIR FORCE DISABLED HOLIDAY TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_a700c9986715f23b,THE SHAFTESBURY CHRISTIAN CENTRE BATTERSEA,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_7cd3e9362619bdb1,THE SPECIALIST SERVICES MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_80899f97e0ccb8ab,THE VIOLA TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_32f7879835a4e76f,THE WATER ADVENTURE CENTRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_b5a207fcbc3a9031,THE ZAMBEZI EDUCATION AND CONSERVATION TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_95a711e91419b05c,TWYCROSS ZOO-EAST MIDLAND ZOOLOGICAL SOCIETY LIMITED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_9c2e85bbaeb85bdb,VALLEYS STEPS LIMITED,Field research + Wikidata,matched_but_no_usable_location,1166003,postcode_not_a_uk_shape,,,
+rec_4af4288f816e885e,VIEWPOINT,Field research + Wikidata,matched_but_no_usable_location,1159735,no_postcode_published,,,
+rec_e5928630a5e24c6e,VILLAGE HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_6c977f04b60950fa,VILLAGE MEMORIAL HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_19d36537610955b1,VOLUNTARY ACTION BARNSLEY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4c4819b2c0a80620,WANJAWULO,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_b16e914195044856,WEST GLOUCESTERSHIRE MENTAL HEALTH SERVICES CHARITY,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_6427d25d53da5b55,WEST LONDON MENTAL HEALTH NHS GENERAL CHARITABLE FUND,Field research + Wikidata,name_matches_only_a_linked_charity,,,,,
+rec_078472c18039acd8,WESTERN SAHARA TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4341b767ce41c314,"WHITBY, SCARBOROUGH AND RYEDALE DISABILITY ACTION GROUP",Field research + Wikidata,matched_but_no_usable_location,1131037,postcode_not_a_uk_shape,,,
+rec_7044dfbc588772bd,WILD&FREE - REHABILITATION AND RELEASE,Field research + Wikidata,matched_but_no_usable_location,1158750,no_postcode_published,,,
+rec_be98f3e5ffbec9ef,WINCHESTER CITY PENGUINS SWIMMING CLUB,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_ccd41570876e9c44,YORKSHIRE AND HUMBERSIDE MATERNITY STREAM OF THE CITY OF SANCTUARY CIO,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_815b0aa08bb0ea51,3RD COLWYN BAY (OLD COLWYN) SCOUT GROUP,Field research + Wikidata,matched_but_no_usable_location,524865,no_postcode_published,,,
+rec_6494505d2b35470f,ABBEYFIELD HONITON SOCIETY LIMITED (THE),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_e90ada4aa23b76b0,ABBEYFIELD SOUTH DOWNS LIMITED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_74040aa42eee2b68,ABRAHAM'S CHILDREN IN CRISIS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_aed33d5faf7d90e3,ADVOCACY NOW,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ce0d62336e95bdaf,ALZHEIMERS BRAIN BANK UK,Field research + Wikidata,matched_but_no_usable_location,1114578,postcode_not_a_uk_shape,,,
+rec_c87979e9d2763ab0,"AMBER TRAINING, ADVISORY & SUPPORT SERVICES",Field research + Wikidata,matched_but_no_usable_location,1124304,no_postcode_published,,,
+rec_6392e2c747e258ec,ANGLESEY ANTIQUARIAN SOCIETY AND FIELD CLUB,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_5226f8abff6f2611,ARRHYTHMIA ALLIANCE,Field research + Wikidata,matched_but_no_usable_location,1107496,postcode_not_a_uk_shape,,,
+rec_3e0646fbf6771deb,ASSET (GB) LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_f641af1c66fae0a9,AYOT ST. LAWRENCE SOCIETY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_a14a9d4584346b53,BARROW AND DISTRICT DISABILITY ASSOCIATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_187b456f03051507,BIRMINGHAM DISABILITY RESOURCE CENTRE,Field research + Wikidata,matched_but_no_usable_location,1034581,postcode_not_a_uk_shape,,,
+rec_b3f0a04960879c02,BMA CHARITIES TRUST FUND,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_99aac7c1ec6a4031,BRADNET HOLDINGS LTD,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_28db4a8d1259e0a9,BRINGING WORDS TO LIFE LIMITED,Field research + Wikidata,matched_but_no_usable_location,1151661,postcode_not_a_uk_shape,,,
+rec_469b864abace9863,BRITISH COMMUNITY FUND OF QATAR,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_a12a0954f4915101,C P SPORT,Field research + Wikidata,matched_but_no_usable_location,1088600,postcode_not_a_uk_shape,,,
+rec_6643d15a94d246bc,CARERS TOGETHER IN HAMPSHIRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_cd1815026811f5d8,CFG,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_cfe4ddf3af574034,CITY OF CHELMSFORD MENCAP,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_0bb294c6e33e3e4a,CLARE'S PLACE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2f374626d5f720ae,CODE YOUR FUTURE,Field research + Wikidata,matched_but_no_usable_location,1174929,postcode_not_a_uk_shape,,,
+rec_28c929ea78e127a0,CORNWALL RED SQUIRREL PROJECT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ff9e395794a7bea0,CUMMERSDALE CONSERVATION TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_7ac36a3950eb9026,DARTMOOR PRESERVATION ASSOCIATION,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_341555cff6fce4f6,DIAL DONCASTER,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_81ca906dd2b9d575,DIRECT HELP & ADVICE LTD.,Field research + Wikidata,matched_but_no_usable_location,1073231,no_postcode_published,,,
+rec_4be0d57bfde48215,DONOCOM LTD,Field research + Wikidata,matched_but_no_usable_location,1167966,postcode_not_a_uk_shape,,,
+rec_2b2432bb9cca3a66,DRAYTON CIVIC SOCIETY,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_3de0dc962b73a210,EAST HAMPSHIRE DISABILITY FORUM,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_50685d782d222064,EDEN NETWORK MERSEYSIDE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2c60fec783172d91,ESSEX WILDLIFE TRUST LIMITED,Field research + Wikidata,matched_but_no_usable_location,210065,postcode_not_a_uk_shape,,,
+rec_74bcd13abccb855c,FAMILY TREE (WIRRAL),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_1da4caf4950c0e8d,FREEDOM FOR WHEELS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4b3cfbb9c4c4e4b6,FRIENDS OF FACE 2 FACE CORNWALL,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_873221626806800a,FRIENDS OF LEDBURY AND DISTRICT HEALTHCARE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c0e0e0d44c6a1bf7,GIVING IZ LIVING,Field research + Wikidata,matched_but_no_usable_location,1153215,postcode_not_a_uk_shape,,,
+rec_c08e449d55e9c4fb,GROWING COMPASSIONATE COMMUNITIES,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_9e6da547d41c650e,Get Berkshire Active,Field research + Wikidata,matched_but_no_usable_location,1150486,postcode_not_a_uk_shape,,,
+rec_8fcd420e4b8891f6,HARROW FOODBANK,Field research + Wikidata,matched_but_no_usable_location,1154292,no_postcode_published,,,
+rec_6c1c78ed8596db78,HEART FOR AFRICA,Field research + Wikidata,matched_but_no_usable_location,1173027,no_postcode_published,,,
+rec_8936bb728c3365a1,HOPE (WATFORD),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_10df1c2a288a340a,HOPE AND AID DIRECT,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_3e6e2fa3b64cdcd0,HOPE AND CHANCE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_412cc842ff6b5d7b,I-CONNECT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_1e2f0cf754e40331,IAH CHARITY COMPANY LIMITED,Field research + Wikidata,matched_but_no_usable_location,1141758,postcode_not_a_uk_shape,,,
+rec_6713d77bd0981021,JEWISH CHILD'S DAY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_80283133a47ecb77,JUST WORLD PARTNERSHIPS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_9c4425e0e8117fb4,KWA MKONO DISABLED CHILDREN'S TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_cec739d59b3b6fc3,LINCS DOBERMANN RESCUE,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_788a1baa376bf401,MELIDEN COMMUNITY ASSOCIATION,Field research + Wikidata,matched_but_no_usable_location,512790,no_postcode_published,,,
+rec_32aa3f102c8e55c4,MID DEVON ALLIANCE FOR SPECIAL CHILDREN,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c46a88b47ff1071c,MILAAP MULTICULTURAL DAY CENTRE,Field research + Wikidata,matched_but_no_usable_location,1171436,postcode_not_a_uk_shape,,,
+rec_bcf4683f47774a6d,MOORVISION,Field research + Wikidata,matched_but_no_usable_location,1173939,postcode_not_a_uk_shape,,,
+rec_40abd626b79deb9e,Melanoma Fund,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_60b648968eb1d523,NAILSEA ENVIRONMENT AND WILDLIFE TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_af5d5b137f47501b,NATIONAL CANCER RESEARCH INSTITUTE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_02e81e3748d78720,NORTH WEST AIR AMBULANCE,Field research + Wikidata,matched_but_no_usable_location,1075641,postcode_not_a_uk_shape,,,
+rec_a1835e78edb171a6,NORTHERN ROOTS,Field research + Wikidata,matched_but_no_usable_location,1088823,postcode_not_a_uk_shape,,,
+rec_f90df1ecda92b4b4,NORTHUMBERLAND WILDLIFE TRUST LIMITED,Field research + Wikidata,matched_but_no_usable_location,221819,postcode_not_a_uk_shape,,,
+rec_01a8c956cf9dd9fd,NORTHUMBRIAN CITIZENS ADVICE BUREAU,Field research + Wikidata,matched_but_no_usable_location,1155717,postcode_not_a_uk_shape,,,
+rec_18fe1517d41790ff,ORGANISATION CETACEA,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_09efe8bd8cf86871,PAKISTAN COMMUNITY CENTRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_be539d46eb903805,PEBBLE ENTERPRISES LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_538f095f50630fa5,PENWITH AND DISTRICT MENCAP SOCIETY,Field research + Wikidata,matched_but_no_usable_location,287216,no_postcode_published,,,
+rec_2b2cac61addee335,PHARMACIST SUPPORT,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_83f40eab847b957f,PORTMAN RIDING FOR THE DISABLED ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_748e4fc8473ab690,POSTCARDS FOR PEACE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_c7ef41389b8195f6,RAY OF LIGHT TRUST,Field research + Wikidata,matched_but_no_usable_location,1156208,postcode_not_a_uk_shape,,,
+rec_fa15d475f8aa3132,REFUGEES START,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_a0a4281e8a880a88,SANCTUS,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_1d2285789f7d1b2c,SAVING MACEDONIAN STRAYS,Field research + Wikidata,matched_but_no_usable_location,1170041,postcode_not_a_uk_shape,,,
+rec_9631b0ed24256a18,SHERINGHAM AND DISTRICT SOCIETY,Field research + Wikidata,matched_but_no_usable_location,280951,postcode_not_a_uk_shape,,,
+rec_93daed6ff15d4379,SIDMOUTH VICTORIA HOSPITAL COMFORTS FUND,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_023d5725acff0130,SOMALI YOUTH DEVELOPMENT RESOURCE CENTRE,Field research + Wikidata,matched_but_no_usable_location,1092646,postcode_not_a_uk_shape,,,
+rec_169c1fbb97b96285,ST SCHOLASTICA'S RETREAT,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_2de67d55339ae045,STREET PAWS,Field research + Wikidata,matched_but_no_usable_location,1178826,postcode_not_a_uk_shape,,,
+rec_ae02190a6d8f0412,TAVISTOCK AREA DISABLED FELLOWSHIP CLUB,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_99de201fb2373e31,TEACH FOR ALL NETWORK,Field research + Wikidata,matched_but_no_usable_location,1148763,no_postcode_published,,,
+rec_40acb2cfb0f1622a,THAMESIDE NATURE PARK LTD,Field research + Wikidata,matched_but_no_usable_location,1137142,postcode_not_a_uk_shape,,,
+rec_19ce2f7bcf6faf9c,THE ABBEYFIELD TAUNTON DEFENDAMUS SOCIETY LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_81476c5a30b28ece,THE ANCIENT MONUMENTS SOCIETY,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_4556915e843999f3,THE BALDWIN TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_f4acec92fb0dc6de,THE BEDFORD PARK SOCIETY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_9c49ae1f19b768a7,THE BLACK WELSH MOUNTAIN SHEEP BREEDERS' ASSOCIATION,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_5eee2b6579d5fdda,THE BRITISH CHARITABLE FUND,Field research + Wikidata,matched_but_no_usable_location,258797,no_postcode_published,,,
+rec_31fa4384da6444fd,THE BRITISH FRIENDS OF THE ISRAELI WAR DISABLED TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_da00e92c28be80c0,THE CHARTERHOUSE RHEUMATISM CHARITY,Field research + Wikidata,matched_but_no_usable_location,212498,postcode_not_a_uk_shape,,,
+rec_aad35c4c9858041e,THE CITY OF DURHAM TRUST,Field research + Wikidata,matched_but_no_usable_location,502132,postcode_not_a_uk_shape,,,
+rec_b6d3c052f30b94e8,THE CONSOLIDATED CHARITIES,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_9f2c463a6f3a414b,THE FRIENDS OF BEVERLEY MINSTER,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_5205b3d527675d3b,THE INTERNATIONAL DANCE TEACHERS' ASSOCIATION LIMITED BENEVOLENT FUND,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_9fe29d1b95b6e5d8,THE INTERNATIONAL SOCIETY FOR TRENCHLESS TECHNOLOGY,Field research + Wikidata,matched_but_no_usable_location,295274,no_postcode_published,,,
+rec_726fa779db800981,THE JUBILEE FIELD,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_a49c3dd108a07026,THE LEAGUE OF THE HELPING HAND,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_5ee5d083e2d54aa3,THE LIVER GROUP CHARITY,Field research + Wikidata,matched_but_no_usable_location,1166985,postcode_not_a_uk_shape,,,
+rec_6e592eeb83befcd9,THE MAMMAL CONSERVATION TRUST LIMITED,Field research + Wikidata,matched_but_no_usable_location,279308,postcode_not_a_uk_shape,,,
+rec_280cab00fef34b7f,THE NATIONAL RHEUMATOID ARTHRITIS SOCIETY,Field research + Wikidata,matched_but_no_usable_location,1134859,postcode_not_a_uk_shape,,,
+rec_0ed9be6702f0827d,THE NORMAN TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_74bd377968f403ad,THE NORTH WEST COMMUNITY PATROL TRUST,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_0a82fa51c9975bed,THE POOR'S LAND CHARITY,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_a3727657f548a302,THE PROVINCIAL GRAND CHAPTER OF WORCESTERSHIRE CHARITY FUND,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_58b90f79775be9a1,THE REAL WORLD CONSERVATION TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_d728ae7fdb94b4c4,THE ROYAL AIR FORCE BENEVOLENT FUND,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_fc0e78b23d2efd0b,THE SANDLINGS RESIDENTS ASSOCIATION T/A THE SANBUNKER,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_6cba7793f503257d,THE SANKEY CANAL RESTORATION SOCIETY,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_12fceae11c02519e,THE SYBIL CARTHEW TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_770b9cafc8b17dd3,THE TROY TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_076224cd315e8ab0,THE WAVE,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_d1aca3fd55a4cc38,THE WILTSHIRE ORNITHOLOGICAL SOCIETY,Field research + Wikidata,matched_but_no_usable_location,271033,postcode_not_a_uk_shape,,,
+rec_206691a84378df96,THE ZIBBY GARNETT TRAVELLING FELLOWSHIP,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_1f5b65b9fefd87c8,TIMTIN PLAYGROUP & KIDS CLUB,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_23a60eb8120b8780,UNITED TO ASSIST REFUGEES UK,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_32e78087125b3d27,WALKING WITH IN NORTH TYNESIDE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_32b9e9ed28d452df,WARWICK DISTRICT MOBILITY LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_d91d4a50535ce407,WILD HOGS HEDGEHOG RESCUE,Field research + Wikidata,matched_but_no_usable_location,1168800,postcode_not_a_uk_shape,,,
+rec_1f61aac344821fde,WINGHAM WILDLIFE PARK ANIMAL WELFARE LIMITED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_f44e1e28203e17d7,WOOTTON CONSERVATION TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_c8f13eb0a25a4a35,WOOTTON VILLAGE HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_b4cd067dfd2fd171,WYCOMBE HOMELESS CONNECTION,Field research + Wikidata,matched_but_no_usable_location,1156211,no_postcode_published,,,
+rec_43b36fe24a824df4,WYCOMBE RENT DEPOSIT GUARANTEE SCHEME,Field research + Wikidata,matched_but_no_usable_location,1171222,no_postcode_published,,,
+rec_21acc6aa09eee172,ACTION FOR ANIMALS,Field research + Wikidata,matched_but_no_usable_location,1068487,postcode_not_a_uk_shape,,,
+rec_560cc79549c055ac,AGE CONCERN SALFORD,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_414fbd2c9bbfc5f2,AGE CONCERN SLOUGH AND BERKSHIRE EAST,Field research + Wikidata,matched_but_no_usable_location,1079949,no_postcode_published,,,
+rec_d46a20aefb5565f6,ANIMAL REFUGE FURNESS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2cc9f3379e8ebe28,ARMY FAMILIES FEDERATION,Field research + Wikidata,matched_but_no_usable_location,1176393,postcode_not_a_uk_shape,,,
+rec_236d11c334e82801,BETHANY,Field research + Wikidata,matched_but_no_usable_location,1175302,postcode_not_a_uk_shape,,,
+rec_c563bf8c1f96abb1,BROWNHILLS AND DISTRICT FELLOWSHIP FOR THE HANDICAPPED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_85f48f60db5c2641,CALDERDALE TALKING NEWSPAPER ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4079480f4de9a207,CARDIAC STEM CELL RESEARCH,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ccfd286b5fe5fa7f,CARMEL VILLAGE HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_70d035dc7d89dcb6,CHILDREN'S BURNS TRUST,Field research + Wikidata,matched_but_no_usable_location,1082084,postcode_not_a_uk_shape,,,
+rec_3d43cd9214f35e46,CHRISTIAN OUTREACH TO THE HANDICAPPED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_1c7827ce05f846ee,COR MEIBION Y PENRHYN,Field research + Wikidata,matched_but_no_usable_location,513178,postcode_not_a_uk_shape,,,
+rec_ab29ad97e19ba04f,DAISY CHAIN PROJECT TEESSIDE,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_4c625206e37c638f,DANCE PAD,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_0c050a0daba3a9e5,DEAFVIBE UK,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_95369ccf867e8542,DUDLEY ADVOCACY LIMITED,Field research + Wikidata,matched_but_no_usable_location,1109897,no_postcode_published,,,
+rec_aa1183959cd605d8,EXERCISE REHABILITATION ASSOCIATION LIMITED,Field research + Wikidata,matched_but_no_usable_location,518586,postcode_not_a_uk_shape,,,
+rec_9eaf8b7c755486ac,FASD AWARENESS,Field research + Wikidata,matched_but_no_usable_location,1176933,postcode_not_a_uk_shape,,,
+rec_c6e62a060fab31f4,FENISCOWLES AND PLEASINGTON WAR MEMORIAL RECREATION GROUND,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_b82cc64ded85ace3,GATEWAY DEVELOPMENT TRUST LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_bee37cf70c704b6c,GIVING IMPETUS TO VOLUNTARY EFFORT,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_9eb8772ee193ecc1,GLENDEE RESCUE LTD,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_b71abf223807aeeb,GLOBAL ACTION ON RELOCATION AND RETURN WITH KIDS,Field research + Wikidata,matched_but_no_usable_location,1170455,postcode_not_a_uk_shape,,,
+rec_13987a07dbf7400a,GRANDIOSE WATER,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_1b31d67fb3f0f5b8,HANNINGTON VILLAGE HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_d31058e872255bd1,HEARTBURN CANCER UK,Field research + Wikidata,matched_but_no_usable_location,1136413,postcode_not_a_uk_shape,,,
+rec_4e9d6e0318a89b24,HOGUERA.UK,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_201f3fc17af667df,HOPE INITIATIVES (SHREWSBURY),Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_ebd77bc944c87072,IRISH NETWORK STEVENAGE,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_438371de0f42dbe6,M.A.L.S. MERSEYSIDE,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_34abf9e578348508,MANSFIELD AND DISTRICT SOCIETY FOR MENTALLY HANDICAPPED CHILDREN AND ADULTS,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_6641b0fe1fb95acb,NEWNHAM VILLAGE HALL,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_011cf7639ea8f181,NORFOLK FOSTER CARE ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_7be436c0fc1c25b7,NORTH WEST CHARITY SINGERS,Field research + Wikidata,matched_but_no_usable_location,1162022,no_postcode_published,,,
+rec_3081507f8836dcc8,PEARN ALMSHOUSES,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_a8749087675aa503,POACHING PREVENTION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2fc19a6608d1172e,RELATE SOUTH ESSEX,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_1e9a477e4a2b517e,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS BEDFORDSHIRE NORTH BRANCH,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_d0a93b6aa7290fbf,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS EAST NORFOLK BRANCH,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_f41b616e6c7de273,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS ESSEX MID & NORTH BRANCH,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_592b2889eaca2191,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS FYLDE BRANCH,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_a128fe270fa265cb,RSPCA Sussex West Branch,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_f52f3f11dfbd3075,Royal Society for the Prevention of Cruelty to Animals Northamptonshire Branch,Field research + Wikidata,matched_but_no_usable_location,205377,postcode_not_a_uk_shape,,,
+rec_b928c3f4e9d79c77,SARAH'S TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_6f07a9a169013264,SLOUGH INTEGRATION SERVICES,Field research + Wikidata,matched_but_no_usable_location,1172271,postcode_not_a_uk_shape,,,
+rec_2be7787fe8c66aa0,SOCIETY OF EVIDENCE BASED POLICING,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_07855379a3c75fe5,SOLENT SEA-RESCUE ORGANISATION,Field research + Wikidata,matched_but_no_usable_location,277791,postcode_not_a_uk_shape,,,
+rec_c32aa0f8ed3c7b92,SPEAKEASY ADVOCACY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_7e07c958df6351bb,SPIDER - Y LIMITED,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2da35478ddeec8f4,ST MARYLEBONE ALMSHOUSES,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_dcf324481af524ed,ST OWEN RELIEF IN NEED CHARITY,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_0bddff1d11eb78bf,STOCKPORT AND DISTRICT MIND,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_2681fc18778f2871,THE BADLEY MEMORIAL TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_8ec4f3f1d4d4c40f,THE CAPTIVE ANIMALS' PROTECTION TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_3736012ccb1817ef,THE DERBYSHIRE BRANCH OF THE CAMPAIGN TO PROTECT RURAL ENGLAND,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_c8f8a108cfd349af,THE DIVERSITY PROJECT CHARITY,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_d9d3ef7586ee0118,THE EGHAM MUSEUM TRUST,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_ff67d09c8dcba9ba,THE FERNE ANIMAL SANCTUARY,Field research + Wikidata,name_matches_several_registered_charities,,,,,False
+rec_270665f7fade1eac,THE LONGFORD NEIGHBOURHOOD SERVICES CENTRE,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_cc3b1336a4eff4a8,THE MAIDSTONE MEDIATION AND REPARATION SCHEME,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_28cd3dc878158ea6,THE NATIONAL ASSOCIATION OF SWIMMING CLUBS FOR THE HANDICAPPED (N A S C H ),Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_8153ddaa28fad542,THE RATIONALIST ASSOCIATION,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_95a826620da664e8,THE SERVE CHINA TRUST,Field research + Wikidata,name_matches_only_removed_charities,,,,,
+rec_4c54cce80ca073ff,THE SOLIHULL SOCIETY FOR THE PHYSICALLY HANDICAPPED,Field research + Wikidata,no_match_in_the_register,,,False,False,
+rec_ab5d13a102a5e48b,THE UNITED CHARITIES,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_f4a86de64440549c,The Project,Field research + Wikidata,name_matches_several_registered_charities,,,,,True
+rec_539bb00af3f5eca1,WAKEFIELD DISTRICT CITIZENS ADVICE BUREAUX,Field research + Wikidata,matched_but_no_usable_location,1058086,postcode_not_a_uk_shape,,,
+rec_56279bde3783f833,YARDLEY GOBION PRE-SCHOOL,Field research + Wikidata,matched_but_no_usable_location,1038629,postcode_not_a_uk_shape,,,
+rec_01557cd078b8f7d8,YARDLEY GOBION SILVER JUBILEE VILLAGE HALL,Field research + Wikidata,matched_but_no_usable_location,298055,no_postcode_published,,,
+rec_421cc1eb29f381eb,YOUR EMPLOYMENT SETTLEMENT SERVICE,Field research + Wikidata,matched_but_no_usable_location,1155344,postcode_not_a_uk_shape,,,
+org_723336,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS GUILDFORD AND EPSOM BRANC,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723482,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS CHELTENHAM AND EAST GLOUC,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723483,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS CAMBRIDGE AND DISTRICT BR,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723486,"ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS BOURNEMOUTH, NEW FOREST A",uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723541,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS KIDDERMINSTER AND DISTRIC,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723547,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS STOURBRIDGE AND DISTRICT,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723563,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS BRISTOL AND DISTRICT BRAN,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_723608,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS SUSSEX EAST AND HASTINGS,uk_charity_commission,name_matches_only_removed_charities,,,,,
+org_723683,"ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS COTSWOLDS, GLOUCESTER & D",uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_724040,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS BROMLEY AND DISTRICT BRAN,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_724042,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS TUNBRIDGE WELLS AND MAIDS,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725044,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS CHESHIRE (ALTRINCHAM) BRA,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725253,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS CHESTERFIELD AND NORTH DE,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725259,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS WARWICKSHIRE SOUTH AND EA,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725282,"ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS STAFFORD, WOLVERHAMPTON A",uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725622,"Royal Society for the Prevention of Cruelty to Animals Middlesbrough, Teesside a",uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725623,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS WREXHAM DISTRICT AND DEES,uk_charity_commission,name_matches_only_removed_charities,,,,,
+org_725628,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS - BOLTON AND DISTRICT BRA,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725631,"ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS WIGAN, LEIGH AND DISTRICT",uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725632,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS BLACKPOOL AND NORTH LANCA,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725635,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS MANCHESTER AND SALFORD BR,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725636,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS PRESTON AND DISTRICT BRAN,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725639,"ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS WARRINGTON, HALTON AND ST",uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725643,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS DURHAM AND DISTRICT BRANC,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_725644,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS DARLINGTON & DISTRICT BRA,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_726394,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS BUCKINGHAMSHIRE SOUTH BRA,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_727092,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS NOTTINGHAMSHIRE EAST BRAN,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_727093,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS NOTTINGHAMSHIRE WEST BRAN,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_727094,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS NOTTINGHAM AND NOTTS BRAN,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_728150,Royal Society for the Prevention of Cruelty to Animals North Wiltshire and Newbu,uk_charity_commission,matched_but_no_usable_location,268444,postcode_not_a_uk_shape,,,
+org_728791,ROYAL SOCIETY FOR THE PREVENTION OF CRUELTY TO ANIMALS MILTON KEYNES AND NORTH B,uk_charity_commission,name_matches_several_registered_charities,,,,,False
+org_755368,"FRIENDS OF THE MOUNT, MARSTON AND KEYFORD - THE COMMUNITY ASSOCIATION FOR SOUTH",uk_charity_commission,name_matches_only_removed_charities,,,,,
+org_763577,Industrial Workers of the World,wikidata_unions,no_match_in_the_register,,,False,False,
+org_763815,Greenwich Students' Union,wikidata_unions,no_match_in_the_register,,,False,False,
+org_763843,Royal Society of Chemistry,wikidata_unions,no_match_in_the_register,,,False,False,
+org_763878,"National Union of Ships' Clerks, Grain Weighers and Coalmeters",wikidata_unions,no_match_in_the_register,,,False,False,
+org_764553,Nottingham Student Housing Co-operative,wikidata_land_trusts,no_match_in_the_register,,,False,False,
+org_764569,West Whitlawburn Housing Co-operative,wikidata_land_trusts,no_match_in_the_register,,,False,False,
+org_764598,West Granton Housing Co-operative,wikidata_land_trusts,no_match_in_the_register,,,False,False,
+org_764621,Bath Street Housing Co-operative,wikidata_land_trusts,no_match_in_the_register,,,False,False,
+org_764669,CLT West of England,grounded_solutions,no_match_in_the_register,,,False,False,
+org_764796,Suma Wholefoods,construction_coops,no_match_in_the_register,,,False,False,
+org_722925,LEEDS & YORK PARTNERSHIP NHS FOUNDATION TRUST MENTAL HEALTH PATIENTS AND CLIENTS,uk_charity_commission,name_matches_only_a_linked_charity,,,,,
+org_722926,LEEDS & YORK PARTNERSHIP NHS FOUNDATION TRUST MENTAL HEALTH RESEARCH CHARITABLE,uk_charity_commission,name_matches_only_a_linked_charity,,,,,
+org_722927,LEEDS & YORK PARTNERSHIP NHS FOUNDATION TRUST MENTAL HEALTH STAFF CHARITABLE FUN,uk_charity_commission,name_matches_only_a_linked_charity,,,,,
+org_741003,HUMBER MENTAL HEALTH TEACHING NHS TRUST (EXPENDABLE FUNDS) COMMON INVESTMENT FUN,uk_charity_commission,name_matches_only_a_linked_charity,,,,,
+org_741458,LEEDS & YORK PARTNERSHIP NHS FOUNDATION TRUST MENTAL HEALTH PAEDIATRIC RESPITE C,uk_charity_commission,name_matches_only_a_linked_charity,,,,,
+org_745324,2GETHER NHS FOUNDATION TRUST CHILD AND YOUNG PERSONS MENTAL HEALTH SERVICES CHAR,uk_charity_commission,name_matches_only_a_linked_charity,,,,,
+org_749009,MARCUS SIEFF FUND FOR SCIENTIFIC CO-OPERATION BETWEEN UNITED KINGDOM SCIENTISTS,uk_charity_commission,name_matches_only_a_linked_charity,,,,,

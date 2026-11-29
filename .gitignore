@@ -62,3 +62,8 @@ node.config.json
 
 # Murmurations index page cache; regenerable via --refresh.
 data/sources/murmurations-cache/
+
+# Register and postcode downloads read by data/match_charity_register.py and
+# data/build_uk_postcode_districts.py. Open Government Licence; fetch again when needed.
+data/sources/ccew-register-cache/
+data/sources/os-codepoint-open-cache/

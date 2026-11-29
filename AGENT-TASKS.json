@@ -231,25 +231,45 @@
       ]
     },
     {
-      "id": "cw-map-gb-unplaced-locality-001",
-      "title": "Find a locality for the 11,367 UK organizations left off the map",
+      "id": "cw-map-gb-unplaced-remainder-001",
+      "title": "Place or retire the 666 UK rows still left off the map",
       "type": "data",
       "agent_ready": true,
-      "difficulty": "hard",
-      "goal": "11,367 GB rows have a recorded tier but are not on the map, because their only coordinates were the country centroid (-3.44, 55.38). Their ids are in data/map/unplaced.json, which data/build_map_v2.py writes; in the database they carry location_precision='country' (11,259 come from 'Field research + Wikidata', 96 from 'uk_charity_commission'). The database has a name, usually a description and a website for them, and no town, postcode or charity number. In the last export from the original database (commit a33bb86) 11,360 of the points on that coordinate had the source uk_charity_commission. Match them to a public register (Charity Commission for England and Wales, OSCR, CCNI) or to Wikidata coordinates, and put back only the rows with a confident match.",
+      "difficulty": "medium",
+      "goal": "On 2026-11-29 data/match_charity_register.py placed 10,701 UK rows from the Charity Commission register. 666 active UK rows still carry location_precision='country' and are not drawn (ids in data/map/unplaced.json; the reason for each is in reports/gb-charity-register-match-2026-11-29/not_placed.csv). 191 matched one registered charity but the entry has no usable postcode or town (65 publish none, 124 have something other than a postcode in the postcode field, often a county or town, and 2 are in Northern Ireland or the Isle of Man). 141 have a name held by several registered charities; for 51 of them exactly one candidate also has the row's description or website. 164 match only charities that have since been removed from the register, 89 match only a linked charity, 10 are pairs of rows matching one charity, and 71 match nothing: several of those are housing co-operatives and unions, and Scottish and Northern Irish charities are on the OSCR and CCNI registers.",
       "files": [
+        "data/match_charity_register.py",
+        "reports/gb-charity-register-match-2026-11-29/not_placed.csv",
         "data/map/unplaced.json",
-        "data/place_centroid_rows.py",
-        "data/build_map_v2.py",
-        "data/repair_map_points.py",
-        "data/search/GB.json"
+        "tests/test_charity_register_match.py"
       ],
       "acceptance_criteria": [
-        "A row is placed only on an exact, unique match (registered number, Wikidata id, or normalized name that is unique in the register); near matches are listed for review, not placed",
-        "Each placed row records its precision (postcode_district, city) in the database column location_precision, which the exporter writes as the `pr` property, and the register it came from",
-        "python data/repair_map_points.py --check still passes",
-        "The PR reports how many rows were placed, how many remain unplaced, and the false-match rate on a hand-checked sample of at least 50",
+        "A row whose name is held by several charities is placed only when exactly one candidate also matches the row's website or description, and the rule is written in the script and tested",
+        "Rows that match only removed charities are not placed; whether they stay status='active' is decided and documented",
+        "Rows for the OSCR, CCNI or FCA Mutuals registers are matched against that register's own download, by the same exact-unique-name rule, with the register file named and dated",
+        "No full postcode is stored or geocoded, and no geocoding service is called with an organization's name",
+        "python data/repair_map_points.py --check passes, and the PR reports placed and unplaced counts and a hand-checked sample",
         "Run against a backed-up copy of the canonical database; state which snapshot was used"
+      ]
+    },
+    {
+      "id": "cw-map-show-location-precision-001",
+      "title": "Tell map users when a pin is a town or postcode-district centroid",
+      "type": "map",
+      "agent_ready": true,
+      "difficulty": "easy",
+      "goal": "data/map/orgs.geojson carries a `pr` property on 10,728 points: 10,521 are 'postcode_district' (UK charities drawn on the centroid of their registered postcode district, up to 109 on one coordinate) and 207 are 'city'. Nothing in assets/js or map.html reads `pr`, so these pins look as exact as an address. The position is where the charity's contact address is registered, which is not always where it works.",
+      "files": [
+        "map.html",
+        "assets/js/map/",
+        "data/build_map_v2.py",
+        "docs/SITE-DESIGN.md"
+      ],
+      "acceptance_criteria": [
+        "The detail shown for a point with pr='postcode_district' or pr='city' says in plain words that the location is approximate and what it is (postcode district, town)",
+        "Points with no `pr` are not described as exact; their precision is not recorded",
+        "A JavaScript test covers the wording for each value of `pr`",
+        "node --test tests/*.test.js assets/js/map/*.test.cjs passes"
       ]
     },
     {
@@ -462,7 +482,7 @@
       "type": "data",
       "agent_ready": true,
       "difficulty": "medium",
-      "goal": "After the UK pile was removed, 14 coordinates in data/map/orgs.geojson still carry more than 50 points each. Two are country centroids from data/phase1_geocode.py (Switzerland 46.82, 8.23 with 258 points; Germany 51.17, 10.45 with 234) and two are US state centroids (Florida 27.8, -81.6 with 107; California 36.8, -119.4 with 70). The largest, 263 points at 35.3337, -97.4922 in Oklahoma City, is chapters of one organization geocoded to one city centroid. The rest are city or ZIP centroids in New York, Washington, Los Angeles, Chicago, Atlanta, Houston, Philadelphia and Seattle. data/place_centroid_rows.py handles one country at a time and can be run for CH and DE; state centroids need a 'region' precision. data/repair_map_points.py --check passes today only because the regenerated city_centroids.json lists these coordinates.",
+      "goal": "After the UK pile was removed, 14 coordinates in data/map/orgs.geojson still carry more than 50 points each. Two are country centroids from data/phase1_geocode.py (Switzerland 46.82, 8.23 with 258 points; Germany 51.17, 10.45 with 234) and two are US state centroids (Florida 27.8, -81.6 with 107; California 36.8, -119.4 with 70). The largest, 263 points at 35.3337, -97.4922 in Oklahoma City, is chapters of one organization geocoded to one city centroid. The rest are city or ZIP centroids in New York, Washington, Los Angeles, Chicago, Atlanta, Houston, Philadelphia and Seattle. data/place_centroid_rows.py handles one country at a time and can be run for CH and DE; state centroids need a 'region' precision. data/repair_map_points.py --check passes today only because the regenerated city_centroids.json lists these coordinates. data/map/stats.json now counts these apart from recorded centroids: coordinates.coordinates_with_more_than_50_points_not_recorded_as_a_centroid is 14.",
       "files": [
         "data/place_centroid_rows.py",
         "data/phase1_geocode.py",

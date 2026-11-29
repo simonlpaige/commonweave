@@ -82,6 +82,9 @@ COMPLEMENTARY = {
 # Hosts whose links are invitations to join a group, not a public website.
 INVITE_HOSTS = {'chat.whatsapp.com', 'discord.gg', 't.me'}
 
+# Precisions that mean "somewhere in this town or postcode district", drawn on its centroid.
+CENTROID_PRECISIONS = ('city', 'postcode_district')
+
 LEGACY_TIER_COLUMNS = {'quality_tier', 'review_status', 'scored_pass'}
 
 
@@ -578,11 +581,17 @@ def coordinate_sharing(points):
     """How many points sit on a coordinate that other points also use."""
     groups = Counter((p['la'], p['lo']) for p in points)
     largest = groups.most_common(1)[0][1] if groups else 0
+    # Points recorded as standing on a city or postcode-district centroid are
+    # expected to share it. The rest are not, so they are counted apart.
+    exact = Counter((p['la'], p['lo']) for p in points if p.get('pr') not in CENTROID_PRECISIONS)
     return {
         'distinct_coordinates': len(groups),
         'points_sharing_a_coordinate': sum(n for n in groups.values() if n >= 2),
         'points_on_coordinates_shared_by_10_or_more': sum(n for n in groups.values() if n >= 10),
         'coordinates_shared_by_more_than_50': sum(1 for n in groups.values() if n > 50),
+        'coordinates_with_more_than_50_points_not_recorded_as_a_centroid':
+            sum(1 for n in exact.values() if n > 50),
+        'points_by_precision': dict(sorted(Counter(p.get('pr') or 'not_recorded' for p in points).items())),
         'largest_group': largest,
     }
 

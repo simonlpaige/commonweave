@@ -1,12 +1,12 @@
 {
   "orgs_total_db": 185494,
   "orgs_in_directory": 183957,
-  "orgs_on_map": 18050,
+  "orgs_on_map": 28751,
   "countries_with_at_least_one_org": 181,
   "countries_with_geocoded_org": 102,
   "by_tier": {
     "A_curated": 0,
-    "B_verified": 3899,
+    "B_verified": 14600,
     "C_inferred": 14151,
     "D_unverified_off_map": 0
   },
@@ -20,34 +20,40 @@
   "off_map": {
     "no_recorded_tier": 5962,
     "tier_d": 0,
-    "country_centroid_only": 11367,
+    "country_centroid_only": 666,
     "country_centroid_only_by_country": {
-      "GB": 11367
+      "GB": 666
     }
   },
   "coordinates": {
-    "distinct_coordinates": 9761,
-    "points_sharing_a_coordinate": 10337,
-    "points_on_coordinates_shared_by_10_or_more": 4776,
-    "coordinates_shared_by_more_than_50": 14,
+    "distinct_coordinates": 11880,
+    "points_sharing_a_coordinate": 20616,
+    "points_on_coordinates_shared_by_10_or_more": 9001,
+    "coordinates_shared_by_more_than_50": 20,
+    "coordinates_with_more_than_50_points_not_recorded_as_a_centroid": 14,
+    "points_by_precision": {
+      "city": 207,
+      "not_recorded": 18023,
+      "postcode_district": 10521
+    },
     "largest_group": 263
   },
   "by_section": {
-    "democracy": 7856,
-    "food": 3169,
-    "healthcare": 2688,
-    "housing_land": 2096,
-    "cooperatives": 1109,
-    "ecology": 919,
-    "education": 112,
+    "democracy": 9434,
+    "healthcare": 5845,
+    "education": 3714,
+    "food": 3504,
+    "housing_land": 2596,
+    "ecology": 2199,
+    "cooperatives": 1254,
+    "recreation_arts": 120,
     "energy_digital": 75,
-    "recreation_arts": 16,
     "ecological_equilibrium": 5,
     "universal_sufficiency": 5
   },
   "by_country": {
     "US": 13545,
-    "GB": 1953,
+    "GB": 12654,
     "DE": 389,
     "CH": 303,
     "IT": 157,
@@ -149,11 +155,11 @@
     "RU": 1,
     "UK": 1
   },
-  "edges_total": 21673,
+  "edges_total": 41316,
   "edges_by_type": {
     "verified_relationship": 12,
-    "cross_section_complementarity": 7631,
-    "same_section_proximity": 14030
+    "cross_section_complementarity": 29251,
+    "same_section_proximity": 12053
   },
   "sections": [
     "democracy",
@@ -167,9 +173,9 @@
     "recreation_arts",
     "ecology"
   ],
-  "last_built": "2026-11-29T18:46:32Z",
+  "last_built": "2026-11-29T19:03:09Z",
   "last_built_date": "2026-11-29",
   "source_script": "data/build_map_v2.py",
   "edges_built_by": "data/build_edges.py",
-  "edges_built_at": "2026-11-29T18:46:36Z"
+  "edges_built_at": "2026-11-29T19:03:42Z"
 }

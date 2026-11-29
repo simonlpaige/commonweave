@@ -65,6 +65,30 @@ All 914 merged rows are Murmurations rows. 736 were folded into a row that was a
 
 Murmurations rows carry no tier. A profile in an opt-in index is not a review, so the map build leaves all of them off until a tier is recorded; they are in the database for search and export. 18 rows that were already in the directory with a tier took coordinates from a merged profile: 14 are new on the map and 4 moved off the UK centroid.
 
+### Charity Commission register match, run 2026-11-29
+
+`data/match_charity_register.py` was run against the working database with `COMMONWEAVE_DB` set explicitly, after `data/migrations/006_registration_columns.py` added `registration_id` and `registration_type`. It looked up the 11,367 active UK rows whose only coordinates were the country centroid in the register of charities for England and Wales: the Charity Commission's `publicextract.charity` table, extract dated 2026-11-29, Open Government Licence v3.0, from <https://register-of-charities.charitycommission.gov.uk/register/full-register-download>. Counts, the row-by-row lists and the backup used are in [reports/gb-charity-register-match-2026-11-29/](reports/gb-charity-register-match-2026-11-29/).
+
+| Outcome | Rows |
+|---------|-----:|
+| Name is held by exactly one charity on the register | 10,892 |
+| of those, placed at the centroid of the charity's postcode district | 10,521 |
+| of those, placed at a town centroid the database already had, because the entry has no usable postcode | 180 |
+| of those, no usable postcode or town; number recorded, still off the map | 191 |
+| Name is held by several registered charities; left off | 141 |
+| Two rows match the same charity; both left off | 10 |
+| Name is found only on a linked charity (a fund registered under another charity's number); left off | 89 |
+| Name is found only on charities that have been removed from the register; left off | 164 |
+| No match; left off | 71 |
+
+A match is the whole registered name, ignoring letter case and spacing; 58 of the matches are through a name that the map export had cut at 80 characters. Nothing was matched on similar wording, and no geocoding service was called. Each matched row records the registered charity number in `registration_id` with `registration_type='charity_commission_ew'`.
+
+Postcode district centroids are in `data/sources/uk_postcode_districts.json`, built by `data/build_uk_postcode_districts.py` from Ordnance Survey Code-Point Open (Open Government Licence v3.0). Contains Ordnance Survey data © Crown copyright and database right 2026. Contains Royal Mail data © Royal Mail copyright and database right 2026. Contains National Statistics data © Crown copyright and database right 2026. Only the district is used: no full postcode is stored or geocoded, because a small charity's contact address is often a trustee's home.
+
+What a placed pin means: the district of the charity's published contact address. That can be an office, an accountant or a trustee, and is not always where the charity works. As a check on the matches, 10,797 of the 10,892 matched rows also carry the same description or website as the register entry. In a random sample of 50 placed rows read by hand, none was a false match.
+
+The register covers England and Wales only. Of the 71 unmatched rows, one mentions a Scottish place in its own text and none a Northern Irish one; none was checked against the Scottish (OSCR) or Northern Irish (CCNI) register. Several of the 71 are housing co-operatives and unions, which are not charities.
+
 ### Quality profile (after Wave A + Wave B)
 
 - **173,106 entries** total active, up from 163,984.
@@ -96,7 +120,7 @@ The `data/sources/REGISTRIES.yaml` file (added 2026-04-25) is the canonical "wha
 
 The directory is stored in a SQLite database (`data/commonweave_directory.db`, ~230MB, gitignored).
 
-The table below describes the original database. The working copy is a rebuild from public exports (see its `recovery_meta` table): `id` is text (`rec_…`, `org_…`, `murm_…`), 470 rows have no id, and several columns below were missing until `data/migrations/005_recovered_schema_columns.py` added them empty. That migration also adds `merged_into` and `merged_sources` (what a merged row was folded into, and which source identities a surviving row absorbed), `tier_source` (where a row's tier came from) and `location_precision` (`city`, `country`, or empty when not recorded). Rows with `location_precision='country'` have only a country centroid for coordinates and are not drawn on the map.
+The table below describes the original database. The working copy is a rebuild from public exports (see its `recovery_meta` table): `id` is text (`rec_…`, `org_…`, `murm_…`), 470 rows have no id, and several columns below were missing until `data/migrations/005_recovered_schema_columns.py` added them empty. That migration also adds `merged_into` and `merged_sources` (what a merged row was folded into, and which source identities a surviving row absorbed), `tier_source` (where a row's tier came from) and `location_precision` (`postcode_district`, `city`, `country`, or empty when not recorded). Rows with `location_precision='country'` have only a country centroid for coordinates and are not drawn on the map; `postcode_district` and `city` rows are drawn on that district's or town's centroid. `data/migrations/006_registration_columns.py` puts back `registration_id` and `registration_type`, empty; `data/match_charity_register.py` fills them for UK charities it matches to the register.
 
 ### organizations table
 
