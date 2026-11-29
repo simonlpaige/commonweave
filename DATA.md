@@ -41,12 +41,29 @@ As of late April 2026, after Wave A and Wave B of the new-wave ingest, the direc
 | Web research | 58 | Hand-researched entries with full profiles. |
 | Grounded Solutions | 38 | Curated seed list of US, UK, Canadian, and Belgian CLTs. |
 | Manual curation | 13 | Individually verified and described entries. |
+| Murmurations index (`organizations_schema-v1.0.0`) | 6,853 inserted on 2026-11-29; 5,939 remain after merging | Opt-in profiles: name, publisher-supplied coordinates (6,704 rows), website (6,848), tags, and the profile URL as evidence. No index-wide licence; each profile names its own upstream source (many are Co-operatives UK open data). See the run record below. |
 
-### Staged, not yet in the directory
+The counts above the Murmurations row are from April 2026 and describe the original database. The working database is a 2026-05-04 rebuild from the public exports, so its per-source counts differ.
 
-| Source | Dry-run rows | Status |
-|--------|-------------:|--------|
-| Murmurations index (`organizations_schema-v1.0.0`) | 6,853 usable of 7,242 nodes (2026-11-26) | `data/ingest_murmurations.py` written and tested on a scratch database only. 6,704 rows carry publisher-supplied coordinates and 6,848 a website; 1,012 have no country code. 477 share a normalized name and country with an April release row and need dedup review. No index-wide licence is stated; each profile names its own upstream source (many are Co-operatives UK open data). Not in any published count until it is run against the canonical database. |
+### Murmurations ingest, run 2026-11-29
+
+`data/ingest_murmurations.py` was run against the working database with `COMMONWEAVE_DB` set explicitly, after `data/migrations/005_recovered_schema_columns.py` added the columns it needs. Counts are in [reports/data-repair-2026-11-29/summary.json](reports/data-repair-2026-11-29/summary.json).
+
+| Step | Rows |
+|------|-----:|
+| Nodes in the index | 7,242 |
+| Usable profiles ingested (inserted) | 6,853 |
+| Updated | 0 |
+| Profiles skipped because another profile has the same last URL segment (a limit of the script, see AGENT-TASKS.json) | 287 |
+| Rows with no country code, left blank and never grouped for merging | 1,012 |
+| Rows sharing a normalized name and country with another active row | 1,122 |
+| Merged where the location agreed: coordinates within 5 km (756), same city (41), or same state with no city on either row (15; all 15 also share a web address) | 812 |
+| Merged where one row had no location and both had the same web address | 102 |
+| Left unmerged for a reviewer, because locations differ or are missing | 43 |
+
+All 914 merged rows are Murmurations rows. 736 were folded into a row that was already in the directory, which keeps its id; 178 were second listings of the same profile inside Murmurations. Each merged row stays in the database with `status='merged'` and its own `source`, `source_id` and `evidence_url`, and the surviving row lists it in `merged_sources`. No row without an id was merged or given one.
+
+Murmurations rows carry no tier. A profile in an opt-in index is not a review, so the map build leaves all of them off until a tier is recorded; they are in the database for search and export. 18 rows that were already in the directory with a tier took coordinates from a merged profile: 14 are new on the map and 4 moved off the UK centroid.
 
 ### Quality profile (after Wave A + Wave B)
 
@@ -78,6 +95,8 @@ The `data/sources/REGISTRIES.yaml` file (added 2026-04-25) is the canonical "wha
 ## Data Schema
 
 The directory is stored in a SQLite database (`data/commonweave_directory.db`, ~230MB, gitignored).
+
+The table below describes the original database. The working copy is a rebuild from public exports (see its `recovery_meta` table): `id` is text (`rec_…`, `org_…`, `murm_…`), 470 rows have no id, and several columns below were missing until `data/migrations/005_recovered_schema_columns.py` added them empty. That migration also adds `merged_into` and `merged_sources` (what a merged row was folded into, and which source identities a surviving row absorbed), `tier_source` (where a row's tier came from) and `location_precision` (`city`, `country`, or empty when not recorded). Rows with `location_precision='country'` have only a country centroid for coordinates and are not drawn on the map.
 
 ### organizations table
 
