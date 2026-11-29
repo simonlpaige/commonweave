@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-11-28T00:00-06:00",
+  "updated": "2026-11-29T00:00-06:00",
   "notes": "Machine-readable list of agent-ready tasks for Commonweave. Pick one. See AGENTS.md for workflow.",
   "tasks": [
     {
@@ -231,39 +231,44 @@
       ]
     },
     {
-      "id": "cw-map-gb-centroid-pile-001",
-      "title": "Unstack the 11,399 UK pins that share one coordinate",
+      "id": "cw-map-gb-unplaced-locality-001",
+      "title": "Find a locality for the 11,388 UK organizations taken off the map",
       "type": "data",
       "agent_ready": true,
-      "difficulty": "medium",
-      "goal": "In data/map/orgs.geojson, 11,399 GB points sit on the country centroid (-3.44, 55.38), so the map's largest cluster is one dot in rural Scotland. Geocode these rows to their registered postcode district or town from the Charity Commission extract, record the precision used, and leave rows with no usable locality off the map instead of on the centroid.",
+      "difficulty": "hard",
+      "goal": "On 2026-11-29, data/repair_map_points.py took 11,388 GB rows off the map because they sat on the country centroid (-3.44, 55.38) with no usable locality (ids in data/map/unplaced.json; 11,264 come from 'Field research + Wikidata', 96 from 'uk_charity_commission'). The database has no town, postcode or charity number for them. Match them to a public register (Charity Commission for England and Wales, OSCR, CCNI) or to Wikidata coordinates, and put back only the rows with a confident match.",
       "files": [
-        "tools/rebuild_map_data.py",
-        "data/phase1_geocode.py",
-        "data/map/orgs.geojson"
+        "data/map/unplaced.json",
+        "data/repair_map_points.py",
+        "data/search/GB.json",
+        "data/phase1_geocode.py"
       ],
       "acceptance_criteria": [
-        "No more than 50 map points share any single coordinate unless that coordinate is a documented city centroid",
-        "Each moved point records a precision value (postcode_district, city, or country)",
-        "Rows that cannot be placed are counted and reported, not pinned to a centroid",
-        "Requires the canonical database; state which snapshot was used"
+        "A row is placed only on an exact, unique match (registered number, Wikidata id, or normalized name that is unique in the register); near matches are listed for review, not placed",
+        "Each placed point records a precision value (postcode_district, city) in the `pr` property and the register it came from",
+        "python data/repair_map_points.py --check still passes",
+        "The PR reports how many rows were placed, how many remain unplaced, and the false-match rate on a hand-checked sample of at least 50"
       ]
     },
     {
-      "id": "cw-map-tier-field-repair-001",
-      "title": "Repair the 9,843 map rows whose tier field holds an activity code",
-      "type": "data",
+      "id": "cw-map-exporter-missing-001",
+      "title": "Put the map exporter in the repository and make it write valid tiers",
+      "type": "map",
       "agent_ready": true,
       "difficulty": "medium",
-      "goal": "9,843 of 29,423 features in data/map/orgs.geojson have a value other than A/B/C/D in the `t` property (mostly NTEE-style codes), so the default filters hide them. Fix the export mapping in the map build so `t` comes from the canonical tier column.",
+      "goal": "data/map/stats.json names tools/rebuild_map_data.py as the script that writes data/map/orgs.geojson, but that file is not in the repository, and data/build_map_v2.py writes a different format and expects columns (quality_tier, review_status, scored_pass) that the recovered database lacks. The database's own tier column holds activity codes for about 9,843 rows; data/repair_map_points.py repaired the published file from the a33bb86 export, but the next export from the database will reintroduce the defect.",
       "files": [
-        "tools/rebuild_map_data.py",
-        "data/build_map_v2.py"
+        "data/build_map_v2.py",
+        "data/repair_map_points.py",
+        "data/map/orgs.geojson",
+        "MAP-BUILD-GUIDE.md"
       ],
       "acceptance_criteria": [
-        "Every exported feature has t in A/B/C/D",
-        "Tier is read from the canonical column and never inferred from an activity code",
-        "Before/after counts of visible points are reported"
+        "The script that writes data/map/orgs.geojson is committed and has no hardcoded machine paths",
+        "The restored tiers are written into the database tier column with their provenance, so the exporter reads them and never infers a tier from an activity code",
+        "Rows on a country centroid with no locality are left off the map by the exporter itself",
+        "python data/repair_map_points.py --check passes on the exporter's output with nothing left to repair",
+        "Requires the canonical database; state which snapshot was used"
       ]
     },
     {
@@ -283,6 +288,10 @@
         "Name+country overlaps are reviewed; merged rows keep both source identities",
         "1,012 rows without a country code are either resolved from coordinates or left blank, not guessed",
         "DATA.md source table is updated with the real inserted count"
+      ],
+      "blockers": [
+        "Found 2026-11-27: the only surviving database is a 2026-05-04 rebuild from public exports (see its recovery_meta table). Its organizations table lacks source_id, alignment_score, date_added, tags and merged_into, id is free text, and 470 rows have no id. The ingest fails with 'no such column: source_id' and data/dedup_merge.py assumes integer ids.",
+        "Add a committed, idempotent migration for the missing columns before running; exclude rows with no id from merging rather than inventing ids."
       ]
     },
     {
