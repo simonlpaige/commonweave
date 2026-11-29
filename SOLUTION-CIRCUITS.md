@@ -52,9 +52,9 @@ Homes that stay affordable need land held outside the speculative market, skille
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
 | Find organized labor (labor union) | Ask whether the local or its trades council has a housing committee, apprenticeship program, or pension capital it can direct. | 842 | 503 |
-| Hold the land in trust (community land trust) | Ask about resale rules, who sits on the board, and whether it can take on new parcels. | 774 | 166 |
-| Organize build labor and training (self-build or sweat-equity housing program) | Ask how resident hours are credited, supervised and insured. | 428 | 394 |
-| Plan resident ownership (housing cooperative or cohousing group) | Ask how members govern, and what stops a later vote to sell at market price. | 1,158 | 217 |
+| Hold the land in trust (community land trust) | Ask about resale rules, who sits on the board, and whether it can take on new parcels. | 774 | 369 |
+| Organize build labor and training (self-build or sweat-equity housing program) | Ask how resident hours are credited, supervised and insured. | 428 | 406 |
+| Plan resident ownership (housing cooperative or cohousing group) | Ask how members govern, and what stops a later vote to sell at market price. | 1,158 | 242 |
 | Find patient finance (credit union or cooperative lender) | Ask whether it lends on leasehold or limited-equity homes. | 188 | 151 |
 
 **Where it has been done**
@@ -95,8 +95,8 @@ Preventing displacement takes organized tenants, legal capacity to use the right
 |---|---|---:|---:|
 | Find organized tenants (tenant or resident organization) | Ask whether a tenant association exists in the building or neighbourhood and what it has already tried. | 21 | 4 |
 | Find legal capacity (legal aid or community law centre) | Ask about eligibility, current caseload and whether it takes eviction or purchase cases. | 267 | 131 |
-| Find a long-term owner (community land trust) | Ask whether it can acquire occupied buildings and on what terms. | 774 | 166 |
-| Find a development partner (nonprofit affordable-housing developer) | Ask about experience with tenant purchases and how tenants keep a say. | 1,588 | 668 |
+| Find a long-term owner (community land trust) | Ask whether it can acquire occupied buildings and on what terms. | 774 | 369 |
+| Find a development partner (nonprofit affordable-housing developer) | Ask about experience with tenant purchases and how tenants keep a say. | 1,588 | 682 |
 | Find acquisition finance (credit union or cooperative lender) | Ask how quickly it can commit funds inside a legal purchase window. | 188 | 151 |
 
 **Where it has been done**
@@ -134,9 +134,9 @@ People leaving long-term homelessness need a tenancy first and voluntary support
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
 | Find outreach (homelessness outreach or shelter) | Ask who they reach, and how referrals are made with consent. | 101 | 4 |
-| Find homes (nonprofit affordable-housing developer) | Ask whether tenancies are offered without treatment or sobriety conditions. | 1,588 | 668 |
-| Find health and recovery support (mental health or addiction service) | Ask whether support is voluntary and continues after move-in. | 1,656 | 957 |
-| Find primary care (community clinic or health centre) | Ask about access for people without documents or a fixed address. | 900 | 411 |
+| Find homes (nonprofit affordable-housing developer) | Ask whether tenancies are offered without treatment or sobriety conditions. | 1,588 | 682 |
+| Find health and recovery support (mental health or addiction service) | Ask whether support is voluntary and continues after move-in. | 1,656 | 965 |
+| Find primary care (community clinic or health centre) | Ask about access for people without documents or a fixed address. | 900 | 567 |
 
 **Where it has been done**
 
@@ -169,7 +169,7 @@ When a viable firm is about to close, the workers can sometimes buy it. They nee
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
 | Find the organized workforce (labor union) | Ask whether the union has handled a closure or buyout and what members want. | 842 | 503 |
-| Find conversion advice (cooperative developer, federation or support network) | Ask about feasibility studies, legal structure and how many conversions it has completed. | 581 | 105 |
+| Find conversion advice (cooperative developer, federation or support network) | Ask about feasibility studies, legal structure and how many conversions it has completed. | 581 | 107 |
 | Find buyout finance (credit union or cooperative lender) | Ask what it lends without personal guarantees. | 188 | 151 |
 | Find management and skills training (workforce training or apprenticeship provider) | Ask whether training covers governance and finance for new worker-owners. | 142 | 6 |
 
@@ -206,7 +206,7 @@ Home care and similar work is essential, poorly paid and has very high turnover.
 |---|---|---:|---:|
 | Find care providers and carers' groups (home-care provider or carers' organization) | Ask about pay, hours, turnover and whether workers have a say. | 119 | 15 |
 | Find worker representation (labor union) | Ask which union organizes care workers locally and what it has bargained. | 842 | 503 |
-| Explore worker ownership (cooperative developer, federation or support network) | Ask whether it has supported a care co-op and how it was financed. | 581 | 105 |
+| Explore worker ownership (cooperative developer, federation or support network) | Ask whether it has supported a care co-op and how it was financed. | 581 | 107 |
 | Find training (workforce training or apprenticeship provider) | Ask whether training is paid and leads to higher wages. | 142 | 6 |
 
 **Where it has been done**
@@ -241,8 +241,8 @@ Hospitals, universities and councils buy large volumes of goods and services. Re
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
 | Find a large local buyer (anchor institution (hospital, university, public body)) | Ask what it buys locally now and which contracts are coming up. | 1,785 | 37 |
-| Find or start a worker-owned supplier (worker cooperative) | Ask what it can supply at the volume and standard required. | 172 | 6 |
-| Find business development support (cooperative developer, federation or support network) | Ask whether it has prepared firms for institutional contracts. | 581 | 105 |
+| Find or start a worker-owned supplier (worker cooperative) | Ask what it can supply at the volume and standard required. | 172 | 13 |
+| Find business development support (cooperative developer, federation or support network) | Ask whether it has prepared firms for institutional contracts. | 581 | 107 |
 | Find start-up finance (credit union or cooperative lender) | Ask how much of the start-up cost can be equity or grant, not debt. | 188 | 151 |
 
 **Where it has been done**
@@ -274,9 +274,9 @@ Clinics treat the people who arrive. Community health workers and neighbourhood 
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find a clinic (community clinic or health centre) | Ask who is eligible, what it costs and whether it accepts outside referrals. | 900 | 411 |
+| Find a clinic (community clinic or health centre) | Ask who is eligible, what it costs and whether it accepts outside referrals. | 900 | 567 |
 | Find community health workers (community health worker or health-education group) | Ask whether workers are paid, how they are supervised and which neighbourhoods they cover. | 642 | 176 |
-| Find neighbourhood networks (neighbourhood mutual aid network) | Ask whether the group is still active and wants health referrals at all. | 5,164 | 4,932 |
+| Find neighbourhood networks (neighbourhood mutual aid network) | Ask whether the group is still active and wants health referrals at all. | 5,164 | 4,987 |
 
 **Where it has been done**
 
@@ -306,8 +306,8 @@ Many emergency calls concern mental distress, intoxication or homelessness. A he
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find crisis and mental health responders (mental health or addiction service) | Ask about hours of cover, training and what they do not handle. | 1,656 | 957 |
-| Find follow-up care (community clinic or health centre) | Ask whether it accepts handovers from a crisis team. | 900 | 411 |
+| Find crisis and mental health responders (mental health or addiction service) | Ask about hours of cover, training and what they do not handle. | 1,656 | 965 |
+| Find follow-up care (community clinic or health centre) | Ask whether it accepts handovers from a crisis team. | 900 | 567 |
 | Find shelter and outreach (homelessness outreach or shelter) | Ask about night-time capacity and how handovers work. | 101 | 4 |
 
 **Where it has been done**
@@ -343,7 +343,7 @@ Reducing repeat harm takes several things at once, namely a way for the people i
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find restorative and mediation practice (mediation or restorative-justice organization) | Ask which kinds of harm it handles, and how survivors consent. | 146 | 54 |
+| Find restorative and mediation practice (mediation or restorative-justice organization) | Ask which kinds of harm it handles, and how survivors consent. | 146 | 118 |
 | Find re-entry support (re-entry or post-prison support organization) | Ask how soon after release people can enrol. | 92 | 0 |
 | Find paid transitional work (workforce training or apprenticeship provider) | Ask whether jobs are paid from day one and what follows them. | 142 | 6 |
 | Find violence-prevention and survivor support (community violence-prevention or survivor-support group) | Ask how it works with, or keeps distance from, police. | 74 | 9 |
@@ -381,9 +381,9 @@ A local food system needs growers, a channel that aggregates and sells what they
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find growers (community grower or small-farm group) | Ask what they grow, in what volume and season. | 2,251 | 398 |
+| Find growers (community grower or small-farm group) | Ask what they grow, in what volume and season. | 2,251 | 412 |
 | Find a cooperative channel (food cooperative, hub or market) | Ask about minimum volumes, food safety requirements and who it sells to. | 34 | 29 |
-| Find food access (food bank or free-food program) | Ask whether it can accept fresh produce and how it is funded. | 2,202 | 1,894 |
+| Find food access (food bank or free-food program) | Ask whether it can accept fresh produce and how it is funded. | 2,202 | 1,896 |
 
 **Where it has been done**
 
@@ -411,9 +411,9 @@ Edible surplus can feed people and inedible surplus can become compost for local
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find food rescue (food bank or free-food program) | Ask what surplus it cannot use. | 2,202 | 1,894 |
+| Find food rescue (food bank or free-food program) | Ask what surplus it cannot use. | 2,202 | 1,896 |
 | Find composting or reuse (composting, repair or reuse group) | Ask what material it accepts and in what volume. | 318 | 6 |
-| Find growing space (community grower or small-farm group) | Ask whether it wants compost and can check its quality. | 2,251 | 398 |
+| Find growing space (community grower or small-farm group) | Ask whether it wants compost and can check its quality. | 2,251 | 412 |
 
 **What would count against it:** If no documented case of the three working together can be found and source-checked, remove this circuit.
 
@@ -435,8 +435,8 @@ Land protected without people using it is hard to maintain; land used without st
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
 | Find ecological stewards (conservation or watershed steward) | Ask what they monitor and whether they share data. | 735 | 34 |
-| Find working land users (community grower or small-farm group) | Ask about tenure, and which practices they would change with secure access. | 2,251 | 398 |
-| Find community land holders (community land trust) | Ask whether the trust holds farmland or open land as well as housing. | 774 | 166 |
+| Find working land users (community grower or small-farm group) | Ask about tenure, and which practices they would change with secure access. | 2,251 | 412 |
+| Find community land holders (community land trust) | Ask whether the trust holds farmland or open land as well as housing. | 774 | 369 |
 
 **Where it has been done**
 
@@ -470,7 +470,7 @@ Community-owned generation keeps energy income local, but it needs an organizati
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find energy experience (community energy group or energy cooperative) | Ask what it has built, how members invest and what it earns per unit. | 245 | 98 |
+| Find energy experience (community energy group or energy cooperative) | Ask what it has built, how members invest and what it earns per unit. | 245 | 100 |
 | Find capital (credit union or cooperative lender) | Ask whether it finances community shares or small generation projects. | 188 | 151 |
 | Find local organizers (local transition or sustainability group) | Ask whether the group has an active energy project or only an interest. | 497 | 799 |
 
@@ -502,7 +502,7 @@ Commercial providers often skip sparse rural areas. Member-owned utilities alrea
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find a member-owned utility (community energy group or energy cooperative) | Ask whether it has studied fibre and how it would finance it. | 245 | 98 |
+| Find a member-owned utility (community energy group or energy cooperative) | Ask whether it has studied fibre and how it would finance it. | 245 | 100 |
 | Find public partners (anchor institution (hospital, university, public body)) | Ask whether the council or hospital would be an early customer or guarantor, and what risk that carries. | 1,785 | 37 |
 | Find public access and digital skills (library or community learning centre) | Ask whether it offers public connections and training. | 2,199 | 17 |
 
@@ -535,9 +535,9 @@ After a disaster, help moves through relationships that already exist. Neighbour
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find neighbourhood networks (neighbourhood mutual aid network) | Ask whether the group is still active and what it would do in an emergency. | 5,164 | 4,932 |
+| Find neighbourhood networks (neighbourhood mutual aid network) | Ask whether the group is still active and what it would do in an emergency. | 5,164 | 4,987 |
 | Find coordinating bodies (disaster preparedness or relief coordinator) | Ask how unaffiliated volunteers and local groups are included in plans. | 217 | 20 |
-| Find clinical capacity (community clinic or health centre) | Ask what it can provide if power or transport fails. | 900 | 411 |
+| Find clinical capacity (community clinic or health centre) | Ask what it can provide if power or transport fails. | 900 | 567 |
 
 **Where it has been done**
 
@@ -572,7 +572,7 @@ Ageing at home depends on everyday practical help, social contact, paid care whe
 | Find older people's organizations (older people's support organization) | Ask what members need most and who is left out. | 2,009 | 32 |
 | Find neighbour exchange (time bank or neighbour exchange) | Ask how many active members it has and what cannot be exchanged. | 3 | 3 |
 | Find paid care (home-care provider or carers' organization) | Ask about cost, waiting times and worker conditions. | 119 | 15 |
-| Find clinical care (community clinic or health centre) | Ask about home visits and transport. | 900 | 411 |
+| Find clinical care (community clinic or health centre) | Ask about home visits and transport. | 900 | 567 |
 
 **Where it has been done**
 
@@ -598,7 +598,7 @@ New cooperatives need advice from people who have done it, finance that accepts 
 
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
-| Find cooperative experience (cooperative developer, federation or support network) | Ask about formation, governance and support for your sector. | 581 | 105 |
+| Find cooperative experience (cooperative developer, federation or support network) | Ask about formation, governance and support for your sector. | 581 | 107 |
 | Find cooperative finance (credit union or cooperative lender) | Ask what it lends to start-ups and on what security. | 188 | 151 |
 | Build skills together (workforce training or apprenticeship provider) | Ask whether training is open to your members. | 142 | 6 |
 
@@ -634,9 +634,9 @@ Schools are where families already go. Bringing health care, food and family ser
 | Role | What to ask | Release records | Map points |
 |---|---|---:|---:|
 | Find the school community (school or school community) | Ask what families say they need and who decides what happens on site. | 5,641 | 24 |
-| Find health partners (community clinic or health centre) | Ask whether it can run sessions at the school. | 900 | 411 |
-| Find food partners (food bank or free-food program) | Ask whether it can supply a school pantry without stigma. | 2,202 | 1,894 |
-| Find counselling (mental health or addiction service) | Ask about waiting times and parental consent. | 1,656 | 957 |
+| Find health partners (community clinic or health centre) | Ask whether it can run sessions at the school. | 900 | 567 |
+| Find food partners (food bank or free-food program) | Ask whether it can supply a school pantry without stigma. | 2,202 | 1,896 |
+| Find counselling (mental health or addiction service) | Ask about waiting times and parental consent. | 1,656 | 965 |
 
 **Where it has been done**
 
@@ -754,34 +754,34 @@ Sample check: On 2026-11-26 one AI reviewer read up to ten rule matches per role
 
 | Role | Release records | Distinct names | Countries | Largest sources of matches (country, distinct names) | Map points | Sample judged plausible |
 |---|---:|---:|---:|---|---:|---|
-| Community land trust | 774 | 590 | 14 | US 409, GB 125, CA 21, AU 5, BE 4 | 166 | 10/10 |
-| Housing cooperative or cohousing group | 1,158 | 1,126 | 45 | US 442, CH 252, AU 134, DE 86, CA 44 | 217 | 9/10 |
-| Self-build or sweat-equity housing program | 428 | 155 | 61 | US 88, AU 4, BR 2, GB 2, PH 2 | 394 | 10/10 |
-| Nonprofit affordable-housing developer | 1,588 | 1,230 | 3 | US 1,192, AU 30, GB 8 | 668 | 7/10 |
+| Community land trust | 774 | 590 | 14 | US 409, GB 125, CA 21, AU 5, BE 4 | 369 | 10/10 |
+| Housing cooperative or cohousing group | 1,158 | 1,126 | 45 | US 442, CH 252, AU 134, DE 86, CA 44 | 242 | 9/10 |
+| Self-build or sweat-equity housing program | 428 | 155 | 61 | US 88, AU 4, BR 2, GB 2, PH 2 | 406 | 10/10 |
+| Nonprofit affordable-housing developer | 1,588 | 1,230 | 3 | US 1,192, AU 30, GB 8 | 682 | 7/10 |
 | Tenant or resident organization | 21 | 21 | 3 | AU 13, BR 3, US 3 | 4 | 9/10 |
 | Legal aid or community law centre | 267 | 265 | 4 | US 183, AU 71, GB 8, BR 3 | 131 | 7/10 |
 | Homelessness outreach or shelter | 101 | 100 | 4 | AU 49, US 25, GB 14, BR 12 | 4 | 8/10 |
 | Labor union | 842 | 831 | 158 | US 155, DE 127, ES 27, NO 26, SE 22 | 503 | 5/10 |
-| Worker cooperative | 172 | 166 | 14 | BR 73, DE 31, US 16, ES 10, GB 9 | 6 | 10/10 |
-| Cooperative developer, federation or support network | 581 | 578 | 106 | US 169, IN 26, BR 18, JP 17, PH 17 | 105 | 5/10 |
+| Worker cooperative | 172 | 166 | 14 | BR 73, DE 31, US 16, ES 10, GB 9 | 13 | 10/10 |
+| Cooperative developer, federation or support network | 581 | 578 | 106 | US 169, IN 26, BR 18, JP 17, PH 17 | 107 | 5/10 |
 | Credit union or cooperative lender | 188 | 183 | 19 | US 152, BR 4, DE 4, HN 4, CR 2 | 151 | 9/10 |
 | Workforce training or apprenticeship provider | 142 | 131 | 7 | BR 54, US 41, AU 32, ES 1, FR 1 | 6 | 5/10 |
 | Anchor institution (hospital, university, public body) | 1,785 | 1,106 | 25 | BR 807, AU 182, US 55, GB 23, BG 7 | 37 | 3/10 |
-| Community clinic or health centre | 900 | 805 | 6 | US 721, AU 70, BR 5, CA 4, GB 3 | 411 | 9/10 |
-| Mental health or addiction service | 1,656 | 1,637 | 12 | US 1,049, GB 280, AU 234, BR 56, CA 8 | 957 | 7/10 |
+| Community clinic or health centre | 900 | 805 | 6 | US 721, AU 70, BR 5, CA 4, GB 3 | 567 | 9/10 |
+| Mental health or addiction service | 1,656 | 1,637 | 12 | US 1,049, GB 280, AU 234, BR 56, CA 8 | 965 | 7/10 |
 | Community health worker or health-education group | 642 | 639 | 6 | US 521, BR 87, AU 21, GB 8, NG 1 | 176 | 7/10 |
 | Home-care provider or carers' organization | 119 | 117 | 4 | AU 57, GB 23, US 22, BR 15 | 15 | 8/10 |
 | Older people's support organization | 2,009 | 1,909 | 4 | BR 1,248, AU 480, US 105, GB 67 | 32 | 8/10 |
 | Time bank or neighbour exchange | 3 | 2 | 1 | GB 1 | 3 | 3/3 |
-| Neighbourhood mutual aid network | 5,164 | 4,941 | 9 | GB 1,773, US 967, CA 14, AU 11, ES 4 | 4,932 | 7/10 |
-| Community grower or small-farm group | 2,251 | 1,992 | 28 | BR 1,178, US 501, AU 69, GB 63, CA 11 | 398 | 9/10 |
+| Neighbourhood mutual aid network | 5,164 | 4,941 | 9 | GB 1,773, US 967, CA 14, AU 11, ES 4 | 4,987 | 7/10 |
+| Community grower or small-farm group | 2,251 | 1,992 | 28 | BR 1,178, US 501, AU 69, GB 63, CA 11 | 412 | 9/10 |
 | Food cooperative, hub or market | 34 | 33 | 15 | US 15, AU 2, BR 2, FR 2, AT 1 | 29 | 8/10 |
-| Food bank or free-food program | 2,202 | 2,148 | 9 | US 2,034, GB 60, AU 42, BR 3, CA 2 | 1,894 | 10/10 |
+| Food bank or free-food program | 2,202 | 2,148 | 9 | US 2,034, GB 60, AU 42, BR 3, CA 2 | 1,896 | 10/10 |
 | Composting, repair or reuse group | 318 | 315 | 21 | BR 107, AU 30, US 22, GB 14, FR 13 | 6 | 8/10 |
 | Conservation or watershed steward | 735 | 733 | 8 | AU 508, US 114, GB 90, BR 17, NG 1 | 34 | 5/10 |
-| Community energy group or energy cooperative | 245 | 242 | 19 | US 103, AU 13, GB 12, CA 8, FR 8 | 98 | 7/10 |
+| Community energy group or energy cooperative | 245 | 242 | 19 | US 103, AU 13, GB 12, CA 8, FR 8 | 100 | 7/10 |
 | Local transition or sustainability group | 497 | 493 | 38 | US 58, AU 42, GB 41, FR 28, CA 21 | 799 | 9/10 |
-| Mediation or restorative-justice organization | 146 | 112 | 5 | US 91, AU 11, GB 5, BR 4, ZA 1 | 54 | 7/10 |
+| Mediation or restorative-justice organization | 146 | 112 | 5 | US 91, AU 11, GB 5, BR 4, ZA 1 | 118 | 7/10 |
 | Re-entry or post-prison support organization | 92 | 60 | 4 | US 25, BR 24, AU 10, VE 1 | 0 | 7/10 |
 | Community violence-prevention or survivor-support group | 74 | 71 | 3 | AU 44, US 16, GB 5 | 9 | 6/10 |
 | Community media outlet | 111 | 111 | 4 | AU 90, BR 19, GB 1, US 1 | 1 | 10/10 |

@@ -30,6 +30,8 @@ jobs:
         run: python tools/site_navigation.py --check
       - name: Verify search metadata matches available files
         run: python data/reconcile_search_index.py --check
+      - name: Verify map points have valid tiers and no country-centroid pile
+        run: python data/repair_map_points.py --check
       - name: Verify solution circuits, coverage and map goals are current
         run: python data/build_circuits.py --check
       - name: Verify brief generation

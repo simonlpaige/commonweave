@@ -231,6 +231,28 @@
       ]
     },
     {
+      "id": "cw-map-gb-unplaced-locality-001",
+      "title": "Find a locality for the 11,367 UK organizations left off the map",
+      "type": "data",
+      "agent_ready": true,
+      "difficulty": "hard",
+      "goal": "11,367 GB rows have a recorded tier but are not on the map, because their only coordinates were the country centroid (-3.44, 55.38). Their ids are in data/map/unplaced.json, which data/build_map_v2.py writes; in the database they carry location_precision='country' (11,259 come from 'Field research + Wikidata', 96 from 'uk_charity_commission'). The database has a name, usually a description and a website for them, and no town, postcode or charity number. In the last export from the original database (commit a33bb86) 11,360 of the points on that coordinate had the source uk_charity_commission. Match them to a public register (Charity Commission for England and Wales, OSCR, CCNI) or to Wikidata coordinates, and put back only the rows with a confident match.",
+      "files": [
+        "data/map/unplaced.json",
+        "data/place_centroid_rows.py",
+        "data/build_map_v2.py",
+        "data/repair_map_points.py",
+        "data/search/GB.json"
+      ],
+      "acceptance_criteria": [
+        "A row is placed only on an exact, unique match (registered number, Wikidata id, or normalized name that is unique in the register); near matches are listed for review, not placed",
+        "Each placed row records its precision (postcode_district, city) in the database column location_precision, which the exporter writes as the `pr` property, and the register it came from",
+        "python data/repair_map_points.py --check still passes",
+        "The PR reports how many rows were placed, how many remain unplaced, and the false-match rate on a hand-checked sample of at least 50",
+        "Run against a backed-up copy of the canonical database; state which snapshot was used"
+      ]
+    },
+    {
       "id": "cw-circuit-source-recheck-001",
       "title": "Re-check the sources behind one solution circuit by hand",
       "type": "research",
@@ -397,26 +419,6 @@
       ]
     },
     {
-      "id": "cw-map-gb-charity-register-match-001",
-      "title": "Match the UK rows left off the map against the Charity Commission register",
-      "type": "data",
-      "agent_ready": true,
-      "difficulty": "hard",
-      "goal": "After the 2026-11-29 repair, 11,368 GB rows carry location_precision='country' and are not drawn: the database has a name, usually a description and a website, and no town, postcode or charity number for them. In the last export from the original database (commit a33bb86) 11,360 points on that coordinate had the source uk_charity_commission. Match these rows to the Charity Commission register extract by name, take the registered charity number and postcode district from the register, and place only the rows that match one register entry.",
-      "files": [
-        "data/place_centroid_rows.py",
-        "data/build_map_v2.py",
-        "DATA.md"
-      ],
-      "acceptance_criteria": [
-        "Register extract named with its date and licence (Open Government Licence)",
-        "A row is placed only when its name matches exactly one register entry; ambiguous names stay off the map",
-        "Each placed row records location_precision (postcode_district or city) and the register number as registration evidence",
-        "Counts of matched, ambiguous and unmatched rows are reported",
-        "Run against a backed-up copy of the canonical database; state which snapshot was used"
-      ]
-    },
-    {
       "id": "cw-map-murmurations-tier-review-001",
       "title": "Decide how Murmurations rows earn a map tier",
       "type": "data",
@@ -460,11 +462,12 @@
       "type": "data",
       "agent_ready": true,
       "difficulty": "medium",
-      "goal": "After the UK pile was removed, 10 coordinates in data/map/orgs.geojson still carry more than 50 points each. Two are country centroids from data/phase1_geocode.py (Switzerland 46.82, 8.23 with 258 points; Germany 51.17, 10.45 with 234) and two are US state centroids (Florida 27.8, -81.6 with 99; California 36.8, -119.4 with 62). The rest are city or ZIP centroids in New York, Washington, Los Angeles, Chicago, Atlanta and Houston. data/place_centroid_rows.py handles one country at a time and can be run for CH and DE; state centroids need a 'region' precision.",
+      "goal": "After the UK pile was removed, 14 coordinates in data/map/orgs.geojson still carry more than 50 points each. Two are country centroids from data/phase1_geocode.py (Switzerland 46.82, 8.23 with 258 points; Germany 51.17, 10.45 with 234) and two are US state centroids (Florida 27.8, -81.6 with 107; California 36.8, -119.4 with 70). The largest, 263 points at 35.3337, -97.4922 in Oklahoma City, is chapters of one organization geocoded to one city centroid. The rest are city or ZIP centroids in New York, Washington, Los Angeles, Chicago, Atlanta, Houston, Philadelphia and Seattle. data/place_centroid_rows.py handles one country at a time and can be run for CH and DE; state centroids need a 'region' precision. data/repair_map_points.py --check passes today only because the regenerated city_centroids.json lists these coordinates.",
       "files": [
         "data/place_centroid_rows.py",
         "data/phase1_geocode.py",
-        "data/map_rows.py"
+        "data/map_rows.py",
+        "data/repair_map_points.py"
       ],
       "acceptance_criteria": [
         "Rows on a country centroid are marked location_precision='country' and left off the map, or placed where the database knows their city",
@@ -474,20 +477,22 @@
       ]
     },
     {
-      "id": "cw-map-tier-unmatched-001",
-      "title": "Review the 1,091 rows whose tier could not be restored",
+      "id": "cw-map-tier-shared-key-review-001",
+      "title": "Check the 689 restored tiers that rest on a shared key",
       "type": "data",
       "agent_ready": true,
       "difficulty": "medium",
-      "goal": "data/restore_tiers_from_export.py restored 8,879 tiers from the a33bb86 map export and left 1,091 rows with no tier: 943 because several export features share the row's name and coordinates (mostly chapters of one US organization geocoded to one city centroid), 128 because the row has no coordinates, 20 because several database rows share the key. Their activity code is kept in ntee_code and the reason in tier_source. Find a second key that separates them (EIN, city plus state) or leave them untiered.",
+      "goal": "9,842 rows had an activity code in the tier column and got their tier back from the a33bb86 map export, in the database (data/restore_tiers_from_export.py) and in the published file (data/repair_map_points.py), on the rule that every export feature with the same coordinates, name and source carries one tier. For 8,879 the match is one export feature and one database row. For 963 several rows share the key, mostly chapters of one US organization placed on one city centroid, and for 689 of those the database has more such rows than the export had features, so some of them may never have been on the map. Each row's tier_source says which case it is. 128 further rows have no coordinates and no tier.",
       "files": [
         "data/restore_tiers_from_export.py",
+        "data/repair_map_points.py",
         "data/map/orgs.geojson"
       ],
       "acceptance_criteria": [
-        "No tier is assigned from an activity code or from the tier of a different row",
-        "Any extra matching key comes from recorded fields, with the count it resolves",
-        "Rows that stay ambiguous keep no tier and stay off the map"
+        "A second recorded key (EIN, or city plus state) is used to tell the rows apart where one exists, with the count it resolves",
+        "No tier is assigned from an activity code",
+        "Rows shown to be extra copies are proposed for merging through data/dedup_merge.py, not deleted",
+        "The database and the published file still agree, and python data/repair_map_points.py --check passes"
       ]
     },
     {

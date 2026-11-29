@@ -219,39 +219,76 @@ class DedupTests(unittest.TestCase):
 
 class TierRestoreTests(unittest.TestCase):
     @staticmethod
-    def feature(name, lon, lat, tier):
+    def feature(name, lon, lat, tier, src='IRS_EO_BMF'):
         return {'type': 'Feature', 'geometry': {'type': 'Point', 'coordinates': [lon, lat]},
-                'properties': {'n': name, 't': tier}}
+                'properties': {'n': name, 't': tier, 'src': src}}
 
-    def test_only_unique_matches_are_restored_and_codes_are_never_read_as_tiers(self):
+    def test_a_tier_is_restored_only_when_every_matching_export_feature_agrees(self):
         db = recovered_db()
-        add(db, id='a', name='Unique Org', lat=40.1234, lon=-75.4321, tier='K31', ntee_code='K31')
-        add(db, id='b', name='Twice In Export', lat=35.3337, lon=-97.4922, tier='K28', ntee_code='K28')
-        add(db, id='c', name='Twice In Database', lat=10.0, lon=20.0, tier='L20', ntee_code='')
-        add(db, id='d', name='Twice In Database', lat=10.0, lon=20.0, tier='C')
-        add(db, id='e', name='Not In Export', lat=1.0, lon=2.0, tier='E32', ntee_code='E32')
-        add(db, id='f', name='No Coordinates', tier='B12', ntee_code='B12')
-        add(db, id='g', name='Already Tiered', lat=5.0, lon=5.0, tier='B')
-        add(db, id='h', name='A Lead', lat=6.0, lon=6.0, tier='candidate')
+        irs = dict(source='IRS_EO_BMF')
+        add(db, id='a', name='Unique Org', lat=40.1234, lon=-75.4321, tier='K31', ntee_code='K31', **irs)
+        add(db, id='b1', name='Chapter', lat=35.3337, lon=-97.4922, tier='K28', ntee_code='K28', **irs)
+        add(db, id='b2', name='CHAPTER', lat=35.3337, lon=-97.4922, tier='K28', ntee_code='', **irs)
+        add(db, id='b3', name='Chapter', lat=35.3337, lon=-97.4922, tier='K28', ntee_code='K28', **irs)
+        add(db, id='c', name='Disputed', lat=10.0, lon=20.0, tier='L20', ntee_code='L20', **irs)
+        add(db, id='d', name='Other Source', lat=11.0, lon=21.0, tier='L21', ntee_code='L21', **irs)
+        add(db, id='e', name='Not In Export', lat=1.0, lon=2.0, tier='E32', ntee_code='E32', **irs)
+        add(db, id='f', name='No Coordinates', tier='B12', ntee_code='B12', **irs)
+        add(db, id='g', name='Already Tiered', lat=5.0, lon=5.0, tier='B', **irs)
+        add(db, id='h', name='A Lead', lat=6.0, lon=6.0, tier='candidate', **irs)
         features = [self.feature('Unique Org', -75.4321, 40.1234, 'C'),
-                    self.feature('Twice In Export', -97.4922, 35.3337, 'C'),
-                    self.feature('Twice In Export', -97.4922, 35.3337, 'C'),
-                    self.feature('Twice In Database', 20.0, 10.0, 'B'),
+                    self.feature('Chapter', -97.4922, 35.3337, 'C'),
+                    self.feature('Chapter', -97.4922, 35.3337, 'C'),
+                    self.feature('Disputed', 20.0, 10.0, 'B'),
+                    self.feature('disputed', 20.0, 10.0, 'C'),
+                    self.feature('Other Source', 21.0, 11.0, 'B', src='ProPublica'),
                     self.feature('Already Tiered', 5.0, 5.0, 'C'),
                     self.feature('A Lead', 6.0, 6.0, 'B')]
         summary = restore_tiers_from_export.restore(db, features, 'test export')
-        self.assertEqual((summary['restored'], summary['left_without_tier']), (1, 4))
+        self.assertEqual((summary['restored'], summary['left_without_tier']), (4, 4))
+        self.assertEqual(summary['restored_by_match'], {
+            'one_export_feature_one_database_row': 1,
+            'shared_key_more_database_rows_than_export_features': 3})
         self.assertEqual(one(db, 'a')['tier'], 'C')
-        self.assertIn('test export', one(db, 'a')['tier_source'])
-        for org_id in ('b', 'c', 'e', 'f'):
+        self.assertIn('test export; unique', one(db, 'a')['tier_source'])
+        for org_id in ('b1', 'b2', 'b3'):
+            self.assertEqual(one(db, org_id)['tier'], 'C', org_id)
+            self.assertIn('3 database rows share them, more than the export had', one(db, org_id)['tier_source'])
+        reasons = {'c': 'disagree on the tier', 'd': 'no export feature', 'e': 'no export feature',
+                   'f': 'no coordinates'}
+        for org_id, reason in reasons.items():
             self.assertIsNone(one(db, org_id)['tier'], org_id)
             self.assertIn('activity code', one(db, org_id)['tier_source'])
-        self.assertEqual(one(db, 'c')['ntee_code'], 'L20', 'the code moves to ntee_code instead of being lost')
-        self.assertEqual((one(db, 'g')['tier'], one(db, 'h')['tier'], one(db, 'd')['tier']), ('B', 'candidate', 'C'))
+            self.assertIn(reason, one(db, org_id)['tier_source'], org_id)
+        self.assertEqual(one(db, 'b2')['ntee_code'], 'K28', 'the code moves to ntee_code instead of being lost')
+        self.assertEqual((one(db, 'g')['tier'], one(db, 'h')['tier']), ('B', 'candidate'))
+
+    def test_rows_left_without_a_tier_are_reconsidered_and_a_repeat_run_is_stable(self):
+        db = recovered_db()
+        add(db, id='a', name='Chapter', lat=35.3337, lon=-97.4922, ntee_code='K28', source='IRS_EO_BMF',
+            tier_source='no tier: column held activity code K28; several export features share this name and coordinates')
+        add(db, id='b', name='Nowhere', ntee_code='E32', source='IRS_EO_BMF',
+            tier_source='no tier: column held activity code E32; no coordinates to match on')
+        features = [self.feature('Chapter', -97.4922, 35.3337, 'C'), self.feature('Chapter', -97.4922, 35.3337, 'C')]
+        first = restore_tiers_from_export.restore(db, features, 'test export')
+        self.assertEqual((first['restored'], first['left_without_tier']), (1, 1))
+        self.assertEqual(one(db, 'a')['tier'], 'C')
+        self.assertEqual(one(db, 'b')['tier_source'], 'no tier: column held activity code E32; no coordinates to match on')
+        second = restore_tiers_from_export.restore(db, features, 'test export')
+        self.assertEqual((second['restored'], second['left_without_tier']), (0, 1))
+
+    def test_same_rule_as_the_published_file_repair(self):
+        import repair_map_points
+        published = {'type': 'Feature', 'id': 'rec_1',
+                     'geometry': {'type': 'Point', 'coordinates': [-97.4922, 35.3337]},
+                     'properties': {'id': 'rec_1', 'n': 'FOOD BANK ', 't': 'K31', 'src': 'IRS_EO_BMF'}}
+        self.assertEqual(restore_tiers_from_export.match_key('FOOD BANK ', 35.3337, -97.4922, 'IRS_EO_BMF'),
+                         (-97.4922, 35.3337) + repair_map_points.match_key(published)[1:])
 
     def test_dry_run_writes_nothing(self):
         db = recovered_db()
-        add(db, id='a', name='Unique Org', lat=40.1234, lon=-75.4321, tier='K31', ntee_code='K31')
+        add(db, id='a', name='Unique Org', lat=40.1234, lon=-75.4321, tier='K31', ntee_code='K31',
+            source='IRS_EO_BMF')
         summary = restore_tiers_from_export.restore(
             db, [self.feature('Unique Org', -75.4321, 40.1234, 'C')], 'test export', dry_run=True)
         self.assertEqual(summary['restored'], 1)
@@ -322,6 +359,21 @@ class MapExportTests(unittest.TestCase):
         self.assertEqual(off['tier_d'], 1)
         self.assertEqual(off['country_centroid_only'], 1)
         self.assertEqual(off['country_centroid_only_by_country'], {'GB': 1})
+
+    def test_tiered_rows_without_a_location_are_listed_by_id(self):
+        unplaced = build_map_v2.read_unplaced(self.db, self.columns)
+        self.assertEqual(unplaced['counts'], {'no_usable_locality': 1})
+        self.assertEqual(unplaced['ids'], {'no_usable_locality': ['rec_pile']})
+        self.assertEqual(unplaced['by_source'], {'no_usable_locality': {'': 1}})
+
+    def test_recorded_precision_is_written_under_the_published_key(self):
+        add(self.db, id='rec_city', name='Placed', lat=53.8, lon=-1.55, tier='B', country_code='GB',
+            location_precision='city')
+        points, _ = build_map_v2.build_map_points(self.db, self.columns)
+        placed = next(p for p in points if p['id'] == 'rec_city')
+        self.assertEqual(placed['pr'], 'city')
+        self.assertNotIn('location_precision', placed)
+        self.assertNotIn('pr', next(p for p in points if p['id'] == 'rec_ok'))
 
     def test_original_schema_tier_column_is_still_read(self):
         columns = {'id', 'status', 'lat', 'lon', 'quality_tier'}

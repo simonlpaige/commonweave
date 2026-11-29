@@ -7,22 +7,28 @@ L20, E32 ...) into `tier`, so the map hid them. The last map export made
 from the original database is `data/map/orgs.geojson` at commit a33bb86
 (2026-04-28). Every feature in it has a tier of B or C.
 
-This script copies a tier back from that export, and only where the match
-is unambiguous:
+This script copies a tier back from that export into the database, using
+the same rule `data/repair_map_points.py` applies to the published file, so
+the two agree:
 
-  - the key is the organization name plus its coordinates, as exported
+  - the key is the organization's coordinates, name and source, as exported
     (name cut to 80 characters, coordinates rounded to 4 decimals);
-  - the key must identify exactly one feature in the export and exactly one
-    row in the database. Two same-named rows on one coordinate are not
-    matched, even when the export gives both the same tier.
+  - a tier is restored only when every export feature with that key carries
+    the same tier. Where they disagree, or there is none, the row gets no
+    tier.
 
-A matched row gets the exported tier and a `tier_source` note saying where
-it came from. An unmatched row gets no tier: `tier` is set to NULL and
-`tier_source` says why. The activity code is never read as a tier, and it is
-not lost: it stays in `ntee_code` (copied there first if that is empty).
+A restored row gets the exported tier and a `tier_source` note saying where
+it came from and how strong the match was: one export feature and one
+database row, or a key shared by several (chapters of one organization
+placed on one city centroid). A row that cannot be restored gets no tier:
+`tier` is set to NULL and `tier_source` says why. The activity code is never
+read as a tier, and it is not lost: it stays in `ntee_code` (copied there
+first if that is empty).
 
-Rows with a valid tier (A/B/C/D), an empty tier, or the value `candidate`
-are not touched.
+Rows this script left without a tier on an earlier run are looked at again,
+so a second run settles on the same result. Rows with a valid tier
+(A/B/C/D), an otherwise empty tier, or the value `candidate` are not
+touched.
 
     COMMONWEAVE_DB=/path/to.db python data/restore_tiers_from_export.py --dry-run
     COMMONWEAVE_DB=/path/to.db python data/restore_tiers_from_export.py
@@ -44,10 +50,14 @@ EXPORT_PATH = 'data/map/orgs.geojson'
 VALID_TIERS = ('A', 'B', 'C', 'D')
 # Values in the tier column that are neither a tier nor an activity code.
 NOT_A_CODE = ('candidate',)
+# How an earlier run of this script marked a row it could not restore.
+CLEARED_PREFIX = 'no tier: column held activity code '
 
 
-def match_key(name, lat, lon):
-    return ((name or '')[:80].strip().casefold(), round(float(lat), 4), round(float(lon), 4))
+def match_key(name, lat, lon, source):
+    """Coordinates, name and source, compared the way repair_map_points.py does."""
+    return (round(float(lon), 4), round(float(lat), 4),
+            (name or '')[:80].strip().lower(), (source or '').strip().lower())
 
 
 def load_export(rev=EXPORT_REV, path=EXPORT_PATH, export_file=None):
@@ -67,9 +77,9 @@ def export_index(features):
     for feature in features:
         coords = (feature.get('geometry') or {}).get('coordinates') or []
         prop = feature.get('properties') or {}
-        if len(coords) < 2 or prop.get('t') not in VALID_TIERS:
+        if len(coords) < 2:
             continue
-        index[match_key(prop.get('n'), coords[1], coords[0])].append(prop['t'])
+        index[match_key(prop.get('n'), coords[1], coords[0], prop.get('src'))].append(prop.get('t'))
     return index
 
 
@@ -82,53 +92,70 @@ def restore(db, features, label, dry_run=False):
 
     index = export_index(features)
 
-    # How many database rows share each key, counted over every row with
-    # coordinates, so a code-holding row is not matched when a second row
-    # (whatever its tier) could equally be the exported one.
+    # How many database rows share each key, to say in tier_source how strong
+    # a match is. It does not decide whether a tier is restored.
     db_keys = Counter()
-    for name, lat, lon in db.execute('SELECT name, lat, lon FROM organizations WHERE lat IS NOT NULL AND lon IS NOT NULL'):
-        db_keys[match_key(name, lat, lon)] += 1
+    for name, lat, lon, source in db.execute(
+            'SELECT name, lat, lon, source FROM organizations WHERE lat IS NOT NULL AND lon IS NOT NULL'):
+        db_keys[match_key(name, lat, lon, source)] += 1
 
     marks = ','.join('?' for _ in VALID_TIERS + NOT_A_CODE)
     targets = db.execute(
-        f"""SELECT rowid, id, name, lat, lon, tier, ntee_code FROM organizations
-            WHERE tier IS NOT NULL AND TRIM(tier) != '' AND tier NOT IN ({marks})""",
-        VALID_TIERS + NOT_A_CODE).fetchall()
+        f"""SELECT rowid, id, name, lat, lon, source, tier, ntee_code, tier_source FROM organizations
+            WHERE (tier IS NOT NULL AND TRIM(tier) != '' AND tier NOT IN ({marks}))
+               OR (tier IS NULL AND tier_source LIKE ?)""",
+        VALID_TIERS + NOT_A_CODE + (CLEARED_PREFIX + '%',)).fetchall()
 
     now = datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
-    restored_note = f'restored from {label}; unique name+coordinates match'
     summary = {
         'export': label,
         'export_features': len(features),
+        'rule': 'coordinates + name + source; every export feature with the key carries the same tier',
         'rows_with_activity_code_in_tier': len(targets),
         'restored': 0,
         'restored_by_tier': Counter(),
+        'restored_by_match': Counter(),
         'left_without_tier': 0,
         'left_without_tier_reasons': Counter(),
     }
     updates, clears, code_copies = [], [], []
-    for rowid, _id, name, lat, lon, code, ntee in targets:
-        if not (ntee or '').strip():
-            code_copies.append((code, rowid))
-        reason = None
+    for rowid, _id, name, lat, lon, source, tier_value, ntee, earlier_note in targets:
+        # The activity code: still in the tier column, or kept in ntee_code by an earlier run.
+        code = tier_value if tier_value else (ntee or '').strip()
+        if tier_value and not (ntee or '').strip():
+            code_copies.append((tier_value, rowid))
+        reason = tier = None
         if lat is None or lon is None:
             reason = 'no coordinates to match on'
         else:
-            key = match_key(name, lat, lon)
-            tiers = index.get(key)
+            key = match_key(name, lat, lon, source)
+            tiers = index.get(key, [])
+            agreed = set(tiers)
             if not tiers:
-                reason = 'no feature with this name and coordinates in the export'
-            elif len(tiers) > 1:
-                reason = 'several export features share this name and coordinates'
-            elif db_keys[key] > 1:
-                reason = 'several database rows share this name and coordinates'
-        if reason is None:
-            tier = tiers[0]
-            updates.append((tier, restored_note, now, rowid))
+                reason = 'no export feature with this name, coordinates and source'
+            elif len(agreed) > 1 or next(iter(agreed)) not in VALID_TIERS:
+                reason = 'export features with this name, coordinates and source disagree on the tier'
+            else:
+                tier = tiers[0]
+        if tier:
+            if len(tiers) == 1 and db_keys[key] == 1:
+                match, detail = 'one_export_feature_one_database_row', 'unique name+coordinates+source match'
+            elif db_keys[key] <= len(tiers):
+                match = 'shared_key_same_or_fewer_database_rows'
+                detail = (f'all {len(tiers)} export features with this name, coordinates and source carry '
+                          f'this tier ({db_keys[key]} database rows share them)')
+            else:
+                match = 'shared_key_more_database_rows_than_export_features'
+                detail = (f'all {len(tiers)} export features with this name, coordinates and source carry '
+                          f'this tier; {db_keys[key]} database rows share them, more than the export had')
+            updates.append((tier, f'restored from {label}; {detail}', now, rowid))
             summary['restored'] += 1
             summary['restored_by_tier'][tier] += 1
+            summary['restored_by_match'][match] += 1
         else:
-            clears.append((f'no tier: column held activity code {code}; {reason}', now, rowid))
+            note = f'{CLEARED_PREFIX}{code}; {reason}'
+            if note != earlier_note:
+                clears.append((note, now, rowid))
             summary['left_without_tier'] += 1
             summary['left_without_tier_reasons'][reason] += 1
 
@@ -145,8 +172,8 @@ def restore(db, features, label, dry_run=False):
                            [(note, rowid) for note, _, rowid in clears])
         db.commit()
     summary['activity_codes_copied_to_ntee_code'] = len(code_copies)
-    summary['restored_by_tier'] = dict(summary['restored_by_tier'])
-    summary['left_without_tier_reasons'] = dict(summary['left_without_tier_reasons'])
+    for key in ('restored_by_tier', 'restored_by_match', 'left_without_tier_reasons'):
+        summary[key] = dict(summary[key])
     summary['dry_run'] = dry_run
     return summary
 
@@ -175,6 +202,8 @@ def main():
     print(f"{'[DRY RUN] ' if args.dry_run else ''}Tier restore from {label}")
     print(f"  rows with an activity code in tier: {summary['rows_with_activity_code_in_tier']:,}")
     print(f"  restored: {summary['restored']:,}  {summary['restored_by_tier']}")
+    for match, n in sorted(summary['restored_by_match'].items(), key=lambda kv: -kv[1]):
+        print(f'    {n:>6,}  {match}')
     print(f"  left without a tier: {summary['left_without_tier']:,}")
     for reason, n in sorted(summary['left_without_tier_reasons'].items(), key=lambda kv: -kv[1]):
         print(f'    {n:>6,}  {reason}')

@@ -5,6 +5,7 @@ Reads the directory database and writes the files the map loads:
 
     data/map/orgs.geojson          the points
     data/map/stats.json            single source of truth for public counts
+    data/map/unplaced.json         ids of tiered rows left off for want of a location
     data/map/schema.edge.json      edge schema stub
     data/search/map_points_v2.json compact points (input to build_hexbins.py)
     data/search/map_edges.json     derived proximity edges (legacy alias)
@@ -29,7 +30,12 @@ database rebuilt from public exports does not, and the flag refuses there.
 
 Rows whose coordinates are only a country centroid (location_precision =
 'country') are left off the map and counted, instead of being stacked on one
-point. They stay in the directory and in search.
+point. They stay in the directory and in search, and their ids are listed in
+data/map/unplaced.json.
+
+data/repair_map_points.py applies the same two rules to a published file when
+no database is at hand, and its --check mode runs in CI. This script's output
+passes that check with nothing left to repair.
 
 Known gap: there is no coordinate masking for sensitive groups here. Every
 exported row keeps 4-decimal coordinates (about 11 m) and `rc` (risk_context)
@@ -37,8 +43,8 @@ is passed through for a renderer to act on, but nothing is jittered or
 withheld by this script.
 
 By default only the properties the published map already carries are written
-(id, n, f, m, t, cc, st, ci, src, rc, plus location_precision where one is
-recorded). `--include-details` also writes website, description, revenue,
+(id, n, f, m, t, cc, st, ci, src, rc, plus `pr`, the location precision, where
+one is recorded). `--include-details` also writes website, description, revenue,
 contact URL and verification date. Invitation links (WhatsApp, Discord,
 Telegram) are never written.
 """
@@ -182,6 +188,33 @@ def read_off_map_counts(db, columns):
     return out
 
 
+def read_unplaced(db, columns):
+    """Rows that qualify for the map on tier but have no location to draw.
+
+    Same shape as the file data/repair_map_points.py writes: counts, sources
+    and ids per reason. Rows with no recorded tier are not listed here; they
+    are counted in stats.json under off_map.
+    """
+    out = {'counts': {}, 'by_source': {}, 'ids': {}}
+    if 'location_precision' not in columns:
+        return out
+    tiers = ','.join(f"'{t}'" for t in map_rows.MAP_TIERS)
+    marks = ','.join(f"'{p}'" for p in map_rows.OFF_MAP_PRECISIONS)
+    rows = db.execute(f"""
+        SELECT id, source FROM organizations
+        WHERE {map_rows.active_sql(columns)} AND lat IS NOT NULL AND lon IS NOT NULL
+          AND location_precision IN ({marks}) AND {map_rows.tier_sql(columns)} IN ({tiers})
+          AND id IS NOT NULL AND id != ''
+    """).fetchall()
+    if rows:
+        reason = 'no_usable_locality'
+        out['counts'][reason] = len(rows)
+        sources = Counter(source or '' for _, source in rows)
+        out['by_source'][reason] = dict(sorted(sources.items(), key=lambda kv: (-kv[1], kv[0])))
+        out['ids'][reason] = sorted(map_rows.public_id(org_id) for org_id, _ in rows)
+    return out
+
+
 def build_map_points(db, columns, include_details=False):
     """Extract map points: the rows map_rows.map_where() selects."""
     c = db.cursor()
@@ -232,7 +265,8 @@ def build_map_points(db, columns, include_details=False):
             'ci': city or '',
         }
         if source: point['src'] = source
-        if precision: point['location_precision'] = precision
+        # `pr` is the key data/repair_map_points.py writes for a placed point.
+        if precision: point['pr'] = precision
         if include_details:
             if website and not is_invite_link(website): point['w'] = website
             if desc: point['d'] = desc
@@ -591,6 +625,7 @@ def main():
     print("\n--- Step 1: Reading recorded tiers ---")
     tier_counts = read_tier_counts(db, columns)
     off_map = read_off_map_counts(db, columns)
+    unplaced = read_unplaced(db, columns)
 
     # Step 2: Build map points
     print("\n--- Step 2: Building map points ---")
@@ -713,6 +748,19 @@ def main():
     with open(stats_path, 'w', encoding='utf-8') as f:
         json.dump(stats, f, indent=2)
     print(f"  data/map/stats.json: {os.path.getsize(stats_path)/1024:.1f} KB")
+
+    # Ids of tiered rows that are not drawn because they have no location.
+    unplaced_path = os.path.join(MAP_DIR, 'unplaced.json')
+    with open(unplaced_path, 'w', encoding='utf-8', newline='\n') as f:
+        json.dump({
+            'note': 'Organizations that have a recorded tier but no location precise enough to draw: '
+                    'their only coordinates are a country centroid. They are left off the map by '
+                    'data/build_map_v2.py and remain in the directory and search exports. Records with '
+                    'no recorded tier are counted in stats.json under off_map and are not listed here.',
+            'date': datetime.now(timezone.utc).strftime('%Y-%m-%d'),
+            **unplaced,
+        }, f, indent=1)
+    print(f"  data/map/unplaced.json: {sum(unplaced['counts'].values()):,} ids")
 
     # Edge schema stub.
     schema_path = os.path.join(MAP_DIR, 'schema.edge.json')

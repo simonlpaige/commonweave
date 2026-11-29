@@ -8,7 +8,7 @@
   "release_rows": 158715,
   "release_sha256": "5c9e74a61fcf45c2e75e465716740f4dacd357aabf87466d3abb13f482cacbd1",
   "map_points": "data/map/orgs.geojson",
-  "map_points_with_valid_tier": 17087
+  "map_points_with_valid_tier": 18050
  },
  "note": "Counts of published records that match role rules, grouped by recorded city. A match is a research lead, not a confirmed activity; recorded cities can be wrong; no relationship between organizations is implied. No organization is named here.",
  "roles": {
@@ -40,7 +40,7 @@
      4
     ]
    ],
-   "map_points": 166
+   "map_points": 369
   },
   "housing_cooperative": {
    "label": "Housing cooperative or cohousing group",
@@ -70,7 +70,7 @@
      44
     ]
    ],
-   "map_points": 217
+   "map_points": 242
   },
   "self_build_program": {
    "label": "Self-build or sweat-equity housing program",
@@ -100,7 +100,7 @@
      2
     ]
    ],
-   "map_points": 394
+   "map_points": 406
   },
   "affordable_housing_developer": {
    "label": "Nonprofit affordable-housing developer",
@@ -122,7 +122,7 @@
      8
     ]
    ],
-   "map_points": 668
+   "map_points": 682
   },
   "tenant_organization": {
    "label": "Tenant or resident organization",
@@ -256,7 +256,7 @@
      9
     ]
    ],
-   "map_points": 6
+   "map_points": 13
   },
   "cooperative_developer": {
    "label": "Cooperative developer, federation or support network",
@@ -286,7 +286,7 @@
      17
     ]
    ],
-   "map_points": 105
+   "map_points": 107
   },
   "cooperative_finance": {
    "label": "Credit union or cooperative lender",
@@ -406,7 +406,7 @@
      3
     ]
    ],
-   "map_points": 411
+   "map_points": 567
   },
   "behavioral_health": {
    "label": "Mental health or addiction service",
@@ -436,7 +436,7 @@
      8
     ]
    ],
-   "map_points": 957
+   "map_points": 965
   },
   "health_outreach": {
    "label": "Community health worker or health-education group",
@@ -562,7 +562,7 @@
      4
     ]
    ],
-   "map_points": 4932
+   "map_points": 4987
   },
   "food_grower": {
    "label": "Community grower or small-farm group",
@@ -592,7 +592,7 @@
      11
     ]
    ],
-   "map_points": 398
+   "map_points": 412
   },
   "food_distribution": {
    "label": "Food cooperative, hub or market",
@@ -652,7 +652,7 @@
      2
     ]
    ],
-   "map_points": 1894
+   "map_points": 1896
   },
   "compost_reuse": {
    "label": "Composting, repair or reuse group",
@@ -742,7 +742,7 @@
      8
     ]
    ],
-   "map_points": 98
+   "map_points": 100
   },
   "transition_group": {
    "label": "Local transition or sustainability group",
@@ -802,7 +802,7 @@
      1
     ]
    ],
-   "map_points": 54
+   "map_points": 118
   },
   "reentry_support": {
    "label": "Re-entry or post-prison support organization",
