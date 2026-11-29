@@ -51,6 +51,7 @@ POINTS_PATH = os.path.join(MAP_DIR, 'orgs.geojson')
 STATS_PATH = os.path.join(MAP_DIR, 'stats.json')
 CENTROIDS_PATH = os.path.join(MAP_DIR, 'city_centroids.json')
 UNPLACED_PATH = os.path.join(MAP_DIR, 'unplaced.json')
+DISTRICTS_PATH = os.path.join(ROOT, 'data', 'sources', 'uk_postcode_districts.json')
 
 VALID_TIERS = ('A', 'B', 'C', 'D')
 
@@ -154,7 +155,15 @@ def unstack_centroids(features, centroids):
     return kept, moved, dropped
 
 
-def find_defects(features, centroids):
+def load_district_centroids(path=DISTRICTS_PATH):
+    """(lon, lat) of every postcode-district centroid match_charity_register.py places rows on."""
+    if not os.path.exists(path):
+        return set()
+    with open(path, 'r', encoding='utf-8') as f:
+        return {(lon, lat) for lat, lon, _units in json.load(f)['districts'].values()}
+
+
+def find_defects(features, centroids, districts=()):
     """Return (errors, warnings) for the published points."""
     errors, warnings = [], []
     bad_tier = sum(1 for f in features
@@ -168,14 +177,14 @@ def find_defects(features, centroids):
         if n:
             errors.append(f'{n} {cc} features sit on the country centroid {pos}')
 
-    documented = {(c['lon'], c['lat']) for c in centroids}
+    documented = {(c['lon'], c['lat']) for c in centroids} | set(districts)
     shared = Counter(coords(f) for f in features)
     for pos, n in shared.most_common():
         if n <= MAX_SHARED:
             break
         if pos not in documented:
             warnings.append(f'{n} features share {pos}, which is not a '
-                            'documented city centroid')
+                            'documented city or postcode-district centroid')
     return errors, warnings
 
 
@@ -220,7 +229,7 @@ def main(argv=None):
     features = collection['features']
 
     if args.check:
-        errors, warnings = find_defects(features, centroids)
+        errors, warnings = find_defects(features, centroids, load_district_centroids())
         for w in warnings:
             print(f'warning: {w}')
         for e in errors:
