@@ -1,0 +1,9075 @@
+[
+{
+"kept_id": "rec_74b336f2ff6477a5",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_9c02535bb8237dba",
+"evidence": "website",
+"country": "AR",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "org_903459",
+"kept_source": "transition_network",
+"merged_id": "murm_9870fd41506bff71",
+"evidence": "location",
+"country": "AR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_cfbe9920894ff17b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0a9f5dd27de162f1",
+"evidence": "website",
+"country": "AR",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_edaf1727e028b416",
+"kept_source": "murmurations",
+"merged_id": "murm_7519268d5dfaf262",
+"evidence": "location",
+"country": "AR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_80d3113cc2214d39",
+"kept_source": "murmurations",
+"merged_id": "murm_7c02a2ca10d9af7a",
+"evidence": "location",
+"country": "AR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d7b1c696febc7bea",
+"kept_source": "murmurations",
+"merged_id": "murm_8cd0cf3e29bffee5",
+"evidence": "location",
+"country": "AR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fdf834812c665e94",
+"kept_source": "murmurations",
+"merged_id": "murm_9f55205655b14976",
+"evidence": "location",
+"country": "AR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_529e223707e01158",
+"kept_source": "murmurations",
+"merged_id": "murm_0e072e8d1acaa432",
+"evidence": "location",
+"country": "AR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903731",
+"kept_source": "transition_network",
+"merged_id": "murm_968e0680ad58c849",
+"evidence": "location",
+"country": "AT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903476",
+"kept_source": "transition_network",
+"merged_id": "murm_f34d5cc1d685f248",
+"evidence": "location",
+"country": "AT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903484",
+"kept_source": "transition_network",
+"merged_id": "murm_015f6acb8c67a75b",
+"evidence": "location",
+"country": "AT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903508",
+"kept_source": "transition_network",
+"merged_id": "murm_eebed51a9ebb87f5",
+"evidence": "location",
+"country": "AT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903877",
+"kept_source": "transition_network",
+"merged_id": "murm_6c3ad26c0e936631",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903975",
+"kept_source": "transition_network",
+"merged_id": "murm_8d0aa7bc85d24917",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904087",
+"kept_source": "transition_network",
+"merged_id": "murm_d12a5b8cfa9cf811",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903258",
+"kept_source": "transition_network",
+"merged_id": "murm_5c26d2aa0ccfe4af",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904017",
+"kept_source": "transition_network",
+"merged_id": "murm_77d061fc2171dab1",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903903",
+"kept_source": "transition_network",
+"merged_id": "murm_c601697ad8f586b9",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904101",
+"kept_source": "transition_network",
+"merged_id": "murm_d0dea0a7cc66fee6",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903977",
+"kept_source": "transition_network",
+"merged_id": "murm_c03e0ec89cf83451",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903713",
+"kept_source": "transition_network",
+"merged_id": "murm_a09df8f39636efdf",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903932",
+"kept_source": "transition_network",
+"merged_id": "murm_3934ac7cfbffda85",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903332",
+"kept_source": "transition_network",
+"merged_id": "murm_35ae705441b7e7e5",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903556",
+"kept_source": "transition_network",
+"merged_id": "murm_2f9fbbe84204a452",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903629",
+"kept_source": "transition_network",
+"merged_id": "murm_3c850360b621aa5b",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903488",
+"kept_source": "transition_network",
+"merged_id": "murm_23dd5bae38b0dd86",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903244",
+"kept_source": "transition_network",
+"merged_id": "murm_13f240a581054d8f",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903911",
+"kept_source": "transition_network",
+"merged_id": "murm_bedeb2ae8630bd75",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903234",
+"kept_source": "transition_network",
+"merged_id": "murm_624fab2523d6d8b4",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903453",
+"kept_source": "transition_network",
+"merged_id": "murm_d9684ae0e9f5cbd0",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903582",
+"kept_source": "transition_network",
+"merged_id": "murm_9084c5d317a088a3",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903647",
+"kept_source": "transition_network",
+"merged_id": "murm_44fa0f4675058b3d",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903741",
+"kept_source": "transition_network",
+"merged_id": "murm_1425cd5cd2d76947",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903536",
+"kept_source": "transition_network",
+"merged_id": "murm_4ca2c0a9335479bf",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903626",
+"kept_source": "transition_network",
+"merged_id": "murm_750d51d94cf65be6",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903238",
+"kept_source": "transition_network",
+"merged_id": "murm_8b842b776c30f06b",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_5e84c05d7f4b9b22",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0f1391d804440831",
+"evidence": "website",
+"country": "AU",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "org_904035",
+"kept_source": "transition_network",
+"merged_id": "murm_ee413e193338de40",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_90ecbdf4150fd0d4",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_90aa6729d6a32694",
+"evidence": "website",
+"country": "AU",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903828",
+"kept_source": "transition_network",
+"merged_id": "murm_21ed47dc8f1d7608",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903830",
+"kept_source": "transition_network",
+"merged_id": "murm_32dde6d93f153a1f",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903997",
+"kept_source": "transition_network",
+"merged_id": "murm_5627e0fa0c7432f9",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903916",
+"kept_source": "transition_network",
+"merged_id": "murm_5bd186ba0bc6c18b",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_8ccc750211163285",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_ab878d3b7b2c62ce",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "rec_8ccc750211163285",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_c2059b6448b8d394",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "org_903939",
+"kept_source": "transition_network",
+"merged_id": "murm_1ad9aa2c16164b4a",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903641",
+"kept_source": "transition_network",
+"merged_id": "murm_f65a858b9e2b4aa2",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903998",
+"kept_source": "transition_network",
+"merged_id": "murm_f1f13cd7b9e0b623",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903546",
+"kept_source": "transition_network",
+"merged_id": "murm_8b90c6460538db78",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903534",
+"kept_source": "transition_network",
+"merged_id": "murm_c26ec36761ef1211",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_d76bc0609e25058d",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_8093df39d08279eb",
+"evidence": "website",
+"country": "AU",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "org_904029",
+"kept_source": "transition_network",
+"merged_id": "murm_74fa0394ab4f8cd3",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903490",
+"kept_source": "transition_network",
+"merged_id": "murm_ca6b3a70774a1459",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903515",
+"kept_source": "transition_network",
+"merged_id": "murm_803cb0ba60ef362b",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_f6210078fa60116d",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a25de6dffcf1521e",
+"evidence": "website",
+"country": "AU",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903754",
+"kept_source": "transition_network",
+"merged_id": "murm_c0dc96295e944cfa",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_f3bb3dba7779281d",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_05e690585bcf1836",
+"evidence": "website",
+"country": "AU",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "org_903854",
+"kept_source": "transition_network",
+"merged_id": "murm_9db44ff451532a2d",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_9c322b2827084e15",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_6b9473d1ce37e938",
+"evidence": "website",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "org_903846",
+"kept_source": "transition_network",
+"merged_id": "murm_451f06d950ac9a66",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903837",
+"kept_source": "transition_network",
+"merged_id": "murm_296ab67fac43f579",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903812",
+"kept_source": "transition_network",
+"merged_id": "murm_ca9684dd0c9b7ba7",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_484661b8d407942f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_6014083c33498b80",
+"evidence": "website",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "org_903773",
+"kept_source": "transition_network",
+"merged_id": "murm_eccc273c7259a53d",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903517",
+"kept_source": "transition_network",
+"merged_id": "murm_0631525c5105cc47",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903550",
+"kept_source": "transition_network",
+"merged_id": "murm_1b94a224f94d5698",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903607",
+"kept_source": "transition_network",
+"merged_id": "murm_b5d416f26b6fce13",
+"evidence": "location",
+"country": "AU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_af8e114ae1ef8552",
+"kept_source": "murmurations",
+"merged_id": "murm_0926d7dfe77040ba",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "murm_49c4f54f17c3500b",
+"kept_source": "murmurations",
+"merged_id": "murm_0eb58e487c1e6a7e",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d4342b0b3f57c225",
+"kept_source": "murmurations",
+"merged_id": "murm_6ddf8bbf368e60b9",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "murm_5cedb331b38b1eeb",
+"kept_source": "murmurations",
+"merged_id": "murm_0590458ccddb8d72",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "murm_676f88ea8399b7c9",
+"kept_source": "murmurations",
+"merged_id": "murm_03fb92887eb9eb88",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b1cccee59d5e7f5b",
+"kept_source": "murmurations",
+"merged_id": "murm_462bf2f3e1685ae9",
+"evidence": "location",
+"country": "AU",
+"fields_copied": []
+},
+{
+"kept_id": "org_903674",
+"kept_source": "transition_network",
+"merged_id": "murm_cac3525f3fc154b3",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903188",
+"kept_source": "transition_network",
+"merged_id": "murm_4261343ecc4a127e",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903702",
+"kept_source": "transition_network",
+"merged_id": "murm_b23e7ba84ca93fbf",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903796",
+"kept_source": "transition_network",
+"merged_id": "murm_46f498ab204e5dba",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903630",
+"kept_source": "transition_network",
+"merged_id": "murm_e35db945aa124053",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904000",
+"kept_source": "transition_network",
+"merged_id": "murm_af4319d14133cfb6",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_0857ebf20fa98f40",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_765a3ac3e9a30f32",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903866",
+"kept_source": "transition_network",
+"merged_id": "murm_7715f96c71199f5e",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_f208559eb881d2c3",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_87c23de37565e53f",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_e6a639e6bc0f4421",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_9911dca528d74cf6",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_8c03d298ff83b335",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_2fa646f940b1f5d4",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_940a8426477e0c00",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_1ac9895541d04cd4",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903514",
+"kept_source": "transition_network",
+"merged_id": "murm_789d23380739998b",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_0922548c3436c6f3",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_584e1f15636486c9",
+"evidence": "location",
+"country": "BE",
+"fields_copied": []
+},
+{
+"kept_id": "rec_f71df85bc0c9736f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_68c1a367a42e2d69",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903643",
+"kept_source": "transition_network",
+"merged_id": "murm_c12ef1faaff4667d",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903507",
+"kept_source": "transition_network",
+"merged_id": "murm_3de3d0bf2fee1dd0",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_998310c452c00f67",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_d5e16d99b445f417",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_14344b335ca56a05",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_cf77fd4358cfa6c7",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_aaac06134559af34",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_abb1aa67b4725d48",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903727",
+"kept_source": "transition_network",
+"merged_id": "murm_6351f343a53daff1",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903746",
+"kept_source": "transition_network",
+"merged_id": "murm_6d4288d6c1c1bd16",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_52b66ca265ec3499",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_c44989e1ce463ec7",
+"evidence": "website",
+"country": "BE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903670",
+"kept_source": "transition_network",
+"merged_id": "murm_f3f80a7da79102fe",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903753",
+"kept_source": "transition_network",
+"merged_id": "murm_008ecbeb83d65c08",
+"evidence": "location",
+"country": "BE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_6598b26dbb7352fb",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_2fee8179daa81fb8",
+"evidence": "location",
+"country": "BE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_a8288903173208a7",
+"kept_source": "murmurations",
+"merged_id": "murm_5ab05465507f5a79",
+"evidence": "location",
+"country": "BE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_991fdc5dd16e497b",
+"kept_source": "murmurations",
+"merged_id": "murm_95f64e39189a755a",
+"evidence": "location",
+"country": "BG",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fbd9ce66d2ead32a",
+"kept_source": "murmurations",
+"merged_id": "murm_bd0a5b8c7cbdbf9b",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903266",
+"kept_source": "transition_network",
+"merged_id": "murm_5d9f6767e1faa026",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903947",
+"kept_source": "transition_network",
+"merged_id": "murm_a7366dc5adfb1922",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_7f281e8344be501b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_4a20b917edf1f49d",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903559",
+"kept_source": "transition_network",
+"merged_id": "murm_dc477f0d5efb781a",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903579",
+"kept_source": "transition_network",
+"merged_id": "murm_ac5d4a12ed895c47",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903149",
+"kept_source": "transition_network",
+"merged_id": "murm_6ee66828a2cef3c1",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903472",
+"kept_source": "transition_network",
+"merged_id": "murm_e677b635190eac7b",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903243",
+"kept_source": "transition_network",
+"merged_id": "murm_551ed8eba079177e",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903606",
+"kept_source": "transition_network",
+"merged_id": "murm_b7880f54acb2cf71",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903148",
+"kept_source": "transition_network",
+"merged_id": "murm_bb0932d7b9f7b3ce",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903267",
+"kept_source": "transition_network",
+"merged_id": "murm_87d6f34e1cdc4c74",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903322",
+"kept_source": "transition_network",
+"merged_id": "murm_f4d0dae5ea26e50e",
+"evidence": "location",
+"country": "BR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_dc200767262a0b20",
+"kept_source": "murmurations",
+"merged_id": "murm_4b09b0b07be80268",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d84a0af4686ab06d",
+"kept_source": "murmurations",
+"merged_id": "murm_c4994c2797d10cd8",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ba3891a460ee63a8",
+"kept_source": "murmurations",
+"merged_id": "murm_37310188c2722029",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_be03581f0ffbe0b1",
+"kept_source": "murmurations",
+"merged_id": "murm_57c4ee746361c124",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_76f4a029ecfd1b24",
+"kept_source": "murmurations",
+"merged_id": "murm_165798bfd1089269",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c0200d4ac0b4e25c",
+"kept_source": "murmurations",
+"merged_id": "murm_1ecc862e160ad154",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ec7d1a9d62bf27fd",
+"kept_source": "murmurations",
+"merged_id": "murm_71ef06832f0b9383",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_5f36b7d16c2bfdb0",
+"kept_source": "murmurations",
+"merged_id": "murm_48745f46e666d0db",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_adcbeb1ced7af2c0",
+"kept_source": "murmurations",
+"merged_id": "murm_9c200dfb7cf8f100",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_eca5c86fae4e9afc",
+"kept_source": "murmurations",
+"merged_id": "murm_14525451d4874295",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ca0a60de60366bcf",
+"kept_source": "murmurations",
+"merged_id": "murm_c00dcf6b219f1d46",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e4562e1214de6798",
+"kept_source": "murmurations",
+"merged_id": "murm_937d54b748d64a68",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d4f8a1937304c608",
+"kept_source": "murmurations",
+"merged_id": "murm_8c7d49159cf07992",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d521997854195366",
+"kept_source": "murmurations",
+"merged_id": "murm_6cbddf31d9cbf188",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_49f63c129b7d7873",
+"kept_source": "murmurations",
+"merged_id": "murm_475d8cc5ebd0847f",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b8c47615eb357ef2",
+"kept_source": "murmurations",
+"merged_id": "murm_091bc73c348a104d",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ca934e916b54ead8",
+"kept_source": "murmurations",
+"merged_id": "murm_1ceeae8d3bde035c",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_624fdd0f3bf8ab84",
+"kept_source": "murmurations",
+"merged_id": "murm_17dabdedf9e1d7aa",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_96855c9b4c05c2b2",
+"kept_source": "murmurations",
+"merged_id": "murm_6f28db9687bf66bc",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d7d886e5686316ec",
+"kept_source": "murmurations",
+"merged_id": "murm_1b89516436389b2c",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ef407dbc69714cf4",
+"kept_source": "murmurations",
+"merged_id": "murm_6395ef4fbc1654f0",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_8a051c295270d211",
+"kept_source": "murmurations",
+"merged_id": "murm_4cdd8c42303cc81f",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_db08678ec6fc22a7",
+"kept_source": "murmurations",
+"merged_id": "murm_c72016cfe88a57dd",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c1e1a2bcc2c91e72",
+"kept_source": "murmurations",
+"merged_id": "murm_aa8d454ab144b008",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_941fae9c3a8d1a58",
+"kept_source": "murmurations",
+"merged_id": "murm_61b6591f4b34bdf9",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_2db07877a5e93f8c",
+"kept_source": "murmurations",
+"merged_id": "murm_055349cd16a003ec",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_4b3f8c520764d09a",
+"kept_source": "murmurations",
+"merged_id": "murm_1c96f09eded856e8",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c6e57d135d01eb6b",
+"kept_source": "murmurations",
+"merged_id": "murm_430d6a3ed9f46759",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fa5385be1d2d107c",
+"kept_source": "murmurations",
+"merged_id": "murm_0e8c74c24f48e217",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_9d137c96bc8bb03b",
+"kept_source": "murmurations",
+"merged_id": "murm_964e0d1690321a32",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f8778b6e4d5a5edb",
+"kept_source": "murmurations",
+"merged_id": "murm_ad5e1006a5cead6e",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_cb4403842e691a29",
+"kept_source": "murmurations",
+"merged_id": "murm_a02e093861a65996",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e0126765f1e02d8d",
+"kept_source": "murmurations",
+"merged_id": "murm_1184b56f328ea48b",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f3d0590938f12e9b",
+"kept_source": "murmurations",
+"merged_id": "murm_60dea8e22a241e55",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_76cf43bc98d88dee",
+"kept_source": "murmurations",
+"merged_id": "murm_404274f2b423239d",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_8c8429798fccb304",
+"kept_source": "murmurations",
+"merged_id": "murm_0c02fb776a653ae8",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_86b9d74f9e2cba61",
+"kept_source": "murmurations",
+"merged_id": "murm_1a0fc1466dfe4592",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c822ea08634b0bf0",
+"kept_source": "murmurations",
+"merged_id": "murm_9d32aec9107784f6",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e426192693c5f55c",
+"kept_source": "murmurations",
+"merged_id": "murm_cfb5472eb1a45927",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ae8fcef70a1fd47a",
+"kept_source": "murmurations",
+"merged_id": "murm_851dec5457762164",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c82294559ec26713",
+"kept_source": "murmurations",
+"merged_id": "murm_7544c12173a79616",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fcc1d906aa1d0813",
+"kept_source": "murmurations",
+"merged_id": "murm_ec863eb1ca2a5aeb",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_39f52c345565e4d9",
+"kept_source": "murmurations",
+"merged_id": "murm_012448eebf2bade3",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b23d3924cba57f9b",
+"kept_source": "murmurations",
+"merged_id": "murm_566eebbac595bb77",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_3ac9676d2d14d0a6",
+"kept_source": "murmurations",
+"merged_id": "murm_1162d1901c5b14b5",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ccae2b5c606eb25e",
+"kept_source": "murmurations",
+"merged_id": "murm_c962cee716010988",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_96402a3e24e1fc30",
+"kept_source": "murmurations",
+"merged_id": "murm_6a0bfb9f75d58316",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_83050471a2d4fdce",
+"kept_source": "murmurations",
+"merged_id": "murm_2abf98e40b9a72c3",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_3ef45dd314458093",
+"kept_source": "murmurations",
+"merged_id": "murm_04d7cc581cb93ef7",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b8d064ae93565292",
+"kept_source": "murmurations",
+"merged_id": "murm_b7e5151b708daff1",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fd2177b1ca6c97c5",
+"kept_source": "murmurations",
+"merged_id": "murm_2a0d96bfd76c88c9",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fc7a8c37df88fcef",
+"kept_source": "murmurations",
+"merged_id": "murm_bdd9e8ed902e16a2",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_8ea60762d9ef88e4",
+"kept_source": "murmurations",
+"merged_id": "murm_78ac6c6513e00a93",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_dc73231f9613560b",
+"kept_source": "murmurations",
+"merged_id": "murm_15522c9d4e283323",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_da33e53db2f432f4",
+"kept_source": "murmurations",
+"merged_id": "murm_2c95918821282904",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_8a2df0ea2a46fe07",
+"kept_source": "murmurations",
+"merged_id": "murm_5d2ed8294f492f58",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ac34e7e2fc3ab830",
+"kept_source": "murmurations",
+"merged_id": "murm_1cc894059e5d0035",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ab035e3321d3bd67",
+"kept_source": "murmurations",
+"merged_id": "murm_25401a0e37723755",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b834fbf6129fe4a4",
+"kept_source": "murmurations",
+"merged_id": "murm_7ab71190ef844805",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fbcda2b01288f4f6",
+"kept_source": "murmurations",
+"merged_id": "murm_2ae9a7d38cb28c2a",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_3ac1be8e01999c79",
+"kept_source": "murmurations",
+"merged_id": "murm_2d033db21ff1c5bc",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e5e71545998f40bd",
+"kept_source": "murmurations",
+"merged_id": "murm_9ce1d316ac974557",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b4d4ac1edb1fb0d4",
+"kept_source": "murmurations",
+"merged_id": "murm_62e8ec710ab1140b",
+"evidence": "location",
+"country": "BR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f6939075a41ddff9",
+"kept_source": "murmurations",
+"merged_id": "murm_d4b4ec11cc22900e",
+"evidence": "location",
+"country": "BZ",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f6939075a41ddff9",
+"kept_source": "murmurations",
+"merged_id": "murm_bba94bbe0ade26d6",
+"evidence": "location",
+"country": "BZ",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f6939075a41ddff9",
+"kept_source": "murmurations",
+"merged_id": "murm_8f49324d97f2fc6b",
+"evidence": "location",
+"country": "BZ",
+"fields_copied": []
+},
+{
+"kept_id": "org_903732",
+"kept_source": "transition_network",
+"merged_id": "murm_09a74d9273faa4ad",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903787",
+"kept_source": "transition_network",
+"merged_id": "murm_817671b719d3e450",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903371",
+"kept_source": "transition_network",
+"merged_id": "murm_5cddecf9032573c7",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903605",
+"kept_source": "transition_network",
+"merged_id": "murm_c403229760602228",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903662",
+"kept_source": "transition_network",
+"merged_id": "murm_001c5c2c0882b065",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903993",
+"kept_source": "transition_network",
+"merged_id": "murm_45a6d283c60d883d",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903135",
+"kept_source": "transition_network",
+"merged_id": "murm_647aebec4260c3b2",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903959",
+"kept_source": "transition_network",
+"merged_id": "murm_8dc00d5c0203ded7",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903493",
+"kept_source": "transition_network",
+"merged_id": "murm_8bdbda79be328e4c",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903501",
+"kept_source": "transition_network",
+"merged_id": "murm_a2288f6d82eb0d2b",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903968",
+"kept_source": "transition_network",
+"merged_id": "murm_dee45214965fea40",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903973",
+"kept_source": "transition_network",
+"merged_id": "murm_56ae88c58e487d72",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903442",
+"kept_source": "transition_network",
+"merged_id": "murm_e14f6ecbde99aa84",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903882",
+"kept_source": "transition_network",
+"merged_id": "murm_583c3ec8ef0d08b5",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903473",
+"kept_source": "transition_network",
+"merged_id": "murm_efc4ff2ebac22aa1",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903690",
+"kept_source": "transition_network",
+"merged_id": "murm_61bdd06ebe01efed",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903708",
+"kept_source": "transition_network",
+"merged_id": "murm_7eabea882132e6b5",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903545",
+"kept_source": "transition_network",
+"merged_id": "murm_2606bdf8f9a9952a",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903986",
+"kept_source": "transition_network",
+"merged_id": "murm_3f5ff67edbd938a5",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903758",
+"kept_source": "transition_network",
+"merged_id": "murm_e4cb34333a61a076",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903951",
+"kept_source": "transition_network",
+"merged_id": "murm_63ddf7e727477ee9",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903778",
+"kept_source": "transition_network",
+"merged_id": "murm_9a8a7a0a107e5582",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903895",
+"kept_source": "transition_network",
+"merged_id": "murm_4074ebcc3e60fa80",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903474",
+"kept_source": "transition_network",
+"merged_id": "murm_2e8bca2dcb94570a",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903766",
+"kept_source": "transition_network",
+"merged_id": "murm_5aac23e35571c18f",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_48cd88b61b341e27",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_8d9eed849844034a",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_33b7120e9be818bf",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_5d4cc228a99ca0ef",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903897",
+"kept_source": "transition_network",
+"merged_id": "murm_53d059625e15ba76",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903818",
+"kept_source": "transition_network",
+"merged_id": "murm_97dc95a159d29e8b",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904004",
+"kept_source": "transition_network",
+"merged_id": "murm_253abc986a4e633d",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_58ee5862042c7dda",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_87234ad3b734a27a",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903823",
+"kept_source": "transition_network",
+"merged_id": "murm_734057e268e26fe2",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_48b7244f007eb0f3",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_aef8079c9e0c4fb4",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_9310d8e543f09615",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_67097779636a97e2",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "rec_d40b2db62b3cf60e",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_808c84fb3ccb09cc",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "org_903492",
+"kept_source": "transition_network",
+"merged_id": "murm_b0aa44326910ed61",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_072f2e2d10767b4f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_3f7ca2add1cf1b7c",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "org_903755",
+"kept_source": "transition_network",
+"merged_id": "murm_f087b149404c0c7f",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_6524a35fa74d814f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0cd34f38dad733bf",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "org_903677",
+"kept_source": "transition_network",
+"merged_id": "murm_4fe2fc849a8c23f6",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903875",
+"kept_source": "transition_network",
+"merged_id": "murm_8081995350d55a5e",
+"evidence": "location",
+"country": "CA",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_d4209242ab04d9ac",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_75a66a52d69d7205",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_4bcc2216359c52b3",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_5dc091b2a814339d",
+"evidence": "website",
+"country": "CA",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "murm_5cbbf915751e2797",
+"kept_source": "murmurations",
+"merged_id": "murm_5145170ce1f93011",
+"evidence": "location",
+"country": "CA",
+"fields_copied": []
+},
+{
+"kept_id": "org_903272",
+"kept_source": "transition_network",
+"merged_id": "murm_66d7ba9cd12fbfbe",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903539",
+"kept_source": "transition_network",
+"merged_id": "murm_9acc75297f9c65d2",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903255",
+"kept_source": "transition_network",
+"merged_id": "murm_c03eac6acfb3c55f",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903252",
+"kept_source": "transition_network",
+"merged_id": "murm_39fff61d84175d27",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903227",
+"kept_source": "transition_network",
+"merged_id": "murm_ac8ca161a910c3f7",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903268",
+"kept_source": "transition_network",
+"merged_id": "murm_ebbbbe316bc71ff4",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903532",
+"kept_source": "transition_network",
+"merged_id": "murm_bef0a9e1d9d5cbc7",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903478",
+"kept_source": "transition_network",
+"merged_id": "murm_b5061036d16853e3",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903233",
+"kept_source": "transition_network",
+"merged_id": "murm_3ffc5493a26d481d",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903254",
+"kept_source": "transition_network",
+"merged_id": "murm_81fa8a3004609e05",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903276",
+"kept_source": "transition_network",
+"merged_id": "murm_3d86bd37cd7b20b6",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903240",
+"kept_source": "transition_network",
+"merged_id": "murm_b42317d88d77bec1",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903273",
+"kept_source": "transition_network",
+"merged_id": "murm_0fd4ac02d48de89d",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903242",
+"kept_source": "transition_network",
+"merged_id": "murm_b42fa7782f906534",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903120",
+"kept_source": "transition_network",
+"merged_id": "murm_72ae283ea1b94555",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903443",
+"kept_source": "transition_network",
+"merged_id": "murm_1564476665193daa",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903280",
+"kept_source": "transition_network",
+"merged_id": "murm_f43275c1fce35739",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903566",
+"kept_source": "transition_network",
+"merged_id": "murm_d1c440a026e25dd6",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903526",
+"kept_source": "transition_network",
+"merged_id": "murm_85b062fcfd6f0d40",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_4ccb4214209973d9",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_07fe5088261ddbf1",
+"evidence": "website",
+"country": "CH",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903540",
+"kept_source": "transition_network",
+"merged_id": "murm_e202cfec93b790d3",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903275",
+"kept_source": "transition_network",
+"merged_id": "murm_3b27c96fac2a5383",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903178",
+"kept_source": "transition_network",
+"merged_id": "murm_fc7b95b0b6459e74",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_7f1679ee3ed148cd",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_00a8300ffdd99f8f",
+"evidence": "location",
+"country": "CH",
+"fields_copied": []
+},
+{
+"kept_id": "org_903279",
+"kept_source": "transition_network",
+"merged_id": "murm_f631d5b946d8f5ac",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903247",
+"kept_source": "transition_network",
+"merged_id": "murm_5da77a865fb7ee96",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903247",
+"kept_source": "transition_network",
+"merged_id": "murm_9b0fc6c9e1363c35",
+"evidence": "location",
+"country": "CH",
+"fields_copied": []
+},
+{
+"kept_id": "org_903262",
+"kept_source": "transition_network",
+"merged_id": "murm_f16056e4a5d16706",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903263",
+"kept_source": "transition_network",
+"merged_id": "murm_bf1268756f7385bb",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903259",
+"kept_source": "transition_network",
+"merged_id": "murm_3225ae4188796560",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903339",
+"kept_source": "transition_network",
+"merged_id": "murm_f3bb057a220c5174",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903463",
+"kept_source": "transition_network",
+"merged_id": "murm_38c37436abc39be3",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903477",
+"kept_source": "transition_network",
+"merged_id": "murm_5134114099a5ee9a",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903251",
+"kept_source": "transition_network",
+"merged_id": "murm_9ad010e17c0b4fc1",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903636",
+"kept_source": "transition_network",
+"merged_id": "murm_1e48fea1546d38b9",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903518",
+"kept_source": "transition_network",
+"merged_id": "murm_11fa46f357989ed6",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_7aadcd3728f4e5eb",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a580c2640df5e4da",
+"evidence": "website",
+"country": "CH",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903336",
+"kept_source": "transition_network",
+"merged_id": "murm_d3b137a2b089d8d1",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903567",
+"kept_source": "transition_network",
+"merged_id": "murm_e67229317b1446e4",
+"evidence": "location",
+"country": "CH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_d89db7b5879aa364",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_c86b370b4f59e8e3",
+"evidence": "location",
+"country": "CH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f284cd4c9ab65991",
+"kept_source": "murmurations",
+"merged_id": "murm_09daafb44bf08cbc",
+"evidence": "location",
+"country": "CH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ebb08119a7eccd55",
+"kept_source": "murmurations",
+"merged_id": "murm_78dda479b24325c2",
+"evidence": "location",
+"country": "CI",
+"fields_copied": []
+},
+{
+"kept_id": "org_903586",
+"kept_source": "transition_network",
+"merged_id": "murm_6528ea4b58942b19",
+"evidence": "location",
+"country": "CL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903355",
+"kept_source": "transition_network",
+"merged_id": "murm_5fc2f2753a857ad5",
+"evidence": "location",
+"country": "CL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903318",
+"kept_source": "transition_network",
+"merged_id": "murm_d2dcdadf4a373669",
+"evidence": "location",
+"country": "CL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903138",
+"kept_source": "transition_network",
+"merged_id": "murm_709e6692a42b5760",
+"evidence": "location",
+"country": "CL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903356",
+"kept_source": "transition_network",
+"merged_id": "murm_08cadf3b2331ec12",
+"evidence": "location",
+"country": "CL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_fcb52e396711a5fe",
+"kept_source": "murmurations",
+"merged_id": "murm_bb111d45ee63d542",
+"evidence": "location",
+"country": "CM",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fcb52e396711a5fe",
+"kept_source": "murmurations",
+"merged_id": "murm_b70e394cfece7368",
+"evidence": "location",
+"country": "CM",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d2b3e80aeae3a29f",
+"kept_source": "murmurations",
+"merged_id": "murm_5d3106c84e0f93cf",
+"evidence": "location",
+"country": "CM",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b563618bd28d9f7b",
+"kept_source": "murmurations",
+"merged_id": "murm_99a30d1b2b170dc9",
+"evidence": "location",
+"country": "CO",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ed0a96549a19da3c",
+"kept_source": "murmurations",
+"merged_id": "murm_a3ff8390e7f5a0a4",
+"evidence": "location",
+"country": "CR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d3968e69912563b9",
+"kept_source": "murmurations",
+"merged_id": "murm_8cc9ae8ef0872900",
+"evidence": "location",
+"country": "CR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903757",
+"kept_source": "transition_network",
+"merged_id": "murm_05325f814f24e74b",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903458",
+"kept_source": "transition_network",
+"merged_id": "murm_959e23e73a9f7431",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903800",
+"kept_source": "transition_network",
+"merged_id": "murm_23b2960a293f37b9",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903638",
+"kept_source": "transition_network",
+"merged_id": "murm_003f15c6882d55af",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903851",
+"kept_source": "transition_network",
+"merged_id": "murm_8e91cc002d458e16",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_46a9361a26770347",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_cca046ebc5fdd2e7",
+"evidence": "website",
+"country": "DE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903913",
+"kept_source": "transition_network",
+"merged_id": "murm_916adb8c465ff641",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903819",
+"kept_source": "transition_network",
+"merged_id": "murm_af35bc358a226a2a",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903961",
+"kept_source": "transition_network",
+"merged_id": "murm_4fb522602943602c",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_8efc79de41101f23",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_d2d1e6edd5621f32",
+"evidence": "location",
+"country": "DE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903695",
+"kept_source": "transition_network",
+"merged_id": "murm_2c5666819960d2d8",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903863",
+"kept_source": "transition_network",
+"merged_id": "murm_be392fbe345d8276",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903639",
+"kept_source": "transition_network",
+"merged_id": "murm_7b94110fe8125872",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903292",
+"kept_source": "transition_network",
+"merged_id": "murm_b8462e0c003e3319",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903697",
+"kept_source": "transition_network",
+"merged_id": "murm_02ad0fe5d5554b60",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_d659e3baa8063b6a",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_20422023d6cf8076",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903510",
+"kept_source": "transition_network",
+"merged_id": "murm_4cc5a7aa7869fdca",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903306",
+"kept_source": "transition_network",
+"merged_id": "murm_32e845ed044b802f",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_2cea753f83907e02",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_134c86d2358c852e",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_c388135a07ea4be8",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_7949c0dc28a650f9",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_3a81809d1f4bbdc4",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_dbfb70fccc6db08f",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903682",
+"kept_source": "transition_network",
+"merged_id": "murm_2b5db09cb4705242",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903962",
+"kept_source": "transition_network",
+"merged_id": "murm_83f9e95adeb7dee8",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_706e6803c71d9471",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_24b184b9dc9b7149",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903569",
+"kept_source": "transition_network",
+"merged_id": "murm_24ee62e7a123dae5",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_09d337a9230db99e",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_36a27b1a3dffc750",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903303",
+"kept_source": "transition_network",
+"merged_id": "murm_9c8836ad33e5a718",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903312",
+"kept_source": "transition_network",
+"merged_id": "murm_f508a600f2652e2b",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_caff97446380f544",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_98ad65f542247551",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903232",
+"kept_source": "transition_network",
+"merged_id": "murm_b14cdfc942cd0108",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_813487525d925816",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_75cf25295d0298a0",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903614",
+"kept_source": "transition_network",
+"merged_id": "murm_197feae9c7034c85",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903549",
+"kept_source": "transition_network",
+"merged_id": "murm_e9af0078f751ff26",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903506",
+"kept_source": "transition_network",
+"merged_id": "murm_b871a917b18050b4",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_ce4723479c877bc1",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_058fbe338a41d9f8",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903585",
+"kept_source": "transition_network",
+"merged_id": "murm_0c3512b8af5876b3",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903246",
+"kept_source": "transition_network",
+"merged_id": "murm_6290a0886c44fcb2",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903499",
+"kept_source": "transition_network",
+"merged_id": "murm_f191b6af33725017",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_b26c02c117e8fe01",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_acb5453483ba5a58",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_1f941fd1a03bbf54",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a00b9da00d74c529",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_644c8116f209afa1",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_6dabc71c4dc819c1",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_f37d322b6798ee94",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a5fe4c467f525bb0",
+"evidence": "website",
+"country": "DE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903663",
+"kept_source": "transition_network",
+"merged_id": "murm_a3e7565d9872f9de",
+"evidence": "location",
+"country": "DE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903328",
+"kept_source": "transition_network",
+"merged_id": "murm_935d72fb55cb4c63",
+"evidence": "location",
+"country": "DK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903525",
+"kept_source": "transition_network",
+"merged_id": "murm_8a1bb378eaeaf93f",
+"evidence": "location",
+"country": "DK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903163",
+"kept_source": "transition_network",
+"merged_id": "murm_976f16e8ad86a8aa",
+"evidence": "location",
+"country": "DK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903847",
+"kept_source": "transition_network",
+"merged_id": "murm_c5d62fa6586a6832",
+"evidence": "location",
+"country": "DK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903581",
+"kept_source": "transition_network",
+"merged_id": "murm_6241384cfa9f7fed",
+"evidence": "location",
+"country": "DK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903457",
+"kept_source": "transition_network",
+"merged_id": "murm_9b5273bfaef7245b",
+"evidence": "location",
+"country": "DK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_bb831f7d3434b3fe",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_76d58f72b0681fe7",
+"evidence": "website",
+"country": "DK",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "rec_a4200c8d2c9f8e18",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_307fcec1ece670d2",
+"evidence": "location",
+"country": "DK",
+"fields_copied": []
+},
+{
+"kept_id": "rec_6329b1cfaee609c1",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_f071753d8dd66157",
+"evidence": "website",
+"country": "DK",
+"fields_copied": []
+},
+{
+"kept_id": "murm_357496987434f8aa",
+"kept_source": "murmurations",
+"merged_id": "murm_26ecc9eefc8e858b",
+"evidence": "location",
+"country": "DK",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d91347284c15e056",
+"kept_source": "murmurations",
+"merged_id": "murm_186cf0f51806a650",
+"evidence": "location",
+"country": "DZ",
+"fields_copied": []
+},
+{
+"kept_id": "murm_2de39380d8416400",
+"kept_source": "murmurations",
+"merged_id": "murm_0d9e704bb6edf8c7",
+"evidence": "location",
+"country": "EC",
+"fields_copied": []
+},
+{
+"kept_id": "org_903619",
+"kept_source": "transition_network",
+"merged_id": "murm_314bda9929ccfc05",
+"evidence": "location",
+"country": "EE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903194",
+"kept_source": "transition_network",
+"merged_id": "murm_e84dc7c62a7cfb30",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903703",
+"kept_source": "transition_network",
+"merged_id": "murm_0a210641a70837fb",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903657",
+"kept_source": "transition_network",
+"merged_id": "murm_fa7e6d2c1990bcb0",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903139",
+"kept_source": "transition_network",
+"merged_id": "murm_65a63c7b73a657e8",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903248",
+"kept_source": "transition_network",
+"merged_id": "murm_e64e400485068797",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903596",
+"kept_source": "transition_network",
+"merged_id": "murm_de55cb9860d8aef3",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903230",
+"kept_source": "transition_network",
+"merged_id": "murm_b271f98e74242260",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_f9549d520ce97026",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_5ce9c2da3338182e",
+"evidence": "website",
+"country": "ES",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "org_903902",
+"kept_source": "transition_network",
+"merged_id": "murm_5343645fd53a8954",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903439",
+"kept_source": "transition_network",
+"merged_id": "murm_3c7c2f0a0e272bac",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903706",
+"kept_source": "transition_network",
+"merged_id": "murm_7954df628bc74f84",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903860",
+"kept_source": "transition_network",
+"merged_id": "murm_9ed68b7a5685d902",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903293",
+"kept_source": "transition_network",
+"merged_id": "murm_f670742aea190381",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_cc79f412bef5517b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_cdddd79fd1f63efd",
+"evidence": "website",
+"country": "ES",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_4939a5efb3242e84",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_36e95bf34dd10250",
+"evidence": "website",
+"country": "ES",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903158",
+"kept_source": "transition_network",
+"merged_id": "murm_ff90a9ac0e0bfc56",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903427",
+"kept_source": "transition_network",
+"merged_id": "murm_8689f185f58fd630",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903599",
+"kept_source": "transition_network",
+"merged_id": "murm_2c8ea6fb36e8b826",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903541",
+"kept_source": "transition_network",
+"merged_id": "murm_b5fb6bbd545763d4",
+"evidence": "location",
+"country": "ES",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_bc0693567cf70259",
+"kept_source": "murmurations",
+"merged_id": "murm_6ff793a104b8e188",
+"evidence": "location",
+"country": "ES",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fa73b2242f82951b",
+"kept_source": "murmurations",
+"merged_id": "murm_1227021e5d7de7bc",
+"evidence": "location",
+"country": "ES",
+"fields_copied": []
+},
+{
+"kept_id": "murm_89e865dab6db6ff7",
+"kept_source": "murmurations",
+"merged_id": "murm_475cdef7536cc802",
+"evidence": "location",
+"country": "ES",
+"fields_copied": []
+},
+{
+"kept_id": "org_903225",
+"kept_source": "transition_network",
+"merged_id": "murm_0135363b70f2f1ad",
+"evidence": "location",
+"country": "FI",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903195",
+"kept_source": "transition_network",
+"merged_id": "murm_443ee3e15c220c29",
+"evidence": "location",
+"country": "FI",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903498",
+"kept_source": "transition_network",
+"merged_id": "murm_aa6924d8ff8d0b58",
+"evidence": "location",
+"country": "FI",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_9aee37bcfeec1fa0",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_bd69eb25a586be6f",
+"evidence": "website",
+"country": "FI",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_902272",
+"kept_source": "susy_map",
+"merged_id": "murm_56301b1f2bcbbabd",
+"evidence": "location",
+"country": "FI",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_72b50538f2980925",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_b789f1291dc54ec6",
+"evidence": "website",
+"country": "FI",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "murm_f313c06f8dedda5a",
+"kept_source": "murmurations",
+"merged_id": "murm_60f8b35fc8c84bdf",
+"evidence": "location",
+"country": "FI",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d30231334345780a",
+"kept_source": "murmurations",
+"merged_id": "murm_7b95af96e8c142bd",
+"evidence": "location",
+"country": "FI",
+"fields_copied": []
+},
+{
+"kept_id": "org_903890",
+"kept_source": "transition_network",
+"merged_id": "murm_03850612735f81f3",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903616",
+"kept_source": "transition_network",
+"merged_id": "murm_e5756c79358a154c",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903790",
+"kept_source": "transition_network",
+"merged_id": "murm_f444636798bcc325",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903845",
+"kept_source": "transition_network",
+"merged_id": "murm_9a73fbba4d183aca",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903676",
+"kept_source": "transition_network",
+"merged_id": "murm_4e92d5ddd7b3bddc",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903157",
+"kept_source": "transition_network",
+"merged_id": "murm_149a1a28090c21ae",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903386",
+"kept_source": "transition_network",
+"merged_id": "murm_9469eeb1a99a31d2",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_5f02c6b498bd4b53",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_3c9ca69bda23f72d",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903173",
+"kept_source": "transition_network",
+"merged_id": "murm_3bf57fb6a6699f56",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903461",
+"kept_source": "transition_network",
+"merged_id": "murm_b9c5e5b32ec06095",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903114",
+"kept_source": "transition_network",
+"merged_id": "murm_0544c90df61a5978",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_486eed330ab5c43a",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_89ee8c4768897605",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903310",
+"kept_source": "transition_network",
+"merged_id": "murm_cdeb11fc75ac5fb4",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903156",
+"kept_source": "transition_network",
+"merged_id": "murm_216837ac4dba2431",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903223",
+"kept_source": "transition_network",
+"merged_id": "murm_b7664d6dce0f3d29",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903385",
+"kept_source": "transition_network",
+"merged_id": "murm_268c6b49c14b7bb8",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903390",
+"kept_source": "transition_network",
+"merged_id": "murm_d3dd5e360568818f",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903661",
+"kept_source": "transition_network",
+"merged_id": "murm_0df81ac7847e117d",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903321",
+"kept_source": "transition_network",
+"merged_id": "murm_12ffe683ce75b710",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_61cbd2ee2660f555",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_db01429231dce39e",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "rec_9313d2d8375c1c92",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_58fe4119a543ff71",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903389",
+"kept_source": "transition_network",
+"merged_id": "murm_5676b76fbf07b0d4",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903224",
+"kept_source": "transition_network",
+"merged_id": "murm_8e8ba416ec7cb55f",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903502",
+"kept_source": "transition_network",
+"merged_id": "murm_6bd9458aa98c0d99",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903479",
+"kept_source": "transition_network",
+"merged_id": "murm_07b75baef371f93d",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903388",
+"kept_source": "transition_network",
+"merged_id": "murm_4dadc22f1c37345c",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903868",
+"kept_source": "transition_network",
+"merged_id": "murm_99431bd383e8d417",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903376",
+"kept_source": "transition_network",
+"merged_id": "murm_8979e91c36c3db4a",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_5c8b854ae884fe35",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_78c031d00ba77341",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903538",
+"kept_source": "transition_network",
+"merged_id": "murm_9fe8facd14148eed",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903481",
+"kept_source": "transition_network",
+"merged_id": "murm_df45e710b10c91c2",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903379",
+"kept_source": "transition_network",
+"merged_id": "murm_b785d2708cc31601",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903380",
+"kept_source": "transition_network",
+"merged_id": "murm_af032476132409fb",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903910",
+"kept_source": "transition_network",
+"merged_id": "murm_4e668505a4892c62",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903222",
+"kept_source": "transition_network",
+"merged_id": "murm_bae1dc70060beaa6",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903334",
+"kept_source": "transition_network",
+"merged_id": "murm_7cd338d1d5dbbd8f",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903404",
+"kept_source": "transition_network",
+"merged_id": "murm_47b89b0d9a207da7",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_65a0f024284e3fe3",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_291bfab909ce0e05",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903349",
+"kept_source": "transition_network",
+"merged_id": "murm_11244d4e4ca33229",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903172",
+"kept_source": "transition_network",
+"merged_id": "murm_21a8a6e9cef9cde5",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_08a16a86b76c8423",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0727406a7662e984",
+"evidence": "website",
+"country": "FR",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903360",
+"kept_source": "transition_network",
+"merged_id": "murm_9896369a3e536b1c",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_8e888b8733de2f83",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_f77657a727a8ebda",
+"evidence": "website",
+"country": "FR",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903623",
+"kept_source": "transition_network",
+"merged_id": "murm_d096f3e2492435ee",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903543",
+"kept_source": "transition_network",
+"merged_id": "murm_5db2c0944b2c1235",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903460",
+"kept_source": "transition_network",
+"merged_id": "murm_210b37f66e4882d5",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_25bcfc91ffa4f3dc",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_3ee58b5060ee6700",
+"evidence": "website",
+"country": "FR",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903609",
+"kept_source": "transition_network",
+"merged_id": "murm_9d4c98e4c901499e",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903372",
+"kept_source": "transition_network",
+"merged_id": "murm_e7c5e91379e980a8",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_beba4c04577bd59b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_1327b7d6f5bfa50a",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903429",
+"kept_source": "transition_network",
+"merged_id": "murm_d16d2cb20b229df9",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_a2ccdcbf7dd2c331",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_b704c599e0496bd0",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903378",
+"kept_source": "transition_network",
+"merged_id": "murm_4d2a92b405d1d304",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_e0f9fc7d5ca92d6f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_1777e91caeb1fe8e",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "rec_7d9742dcaae958d4",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_e894ba1389bd7b84",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903891",
+"kept_source": "transition_network",
+"merged_id": "murm_6d36b944a3fb95f0",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_955787abf2e3ce76",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_2ed6f6007486d0fb",
+"evidence": "website",
+"country": "FR",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903338",
+"kept_source": "transition_network",
+"merged_id": "murm_6d628bf97850055f",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903494",
+"kept_source": "transition_network",
+"merged_id": "murm_f846c18b4b5a1a0c",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903869",
+"kept_source": "transition_network",
+"merged_id": "murm_8d7a7ba987e0e16f",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903354",
+"kept_source": "transition_network",
+"merged_id": "murm_92caa3adbdd40a5d",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903366",
+"kept_source": "transition_network",
+"merged_id": "murm_64e2b5eab1c3e0f9",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903351",
+"kept_source": "transition_network",
+"merged_id": "murm_a0a13079085dd4d3",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903161",
+"kept_source": "transition_network",
+"merged_id": "murm_097d163edaa88289",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_536c782b73bba2d5",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_198d7e43d70608c0",
+"evidence": "website",
+"country": "FR",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903565",
+"kept_source": "transition_network",
+"merged_id": "murm_f9057f0851845ca1",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903291",
+"kept_source": "transition_network",
+"merged_id": "murm_b74a6c700e0a392f",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903748",
+"kept_source": "transition_network",
+"merged_id": "murm_dde1893ebf189a7d",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903747",
+"kept_source": "transition_network",
+"merged_id": "murm_202999068af8a45b",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903174",
+"kept_source": "transition_network",
+"merged_id": "murm_a743c40962dc4499",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_963c66ce27e5c96b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_89846efbdf63fc95",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903583",
+"kept_source": "transition_network",
+"merged_id": "murm_ebb92cdf9997d7ed",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903717",
+"kept_source": "transition_network",
+"merged_id": "murm_9cc94cff54066743",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903361",
+"kept_source": "transition_network",
+"merged_id": "murm_6dd5f5c94fc76454",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_bf20170e787b1009",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_2acc133da0f63460",
+"evidence": "website",
+"country": "FR",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903622",
+"kept_source": "transition_network",
+"merged_id": "murm_7324f9104245b128",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903827",
+"kept_source": "transition_network",
+"merged_id": "murm_50a62172e549f132",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903375",
+"kept_source": "transition_network",
+"merged_id": "murm_82ed1221d39d8beb",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903345",
+"kept_source": "transition_network",
+"merged_id": "murm_c6714ed372348416",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_e528e78456fcaab7",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_7462304c273fdbb5",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903387",
+"kept_source": "transition_network",
+"merged_id": "murm_b7307b3ef9f29c52",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_c2d463a9ed113460",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_ad2fd04d003bc425",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c3b6a8e42be1cfc7",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0bcfef8fcdae5e69",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "rec_300752763a6ae99d",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a2c64f7350ef6eef",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903633",
+"kept_source": "transition_network",
+"merged_id": "murm_6a2157ba9d588b61",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903426",
+"kept_source": "transition_network",
+"merged_id": "murm_27ea660a437049be",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903450",
+"kept_source": "transition_network",
+"merged_id": "murm_e06b1995eff302e1",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_5b082924fa004bed",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_32ba6e3c9dc07abe",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903344",
+"kept_source": "transition_network",
+"merged_id": "murm_86f3835f4d1652b6",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903804",
+"kept_source": "transition_network",
+"merged_id": "murm_4377f9acfc078fd7",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903709",
+"kept_source": "transition_network",
+"merged_id": "murm_cba2363126ef3e3c",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903369",
+"kept_source": "transition_network",
+"merged_id": "murm_d55abb7d9bd1b712",
+"evidence": "location",
+"country": "FR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_f252ed1fbe4b6dd5",
+"kept_source": "murmurations",
+"merged_id": "murm_0e90cb4a65cd47e6",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_bcdad2def412fedc",
+"kept_source": "murmurations",
+"merged_id": "murm_a649f161bac8d8d6",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_a4d7976652825e44",
+"kept_source": "murmurations",
+"merged_id": "murm_0b59bf6571b009eb",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d02a0e703f5f3694",
+"kept_source": "murmurations",
+"merged_id": "murm_3b1ce85cf88f9bce",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c770ad66209ec9b1",
+"kept_source": "murmurations",
+"merged_id": "murm_3e9468d22e9ad5a8",
+"evidence": "location",
+"country": "FR",
+"fields_copied": []
+},
+{
+"kept_id": "org_764797",
+"kept_source": "construction_coops",
+"merged_id": "murm_1437f72a6f0dd0bd",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903211",
+"kept_source": "transition_network",
+"merged_id": "murm_24892038c365c531",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_764818",
+"kept_source": "construction_coops",
+"merged_id": "murm_0b1aaacf32d8a9e9",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_764352",
+"kept_source": "wikidata_land_trusts",
+"merged_id": "murm_556bbcfc73685ba8",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903219",
+"kept_source": "transition_network",
+"merged_id": "murm_e5aa84644ad2d369",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_6adf42376f84ba54",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_3e36f08bd823fe5d",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_607ce0b6cc7e7fa2",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_bd638d5bc43ba1e2",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_9516c5777e3cf522",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_e7765b68069f73d7",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "rec_ae224adf494a7daf",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_5a30517630ca73db",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903256",
+"kept_source": "transition_network",
+"merged_id": "murm_f156b67e5e698b9b",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903879",
+"kept_source": "transition_network",
+"merged_id": "murm_a0ebef7247849da3",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_902776",
+"kept_source": "susy_map",
+"merged_id": "murm_46ae2957201c96c5",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_902793",
+"kept_source": "susy_map",
+"merged_id": "murm_5e64cf99d7c5d07b",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "rec_691e88761d1f9298",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_8f2d7680b7b5440e",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_764340",
+"kept_source": "wikidata_land_trusts",
+"merged_id": "murm_fd220c453f96ce8e",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_764559",
+"kept_source": "wikidata_land_trusts",
+"merged_id": "murm_c9887cab8d5aa56a",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903948",
+"kept_source": "transition_network",
+"merged_id": "murm_30d7e738e1f14f7e",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904062",
+"kept_source": "transition_network",
+"merged_id": "murm_ddbde58944504f64",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_289129ee3d42fba8",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_f87a41e864e1b22d",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "org_902313",
+"kept_source": "susy_map",
+"merged_id": "murm_93160f7527b46929",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_764353",
+"kept_source": "wikidata_land_trusts",
+"merged_id": "murm_6b7ee3002c5aaa54",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_902525",
+"kept_source": "susy_map",
+"merged_id": "murm_ad467dde4dc7b773",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_764590",
+"kept_source": "wikidata_land_trusts",
+"merged_id": "murm_101e4df11892a5b6",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "rec_b6f4dd7f87fd5008",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_75c25fa98ce31e97",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_45fc1faaa32b91b2",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_17bd9fef435afeee",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_902303",
+"kept_source": "susy_map",
+"merged_id": "murm_3a7ec3a192cb5bbe",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "rec_08355801005a1ce8",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_289fc5ea56ccdc0a",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_902296",
+"kept_source": "susy_map",
+"merged_id": "murm_0c26c3f0bbacec84",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903920",
+"kept_source": "transition_network",
+"merged_id": "murm_58514bc8ce46426a",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_902361",
+"kept_source": "susy_map",
+"merged_id": "murm_94e6a808f7742f31",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903253",
+"kept_source": "transition_network",
+"merged_id": "murm_035b6dd12923028e",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_902332",
+"kept_source": "susy_map",
+"merged_id": "murm_9f45bb6d88afa7b6",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903810",
+"kept_source": "transition_network",
+"merged_id": "murm_c803f5cade308d08",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_10d98c6e936b890b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_9b83e7ee64a967b2",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_f60c7ad004713b65",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_7609efc79fe6de18",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903489",
+"kept_source": "transition_network",
+"merged_id": "murm_c14a704ece162e16",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904002",
+"kept_source": "transition_network",
+"merged_id": "murm_f57c0a84e7a84ec2",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_dd8ac01edf20b4cd",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_b5198da8f038aee8",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_904009",
+"kept_source": "transition_network",
+"merged_id": "murm_2e85be173ee5f341",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903909",
+"kept_source": "transition_network",
+"merged_id": "murm_b1863bd0e356be12",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_1050569fd05a5690",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_2140d71978c5c4a6",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_8b2b1e9846778773",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_cd04b32b1060188c",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "murm_d43db39718220296",
+"kept_source": "murmurations",
+"merged_id": "murm_79ea986d2d41bc62",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d43db39718220296",
+"kept_source": "murmurations",
+"merged_id": "murm_5256ad4fe020f243",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "rec_8ad6ab34e6e129b2",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_d43db39718220296",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_902542",
+"kept_source": "susy_map",
+"merged_id": "murm_e5752f93f26e4a2c",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "rec_64bcf4ccf078bc6f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_44f312cd35e33fda",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903400",
+"kept_source": "transition_network",
+"merged_id": "murm_cc728e4aa24360ee",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_b06bd777410b5e0a",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_2d4d87d84eef2f24",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "rec_9716d6ca22fb0f2c",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_6862dc67fd511e25",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "org_903673",
+"kept_source": "transition_network",
+"merged_id": "murm_c100884bb8146a27",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903789",
+"kept_source": "transition_network",
+"merged_id": "murm_579be1108bfad1c3",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903454",
+"kept_source": "transition_network",
+"merged_id": "murm_d84224878d07d225",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903865",
+"kept_source": "transition_network",
+"merged_id": "murm_94810ce0feaa7067",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_a7b82f2a35a1cf0b",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_c2f9721abb2a6d29",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "rec_0dbfe5ef23955976",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_d5572ff22467a287",
+"evidence": "website",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "org_903694",
+"kept_source": "transition_network",
+"merged_id": "murm_e661c0e3e3d83ce4",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903953",
+"kept_source": "transition_network",
+"merged_id": "murm_05d08f81c053470e",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904039",
+"kept_source": "transition_network",
+"merged_id": "murm_f2293c97d13069cc",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903716",
+"kept_source": "transition_network",
+"merged_id": "murm_80466a12d904e26c",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903946",
+"kept_source": "transition_network",
+"merged_id": "murm_773ccd13de3e2135",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903571",
+"kept_source": "transition_network",
+"merged_id": "murm_4f898ad58716bcc5",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903183",
+"kept_source": "transition_network",
+"merged_id": "murm_b60439d0a6deaaa4",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_902770",
+"kept_source": "susy_map",
+"merged_id": "murm_07b875090e81153d",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903640",
+"kept_source": "transition_network",
+"merged_id": "murm_8ea0dd9aeedcecff",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_950b5463057d2882",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_57be3b2d8da9faf0",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "org_904051",
+"kept_source": "transition_network",
+"merged_id": "murm_b0c2f3a1ffdc6e1d",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_902917",
+"kept_source": "susy_map",
+"merged_id": "murm_c9f1439bb1ea44f8",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "rec_7e2c39ce088ef151",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_dab0475df4a74e35",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "org_902781",
+"kept_source": "susy_map",
+"merged_id": "murm_02164e4b6da9fa97",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_903394",
+"kept_source": "transition_network",
+"merged_id": "murm_2f6ac52fb252e979",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_9ed220406d726138",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_616da7c710e4afdb",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "org_902440",
+"kept_source": "susy_map",
+"merged_id": "murm_15fc8903c6f61fc1",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "org_904061",
+"kept_source": "transition_network",
+"merged_id": "murm_d678f01bb7bd5fbb",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_62494e5c2c4d00db",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_b008f7a4ed79582d",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "rec_b3c82d83c2f41da1",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_fdb3b85ec229c1a7",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_902407",
+"kept_source": "susy_map",
+"merged_id": "murm_967b9ee22eec01b6",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"state_province",
+"website"
+]
+},
+{
+"kept_id": "rec_aa89737e4f9fc378",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a448b1aad5f755aa",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_fdf69f79a47a7920",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_268b41d65293d7c9",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903215",
+"kept_source": "transition_network",
+"merged_id": "murm_06005435d98e3ac7",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_f2bd986071ffcf38",
+"kept_source": "murmurations",
+"merged_id": "murm_02ff8f41f372c920",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_d59ef187c20cf98f",
+"kept_source": "murmurations",
+"merged_id": "murm_4da2128ef5a98264",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b3c0b4167b003e13",
+"kept_source": "murmurations",
+"merged_id": "murm_5e33f27cb3a7bffa",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_abd87ae9e14be302",
+"kept_source": "murmurations",
+"merged_id": "murm_821353f1711f489a",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f7d6da844f1673fe",
+"kept_source": "murmurations",
+"merged_id": "murm_5801e77e3e4a13c3",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ced2acff4abf0e61",
+"kept_source": "murmurations",
+"merged_id": "murm_4612472c0ac31ce9",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c27454af561dd88f",
+"kept_source": "murmurations",
+"merged_id": "murm_2e73edca6a72f8c1",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_941c67f1fe0303c6",
+"kept_source": "murmurations",
+"merged_id": "murm_22bdb7a851cf912c",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_2ddecfc902344ac6",
+"kept_source": "murmurations",
+"merged_id": "murm_2bc77fd1cfa3dd4c",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_2ddecfc902344ac6",
+"kept_source": "murmurations",
+"merged_id": "murm_099f75c07fcbb9c7",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_dc122c25bb5561a7",
+"kept_source": "murmurations",
+"merged_id": "murm_a60f66eebee22842",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_34df770e92d13082",
+"kept_source": "murmurations",
+"merged_id": "murm_1c137d82627146f4",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_d88376188d0ea65d",
+"kept_source": "murmurations",
+"merged_id": "murm_57d7b8b88a839cab",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_f92a0f7cd573c3e7",
+"kept_source": "murmurations",
+"merged_id": "murm_3d3fe5bb5b829c56",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_c991aa266e49686d",
+"kept_source": "murmurations",
+"merged_id": "murm_97f0d6ddc2594b60",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_79196e465445c0b7",
+"kept_source": "murmurations",
+"merged_id": "murm_1e1183743aa292b7",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_f004dce5ed777e77",
+"kept_source": "murmurations",
+"merged_id": "murm_7e434e9301ecbe51",
+"evidence": "website",
+"country": "GB",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "murm_210ca2fc752c227d",
+"kept_source": "murmurations",
+"merged_id": "murm_90a296c7034706d4",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_6de74480b52f069e",
+"kept_source": "murmurations",
+"merged_id": "murm_8983f3db31f60ef3",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e0d71e0b0fe92824",
+"kept_source": "murmurations",
+"merged_id": "murm_47f6688c7b1837b6",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_9551542f6ad04aec",
+"kept_source": "murmurations",
+"merged_id": "murm_50ae39f44aea5a47",
+"evidence": "location",
+"country": "GB",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "murm_18f818f701995294",
+"kept_source": "murmurations",
+"merged_id": "murm_d8c32d2775c66281",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_fe8cbb90f62cf167",
+"kept_source": "murmurations",
+"merged_id": "murm_d04a62aafa7befea",
+"evidence": "location",
+"country": "GB",
+"fields_copied": []
+},
+{
+"kept_id": "murm_6f2940745a83f709",
+"kept_source": "murmurations",
+"merged_id": "murm_5f2c647c36790633",
+"evidence": "location",
+"country": "GH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d22ab797902e55b3",
+"kept_source": "murmurations",
+"merged_id": "murm_02f96a5c5247c0c7",
+"evidence": "location",
+"country": "GH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d73819c439c37c07",
+"kept_source": "murmurations",
+"merged_id": "murm_29e743e4a87b52e8",
+"evidence": "location",
+"country": "GH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f9a30fa1f6d03575",
+"kept_source": "murmurations",
+"merged_id": "murm_89b31359aa41d610",
+"evidence": "location",
+"country": "GH",
+"fields_copied": []
+},
+{
+"kept_id": "org_903668",
+"kept_source": "transition_network",
+"merged_id": "murm_a35616be272db299",
+"evidence": "location",
+"country": "GR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_ab89b7dc15b7ecc9",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_86302f7076140708",
+"evidence": "website",
+"country": "GR",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "murm_d40b49086cf7b70f",
+"kept_source": "murmurations",
+"merged_id": "murm_6d711866ea654280",
+"evidence": "location",
+"country": "GR",
+"fields_copied": []
+},
+{
+"kept_id": "org_903314",
+"kept_source": "transition_network",
+"merged_id": "murm_01f14607147ab990",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903568",
+"kept_source": "transition_network",
+"merged_id": "murm_0d601945ad8f12a3",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903357",
+"kept_source": "transition_network",
+"merged_id": "murm_3be1a53937a38dec",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903548",
+"kept_source": "transition_network",
+"merged_id": "murm_349559cb7edb2c92",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903260",
+"kept_source": "transition_network",
+"merged_id": "murm_6c5221a3e8f8ddc0",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903315",
+"kept_source": "transition_network",
+"merged_id": "murm_b04996238b9d1035",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903285",
+"kept_source": "transition_network",
+"merged_id": "murm_28ed08e46035779e",
+"evidence": "location",
+"country": "HR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903870",
+"kept_source": "transition_network",
+"merged_id": "murm_f1eec11dc0d18a38",
+"evidence": "location",
+"country": "HU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903782",
+"kept_source": "transition_network",
+"merged_id": "murm_83e6b94f69edbbcb",
+"evidence": "location",
+"country": "HU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903808",
+"kept_source": "transition_network",
+"merged_id": "murm_9fbcca68798ad02c",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_13b751a7f4ebfb34",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_5d571e0b633c4d1f",
+"evidence": "website",
+"country": "IE",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "org_903551",
+"kept_source": "transition_network",
+"merged_id": "murm_c5d0c8c739f789d9",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903448",
+"kept_source": "transition_network",
+"merged_id": "murm_0c7009379508c1b6",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903176",
+"kept_source": "transition_network",
+"merged_id": "murm_83f183d46fb97563",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_904080",
+"kept_source": "transition_network",
+"merged_id": "murm_bf75b4be0ad9ef58",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903577",
+"kept_source": "transition_network",
+"merged_id": "murm_e0c77446e20a55ea",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903308",
+"kept_source": "transition_network",
+"merged_id": "murm_1ada920c33de84e7",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903725",
+"kept_source": "transition_network",
+"merged_id": "murm_de10e67f9a8c9820",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903353",
+"kept_source": "transition_network",
+"merged_id": "murm_1155a72bbb5294e7",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_ea5cc5658a4081f6",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_f9305d8eca3d012f",
+"evidence": "website",
+"country": "IE",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_d612d8eac0bff6bb",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_4ab303c1d55e33d7",
+"evidence": "website",
+"country": "IE",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903317",
+"kept_source": "transition_network",
+"merged_id": "murm_6cfcdecbc9e125db",
+"evidence": "location",
+"country": "IE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_e65f8bb5b38827a9",
+"kept_source": "murmurations",
+"merged_id": "murm_e2f1051c3712a1a7",
+"evidence": "location",
+"country": "IE",
+"fields_copied": []
+},
+{
+"kept_id": "rec_447a9624bd177189",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_4e30da7bd665bcf1",
+"evidence": "location",
+"country": "IN",
+"fields_copied": []
+},
+{
+"kept_id": "rec_81d8d04a4251685e",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0c1ef5d6f33d8970",
+"evidence": "website",
+"country": "IN",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903679",
+"kept_source": "transition_network",
+"merged_id": "murm_5b5831d85e864367",
+"evidence": "location",
+"country": "IN",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903734",
+"kept_source": "transition_network",
+"merged_id": "murm_9cbfd5261b149ad7",
+"evidence": "location",
+"country": "IN",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_d277f57858d9add8",
+"kept_source": "murmurations",
+"merged_id": "murm_5284a9b169154998",
+"evidence": "location",
+"country": "IN",
+"fields_copied": []
+},
+{
+"kept_id": "murm_4e5913a0f6fea3e3",
+"kept_source": "murmurations",
+"merged_id": "murm_0b4b4acf877be958",
+"evidence": "location",
+"country": "IN",
+"fields_copied": []
+},
+{
+"kept_id": "murm_4ae41140e16796be",
+"kept_source": "murmurations",
+"merged_id": "murm_354a146473e30db1",
+"evidence": "location",
+"country": "IN",
+"fields_copied": []
+},
+{
+"kept_id": "org_903456",
+"kept_source": "transition_network",
+"merged_id": "murm_5a5362b48bd78afb",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903486",
+"kept_source": "transition_network",
+"merged_id": "murm_3843bd571a9d23f4",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903180",
+"kept_source": "transition_network",
+"merged_id": "murm_d2449fa97642d932",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903678",
+"kept_source": "transition_network",
+"merged_id": "murm_0f3fd5bd07f2a61c",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903537",
+"kept_source": "transition_network",
+"merged_id": "murm_949458719ee6ed2d",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903926",
+"kept_source": "transition_network",
+"merged_id": "murm_7edb93f5ef61a14b",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903142",
+"kept_source": "transition_network",
+"merged_id": "murm_761985e1229e15ee",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903512",
+"kept_source": "transition_network",
+"merged_id": "murm_8538325e4cffb012",
+"evidence": "location",
+"country": "IT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_b5445b0d48ab47b8",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_68631a0816e92160",
+"evidence": "website",
+"country": "IT",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "murm_d9d40ba201b2cc3f",
+"kept_source": "murmurations",
+"merged_id": "murm_5b9afba45f931ca2",
+"evidence": "location",
+"country": "IT",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f806e281bf37d6a0",
+"kept_source": "murmurations",
+"merged_id": "murm_1713dbb3425d35c9",
+"evidence": "location",
+"country": "IT",
+"fields_copied": []
+},
+{
+"kept_id": "org_903403",
+"kept_source": "transition_network",
+"merged_id": "murm_1bd2bef5e171046e",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903693",
+"kept_source": "transition_network",
+"merged_id": "murm_98f47dcb94635188",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903352",
+"kept_source": "transition_network",
+"merged_id": "murm_d141d43e9d407b7d",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903561",
+"kept_source": "transition_network",
+"merged_id": "murm_4bb72b15891dfc18",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903382",
+"kept_source": "transition_network",
+"merged_id": "murm_fb3cc0d0227e5cf0",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903411",
+"kept_source": "transition_network",
+"merged_id": "murm_ab591e12c7c805f8",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_5cca588bea89b271",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_c820bc599dff169a",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_5c9a30d7e01f22a1",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_546900008f2a3601",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903672",
+"kept_source": "transition_network",
+"merged_id": "murm_680456778d13a232",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_8d1d8c35e8823f67",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_bb8d8090d2071fe7",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903419",
+"kept_source": "transition_network",
+"merged_id": "murm_3b4f9ebc641e1185",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903374",
+"kept_source": "transition_network",
+"merged_id": "murm_f588abc2d323beb2",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903392",
+"kept_source": "transition_network",
+"merged_id": "murm_fa37ee1a5679684f",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_fba5c6fc5eeabf96",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_05b9321314830605",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903407",
+"kept_source": "transition_network",
+"merged_id": "murm_be02291e2fd75902",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903409",
+"kept_source": "transition_network",
+"merged_id": "murm_19e24432eb869806",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903383",
+"kept_source": "transition_network",
+"merged_id": "murm_c2fe4394ff88a3d8",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903405",
+"kept_source": "transition_network",
+"merged_id": "murm_a92debdfc8e7be76",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903416",
+"kept_source": "transition_network",
+"merged_id": "murm_875f68caa3251750",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_ec88448048b73375",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_9655800d2a4d8d8d",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903414",
+"kept_source": "transition_network",
+"merged_id": "murm_738f6d05036fb66b",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903406",
+"kept_source": "transition_network",
+"merged_id": "murm_a9380eec3c2eb397",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_385e7df8af337b3e",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0fac441a9e16b448",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903413",
+"kept_source": "transition_network",
+"merged_id": "murm_15505056ffc5cc86",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903415",
+"kept_source": "transition_network",
+"merged_id": "murm_44f2b2311da13e6a",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_de3b33b03ce1bd2a",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0047e3eccd959f92",
+"evidence": "website",
+"country": "JP",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903417",
+"kept_source": "transition_network",
+"merged_id": "murm_4345f8686ee79812",
+"evidence": "location",
+"country": "JP",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_0f0cb2a9903fca07",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a9f2777ffa756842",
+"evidence": "location",
+"country": "JP",
+"fields_copied": []
+},
+{
+"kept_id": "org_903126",
+"kept_source": "transition_network",
+"merged_id": "murm_c4732191f6cfe47f",
+"evidence": "location",
+"country": "KE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903133",
+"kept_source": "transition_network",
+"merged_id": "murm_685b36fa7d360ed2",
+"evidence": "location",
+"country": "KE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903131",
+"kept_source": "transition_network",
+"merged_id": "murm_161a2fe0997f13ec",
+"evidence": "location",
+"country": "KE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903129",
+"kept_source": "transition_network",
+"merged_id": "murm_cb7410a04086091a",
+"evidence": "location",
+"country": "KE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903152",
+"kept_source": "transition_network",
+"merged_id": "murm_49309cb28c405ba9",
+"evidence": "location",
+"country": "KE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_945bdacfa78763c3",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_8cc14d667a2d31e0",
+"evidence": "location",
+"country": "KE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903650",
+"kept_source": "transition_network",
+"merged_id": "murm_ddab7d369b21cee4",
+"evidence": "location",
+"country": "KE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_367920f6dd1ac88b",
+"kept_source": "murmurations",
+"merged_id": "murm_0b1afc7bb436c64a",
+"evidence": "location",
+"country": "KE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_341697fc2e135327",
+"kept_source": "murmurations",
+"merged_id": "murm_102d2008ef3676f6",
+"evidence": "location",
+"country": "KE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f6b9015df6323c06",
+"kept_source": "murmurations",
+"merged_id": "murm_560605f2acc35fd7",
+"evidence": "location",
+"country": "KE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_32d5beea84a8a88f",
+"kept_source": "murmurations",
+"merged_id": "murm_185ab5f72309cbfb",
+"evidence": "location",
+"country": "KH",
+"fields_copied": []
+},
+{
+"kept_id": "org_903771",
+"kept_source": "transition_network",
+"merged_id": "murm_59769abd3c861d31",
+"evidence": "location",
+"country": "LU",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903658",
+"kept_source": "transition_network",
+"merged_id": "murm_937b4938911af064",
+"evidence": "location",
+"country": "LV",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_4d9bf5549a30748e",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_e66912ab80c57fdb",
+"evidence": "website",
+"country": "LV",
+"fields_copied": [
+"city",
+"state_province"
+]
+},
+{
+"kept_id": "org_903327",
+"kept_source": "transition_network",
+"merged_id": "murm_20745394fc1cbd7e",
+"evidence": "location",
+"country": "LV",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_b003bc721a988b95",
+"kept_source": "murmurations",
+"merged_id": "murm_5165f423df53e94a",
+"evidence": "location",
+"country": "MA",
+"fields_copied": []
+},
+{
+"kept_id": "org_903193",
+"kept_source": "transition_network",
+"merged_id": "murm_4f84f3a743e09aaf",
+"evidence": "location",
+"country": "MK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_90e662238a068b79",
+"kept_source": "murmurations",
+"merged_id": "murm_64cee4fa308672ca",
+"evidence": "location",
+"country": "ML",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e8e9cc6748feddd2",
+"kept_source": "murmurations",
+"merged_id": "murm_7b4547adf7a94680",
+"evidence": "location",
+"country": "MW",
+"fields_copied": []
+},
+{
+"kept_id": "murm_5aca65e862321bd4",
+"kept_source": "murmurations",
+"merged_id": "murm_3c9f01090d11b54d",
+"evidence": "location",
+"country": "MW",
+"fields_copied": []
+},
+{
+"kept_id": "org_903130",
+"kept_source": "transition_network",
+"merged_id": "murm_50ec503cf48cd830",
+"evidence": "location",
+"country": "MX",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903529",
+"kept_source": "transition_network",
+"merged_id": "murm_98465b75f3cec162",
+"evidence": "location",
+"country": "MX",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903373",
+"kept_source": "transition_network",
+"merged_id": "murm_14e36cb7472efd9c",
+"evidence": "location",
+"country": "MX",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_fc18007095be2060",
+"kept_source": "murmurations",
+"merged_id": "murm_51cceb4bbfb396ff",
+"evidence": "location",
+"country": "MX",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e9e215d8f63ad2bb",
+"kept_source": "murmurations",
+"merged_id": "murm_0856adff8b4d7a0e",
+"evidence": "location",
+"country": "MX",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ecb81b3fb2721b2f",
+"kept_source": "murmurations",
+"merged_id": "murm_2904b685a6e9c187",
+"evidence": "location",
+"country": "MX",
+"fields_copied": []
+},
+{
+"kept_id": "murm_cb6c3a31087f3f04",
+"kept_source": "murmurations",
+"merged_id": "murm_379c1d3ead607585",
+"evidence": "location",
+"country": "MX",
+"fields_copied": []
+},
+{
+"kept_id": "org_903533",
+"kept_source": "transition_network",
+"merged_id": "murm_297c8bb7b537be86",
+"evidence": "location",
+"country": "MY",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_e4e37b09d1db7daf",
+"kept_source": "murmurations",
+"merged_id": "murm_d9b9beb339ce9a1c",
+"evidence": "location",
+"country": "MY",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d5169fd2a357a67f",
+"kept_source": "murmurations",
+"merged_id": "murm_bb8b215a87f4e951",
+"evidence": "location",
+"country": "NA",
+"fields_copied": []
+},
+{
+"kept_id": "org_903524",
+"kept_source": "transition_network",
+"merged_id": "murm_5d7c6317b28c1456",
+"evidence": "location",
+"country": "NL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903554",
+"kept_source": "transition_network",
+"merged_id": "murm_c9b51ea26abee437",
+"evidence": "location",
+"country": "NL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903935",
+"kept_source": "transition_network",
+"merged_id": "murm_02515179015c96ee",
+"evidence": "location",
+"country": "NL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903921",
+"kept_source": "transition_network",
+"merged_id": "murm_8c1b98a05ab7b177",
+"evidence": "location",
+"country": "NL",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_e574b7906ec42de0",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_160c5a23430cbb1d",
+"evidence": "website",
+"country": "NL",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "murm_f364f47971519bb2",
+"kept_source": "murmurations",
+"merged_id": "murm_7fddea6d7a203334",
+"evidence": "location",
+"country": "NL",
+"fields_copied": []
+},
+{
+"kept_id": "murm_d63cacd68ed3ab0d",
+"kept_source": "murmurations",
+"merged_id": "murm_365db59e9aa502ba",
+"evidence": "location",
+"country": "NL",
+"fields_copied": []
+},
+{
+"kept_id": "org_903886",
+"kept_source": "transition_network",
+"merged_id": "murm_29eab6806b56a9de",
+"evidence": "location",
+"country": "NO",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903325",
+"kept_source": "transition_network",
+"merged_id": "murm_ecbf373180f5bdc7",
+"evidence": "location",
+"country": "NO",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_674f6f3e0be79169",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_153967682753a8b8",
+"evidence": "website",
+"country": "NO",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_64d3ece9b4669382",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_4e10b91f3de60922",
+"evidence": "website",
+"country": "NO",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "murm_9b1b3ed107425c8e",
+"kept_source": "murmurations",
+"merged_id": "murm_099436929d65c651",
+"evidence": "location",
+"country": "NP",
+"fields_copied": []
+},
+{
+"kept_id": "murm_24724a11208493e5",
+"kept_source": "murmurations",
+"merged_id": "murm_1b76359b7e92b38f",
+"evidence": "location",
+"country": "NP",
+"fields_copied": []
+},
+{
+"kept_id": "murm_a038a4ff6405fd1e",
+"kept_source": "murmurations",
+"merged_id": "murm_51b39df6d8b0db09",
+"evidence": "location",
+"country": "NP",
+"fields_copied": []
+},
+{
+"kept_id": "org_903350",
+"kept_source": "transition_network",
+"merged_id": "murm_7948f5f577f42d4a",
+"evidence": "location",
+"country": "NZ",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903564",
+"kept_source": "transition_network",
+"merged_id": "murm_2fccbf8664c6b133",
+"evidence": "location",
+"country": "NZ",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903528",
+"kept_source": "transition_network",
+"merged_id": "murm_06cf40cf33afe6d1",
+"evidence": "location",
+"country": "NZ",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903141",
+"kept_source": "transition_network",
+"merged_id": "murm_d38b1f9d82dc4e14",
+"evidence": "location",
+"country": "NZ",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_43b6d1205e9ac4ad",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_0fda91167a2931ba",
+"evidence": "website",
+"country": "NZ",
+"fields_copied": [
+"state_province"
+]
+},
+{
+"kept_id": "murm_db077c214f6bc43f",
+"kept_source": "murmurations",
+"merged_id": "murm_787c10795e7a590f",
+"evidence": "location",
+"country": "NZ",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e1dd692a8121f8e5",
+"kept_source": "murmurations",
+"merged_id": "murm_60ee4f8098d0d992",
+"evidence": "location",
+"country": "PE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_dbe494beff0f2771",
+"kept_source": "murmurations",
+"merged_id": "murm_45799bf4208dbfce",
+"evidence": "location",
+"country": "PH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_3ddccd238595538c",
+"kept_source": "murmurations",
+"merged_id": "murm_28277c4aaf3eb7c9",
+"evidence": "location",
+"country": "PH",
+"fields_copied": []
+},
+{
+"kept_id": "murm_f75b2e4cd7663bdf",
+"kept_source": "murmurations",
+"merged_id": "murm_b57c240dd2d1d2f2",
+"evidence": "location",
+"country": "PS",
+"fields_copied": []
+},
+{
+"kept_id": "org_903125",
+"kept_source": "transition_network",
+"merged_id": "murm_122bc86fcbc89790",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903858",
+"kept_source": "transition_network",
+"merged_id": "murm_7ed1ada14682bbac",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903324",
+"kept_source": "transition_network",
+"merged_id": "murm_a8915bc21a1c0942",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903881",
+"kept_source": "transition_network",
+"merged_id": "murm_079fe9ee4a367cdd",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_7c7282c273ff3320",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_083da8e7e2031d60",
+"evidence": "location",
+"country": "PT",
+"fields_copied": []
+},
+{
+"kept_id": "org_903615",
+"kept_source": "transition_network",
+"merged_id": "murm_5eca7feb96113592",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903513",
+"kept_source": "transition_network",
+"merged_id": "murm_b3464a882a038c86",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903954",
+"kept_source": "transition_network",
+"merged_id": "murm_d9fd4b535ef87578",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903236",
+"kept_source": "transition_network",
+"merged_id": "murm_736a9c41f6a21d67",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903271",
+"kept_source": "transition_network",
+"merged_id": "murm_9e24c0b78c02a7c2",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903831",
+"kept_source": "transition_network",
+"merged_id": "murm_566bbbf6c9459452",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903793",
+"kept_source": "transition_network",
+"merged_id": "murm_4a974cad1e15d6e8",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_5e9cd37e8ea90bd1",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_f0047d4af53f8125",
+"evidence": "website",
+"country": "PT",
+"fields_copied": [
+"city"
+]
+},
+{
+"kept_id": "org_903696",
+"kept_source": "transition_network",
+"merged_id": "murm_ea8281e413fd87e9",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_49368ff99cb9a855",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_6c049f7dcd429bae",
+"evidence": "website",
+"country": "PT",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_ae7e6a6fb748902c",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_bdc33c1ca6035e7f",
+"evidence": "website",
+"country": "PT",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903150",
+"kept_source": "transition_network",
+"merged_id": "murm_04727c3df849fdc6",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903642",
+"kept_source": "transition_network",
+"merged_id": "murm_82d8d488ec272623",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903864",
+"kept_source": "transition_network",
+"merged_id": "murm_9f509a50042cff49",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903957",
+"kept_source": "transition_network",
+"merged_id": "murm_a6ec38367a37c50f",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903601",
+"kept_source": "transition_network",
+"merged_id": "murm_ba537556fe9f951c",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903237",
+"kept_source": "transition_network",
+"merged_id": "murm_3b6a8ea150580f4d",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903323",
+"kept_source": "transition_network",
+"merged_id": "murm_cece021493f60f05",
+"evidence": "location",
+"country": "PT",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_f2287de0a2cabbc2",
+"kept_source": "murmurations",
+"merged_id": "murm_9acfc30d44f8b8f2",
+"evidence": "location",
+"country": "PT",
+"fields_copied": []
+},
+{
+"kept_id": "org_903675",
+"kept_source": "transition_network",
+"merged_id": "murm_cce3f41377243c88",
+"evidence": "location",
+"country": "RO",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903116",
+"kept_source": "transition_network",
+"merged_id": "murm_fa445e6d4fc60cf7",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903981",
+"kept_source": "transition_network",
+"merged_id": "murm_1468f2ce9f50766e",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903326",
+"kept_source": "transition_network",
+"merged_id": "murm_88566a8bb0327eae",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_43f61783bd5ee57f",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_50dd834392bcea8e",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903434",
+"kept_source": "transition_network",
+"merged_id": "murm_05e550a3e8f9cbf4",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903235",
+"kept_source": "transition_network",
+"merged_id": "murm_4abcf5ddb01aefff",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903467",
+"kept_source": "transition_network",
+"merged_id": "murm_51018b149acb2e5f",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903425",
+"kept_source": "transition_network",
+"merged_id": "murm_52c29554f709bfd5",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903422",
+"kept_source": "transition_network",
+"merged_id": "murm_3d49b1f30b336faa",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_649645fc66625568",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_ae09fc0d22c25546",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903520",
+"kept_source": "transition_network",
+"merged_id": "murm_2fcbdc98f46abf39",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_75dafa2c0342ec54",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_edcd0e712aa23c95",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903153",
+"kept_source": "transition_network",
+"merged_id": "murm_cde95c7e761681aa",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_4940677bf840e4e7",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_cf37cdc36b6d7960",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "org_903519",
+"kept_source": "transition_network",
+"merged_id": "murm_681ab50881bd7bd3",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903521",
+"kept_source": "transition_network",
+"merged_id": "murm_2f4c0cc12d684063",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903294",
+"kept_source": "transition_network",
+"merged_id": "murm_6b91c7e22f5bd95a",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903264",
+"kept_source": "transition_network",
+"merged_id": "murm_4998bb39f9c8c992",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903527",
+"kept_source": "transition_network",
+"merged_id": "murm_14511f1b00db9f08",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903432",
+"kept_source": "transition_network",
+"merged_id": "murm_b11cd1329a0dfbaa",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_d059f8aee696a3dc",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_074218e6f8f475ed",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "rec_6d888507c17697f4",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_875cce84599a97e4",
+"evidence": "website",
+"country": "SE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "rec_52d6bb66adc0928c",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_52f2d4065cb62646",
+"evidence": "website",
+"country": "SE",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903331",
+"kept_source": "transition_network",
+"merged_id": "murm_6c2f52052552aad1",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903522",
+"kept_source": "transition_network",
+"merged_id": "murm_ececb482683fd5e9",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_027e188c25ee83f0",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_828dd7a4d9cf8bd0",
+"evidence": "website",
+"country": "SE",
+"fields_copied": [
+"city",
+"geo_source",
+"lat",
+"location_precision",
+"lon",
+"state_province"
+]
+},
+{
+"kept_id": "org_903729",
+"kept_source": "transition_network",
+"merged_id": "murm_07520f08ce254f08",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903155",
+"kept_source": "transition_network",
+"merged_id": "murm_4768d646b9c2239f",
+"evidence": "location",
+"country": "SE",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_8bc6fcca08f1491b",
+"kept_source": "murmurations",
+"merged_id": "murm_748817cbeed401d5",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ca5679e9900e830b",
+"kept_source": "murmurations",
+"merged_id": "murm_8a8d8db004f22285",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "murm_5d13a0bf144fa855",
+"kept_source": "murmurations",
+"merged_id": "murm_4cbfe0cb73415653",
+"evidence": "location",
+"country": "SE",
+"fields_copied": []
+},
+{
+"kept_id": "rec_528d11fda896d078",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_a2152e951482d55d",
+"evidence": "website",
+"country": "SI",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "org_903578",
+"kept_source": "transition_network",
+"merged_id": "murm_46e632a7263c526a",
+"evidence": "location",
+"country": "SK",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_659a95b532fc5989",
+"kept_source": "murmurations",
+"merged_id": "murm_551f2955729ad509",
+"evidence": "location",
+"country": "SN",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ab2b3152ad3cda88",
+"kept_source": "murmurations",
+"merged_id": "murm_53ad89488a435146",
+"evidence": "location",
+"country": "SZ",
+"fields_copied": []
+},
+{
+"kept_id": "murm_97b19af0f1639d58",
+"kept_source": "murmurations",
+"merged_id": "murm_44418233d846b06e",
+"evidence": "location",
+"country": "TG",
+"fields_copied": []
+},
+{
+"kept_id": "org_903278",
+"kept_source": "transition_network",
+"merged_id": "murm_9d683a0012e61ff5",
+"evidence": "location",
+"country": "TH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903604",
+"kept_source": "transition_network",
+"merged_id": "murm_ea5fad80a1758782",
+"evidence": "location",
+"country": "TH",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_927a0caf251ac65f",
+"kept_source": "murmurations",
+"merged_id": "murm_6a288631bae77cc9",
+"evidence": "location",
+"country": "TH",
+"fields_copied": []
+},
+{
+"kept_id": "org_903553",
+"kept_source": "transition_network",
+"merged_id": "murm_2c361ef3ea5b9c76",
+"evidence": "location",
+"country": "TR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903239",
+"kept_source": "transition_network",
+"merged_id": "murm_4d8b914a12d0759d",
+"evidence": "location",
+"country": "TR",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903123",
+"kept_source": "transition_network",
+"merged_id": "murm_0067d22931b90274",
+"evidence": "location",
+"country": "TW",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_ca975b907fbd165e",
+"kept_source": "murmurations",
+"merged_id": "murm_b86e8d9d5cfcd3b3",
+"evidence": "location",
+"country": "TW",
+"fields_copied": []
+},
+{
+"kept_id": "murm_b07bcf3bca459910",
+"kept_source": "murmurations",
+"merged_id": "murm_ab155840fb2c6f02",
+"evidence": "location",
+"country": "TZ",
+"fields_copied": []
+},
+{
+"kept_id": "murm_e1a3427adb7668e5",
+"kept_source": "murmurations",
+"merged_id": "murm_8b5060f643321a24",
+"evidence": "location",
+"country": "TZ",
+"fields_copied": []
+},
+{
+"kept_id": "org_903159",
+"kept_source": "transition_network",
+"merged_id": "murm_44ea9b1a307739cc",
+"evidence": "location",
+"country": "UG",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903132",
+"kept_source": "transition_network",
+"merged_id": "murm_93ae3a8256b6eed7",
+"evidence": "location",
+"country": "UG",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903137",
+"kept_source": "transition_network",
+"merged_id": "murm_ce54edd4eff51b4f",
+"evidence": "location",
+"country": "UG",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "rec_7f682753023aea75",
+"kept_source": "Field research + Wikidata",
+"merged_id": "murm_15d7225dc8bbce96",
+"evidence": "location",
+"country": "UG",
+"fields_copied": []
+},
+{
+"kept_id": "murm_71d57214f63d4507",
+"kept_source": "murmurations",
+"merged_id": "murm_302cdb9143fc2b18",
+"evidence": "location",
+"country": "UG",
+"fields_copied": []
+},
+{
+"kept_id": "rec_471773362374f1f9",
+"kept_source": null,
+"merged_id": "murm_2a376488640f193a",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_b69ece28545cf51a",
+"kept_source": "transition_network",
+"merged_id": "murm_1c3a007bca1a641c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_ed4f10bf969d138b",
+"kept_source": "transition_network",
+"merged_id": "murm_769f77568680007b",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_0f14de328f186c82",
+"kept_source": "transition_network",
+"merged_id": "murm_d78bf79eb0f395df",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_909c5b0765b40d6e",
+"kept_source": null,
+"merged_id": "murm_8139b73f5dde8296",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_8f475c672cfda866",
+"kept_source": null,
+"merged_id": "murm_5be20841b7c86afd",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_b8f2d0c439197a00",
+"kept_source": "transition_network",
+"merged_id": "murm_efc8389b90eaa6ec",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_24dcec473c7422d1",
+"kept_source": null,
+"merged_id": "murm_32050e08a39e77fe",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_1cd7eff64068f4fc",
+"kept_source": null,
+"merged_id": "murm_740bb4e08a02f383",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_109de0c00c952a6b",
+"kept_source": null,
+"merged_id": "murm_2e032f13ace463bc",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_2519af9ec36db9cd",
+"kept_source": null,
+"merged_id": "murm_077635bcb06d96ce",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_8627c524457823e0",
+"kept_source": "transition_network",
+"merged_id": "murm_bc28019dd03960b8",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_57eeff7189d86f3c",
+"kept_source": null,
+"merged_id": "murm_f9cb4c0021491131",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_5484c0356a9e7d1c",
+"kept_source": "transition_network",
+"merged_id": "murm_2d6153cc8a6cea7a",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_ac9474af7cf4c870",
+"kept_source": "transition_network",
+"merged_id": "murm_19cd6435b253934f",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_331ca68f86866549",
+"kept_source": null,
+"merged_id": "murm_608fab55ec2b2155",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_e680577b3445fd09",
+"kept_source": "transition_network",
+"merged_id": "murm_d6147f3883cc1b22",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_101453e84822547b",
+"kept_source": "transition_network",
+"merged_id": "murm_026dc6502c7236db",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_e94e5c47ec1d5841",
+"kept_source": "transition_network",
+"merged_id": "murm_05920c90cb2b80b1",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_01440765b449639b",
+"kept_source": null,
+"merged_id": "murm_c796b9543edea8fa",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_ce6c2e9d539d41c7",
+"kept_source": null,
+"merged_id": "murm_58ba5b1f3bdaa63e",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_21d0d648de3b4cfc",
+"kept_source": null,
+"merged_id": "murm_6ebdcbd6104e2a6d",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_97d7420502825db0",
+"kept_source": null,
+"merged_id": "murm_12a5b5d448f963ed",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_5b76d67a5065ac4b",
+"kept_source": "transition_network",
+"merged_id": "murm_eccf77c23f9acc23",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_cfe368b0daea57a7",
+"kept_source": null,
+"merged_id": "murm_561a0f37b0e5a9a2",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_bfe0371c01d227da",
+"kept_source": null,
+"merged_id": "murm_b9195cc22380e6c6",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_baf743f008e23dbd",
+"kept_source": "transition_network",
+"merged_id": "murm_41179bbf6550c328",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_2e13b00d281f296d",
+"kept_source": null,
+"merged_id": "murm_2dc35ded42f16992",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_e1b6c6b39e41e305",
+"kept_source": "transition_network",
+"merged_id": "murm_43bf8a7dd6e75ad2",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_d189cacd746ba6aa",
+"kept_source": null,
+"merged_id": "murm_2f666b23a0adb347",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_a3f121f77eafde23",
+"kept_source": null,
+"merged_id": "murm_41c807936d00ee7b",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_7abd27bf98c4441c",
+"kept_source": "transition_network",
+"merged_id": "murm_9f57e24207741185",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_0eef931bb62f1bee",
+"kept_source": null,
+"merged_id": "murm_63dcf10894199b46",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_47be6ea929429e0b",
+"kept_source": "transition_network",
+"merged_id": "murm_67465f3b399f0a9c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_fa2acc7915b518f6",
+"kept_source": "transition_network",
+"merged_id": "murm_987bf8df514f92de",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_3350939c27b11794",
+"kept_source": "transition_network",
+"merged_id": "murm_9d0bc38d9838d42f",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c9f095a23338903b",
+"kept_source": null,
+"merged_id": "murm_db26dd7b4aabfe2a",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_a4564a00c958a28c",
+"kept_source": null,
+"merged_id": "murm_1f5b064c77303239",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_a5e4a980e1a781b9",
+"kept_source": null,
+"merged_id": "murm_7b35db7a94a24956",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_e3d6de2e5e239894",
+"kept_source": "transition_network",
+"merged_id": "murm_4a7080b3f72f7145",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_136320258c41f29b",
+"kept_source": null,
+"merged_id": "murm_8b5217bd6c82f878",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_4c043ccbe572ee25",
+"kept_source": "transition_network",
+"merged_id": "murm_a37b6e521fac87a4",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_1b8d6dfb5df312a6",
+"kept_source": "transition_network",
+"merged_id": "murm_68fb9224a9892646",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_307485c5ad8d6751",
+"kept_source": null,
+"merged_id": "murm_402fc371f90f64df",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_ec9c542fbfd7f457",
+"kept_source": "transition_network",
+"merged_id": "murm_52602a7db1c4c2e2",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_ee3caa309b9c2aa9",
+"kept_source": "transition_network",
+"merged_id": "murm_c480a2ecf3f7dd68",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_0734ba842aaeeae6",
+"kept_source": null,
+"merged_id": "murm_aa61371a916cddcc",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_82eea3ea35feb3aa",
+"kept_source": null,
+"merged_id": "murm_72aec9a709216ba5",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_74db88b69a6439c0",
+"kept_source": "transition_network",
+"merged_id": "murm_a7a91c54c039de72",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_6da663b931c7436a",
+"kept_source": "transition_network",
+"merged_id": "murm_28304f49f3f56392",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_8f242ad88bc3e84c",
+"kept_source": null,
+"merged_id": "murm_0ff99edb76395aa0",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_31188f6b1396247a",
+"kept_source": null,
+"merged_id": "murm_d5227e7daf51d25f",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_0f0aca64c822580f",
+"kept_source": null,
+"merged_id": "murm_f6958fe56c5c26bb",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_74056fc45f797f15",
+"kept_source": null,
+"merged_id": "murm_c3de7374e89013f4",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_0be88862062c91eb",
+"kept_source": null,
+"merged_id": "murm_d349f276338f5e7b",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_5b8ae148ff6aecb0",
+"kept_source": "transition_network",
+"merged_id": "murm_4f7c7783bf3399d6",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_9daaeda3252d1e69",
+"kept_source": "transition_network",
+"merged_id": "murm_c268a8cac440a477",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_9c91278eebeb32ca",
+"kept_source": "transition_network",
+"merged_id": "murm_93bb0ca600d39362",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_2d9a28bd882a7824",
+"kept_source": "transition_network",
+"merged_id": "murm_9c579a579ec57e1b",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_1a385545e53254eb",
+"kept_source": "transition_network",
+"merged_id": "murm_4dcfd81a9840c982",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_5768fd041f962ad8",
+"kept_source": "transition_network",
+"merged_id": "murm_df0e13be56a6a13e",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_890d30f5b292192d",
+"kept_source": null,
+"merged_id": "murm_b8d48f4d83aee577",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_272591207414f147",
+"kept_source": null,
+"merged_id": "murm_4a76bd109387d04b",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_6e46970435c0bf03",
+"kept_source": "transition_network",
+"merged_id": "murm_d26c0a9706db0a1c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_bf27d85da195f8e6",
+"kept_source": "transition_network",
+"merged_id": "murm_5b23f66a14a69e17",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_6c5e09f4d2258ede",
+"kept_source": null,
+"merged_id": "murm_87aa45a17adea683",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_559ab317a508d482",
+"kept_source": "transition_network",
+"merged_id": "murm_248b6d1c9dead46d",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_bcc6990c5ccc83f2",
+"kept_source": "transition_network",
+"merged_id": "murm_4a4d600beb725a51",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_743b734eb8d8ccb6",
+"kept_source": "transition_network",
+"merged_id": "murm_3c6399cf46892237",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_82aeb8564becf95a",
+"kept_source": "transition_network",
+"merged_id": "murm_b1a9dfdc59a1ac6f",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_91f2ac1b054475a3",
+"kept_source": "transition_network",
+"merged_id": "murm_00ae913078817fc6",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c1ac83f6160166c9",
+"kept_source": "transition_network",
+"merged_id": "murm_9b756e7147f3e3bf",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_4efac8a989dd8320",
+"kept_source": "transition_network",
+"merged_id": "murm_b25ae6fe3e682726",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_79ea72e7914ec3f8",
+"kept_source": null,
+"merged_id": "murm_81c073acf2dbe7e5",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_ce13a6fb38ff502c",
+"kept_source": "transition_network",
+"merged_id": "murm_68795612c9be0758",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_cb9db4205f3d5b40",
+"kept_source": "transition_network",
+"merged_id": "murm_02a6e06d115120df",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c8e8fd59600800c0",
+"kept_source": null,
+"merged_id": "murm_a76bd30ad66f8084",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_d993a5cf97e8efcb",
+"kept_source": "transition_network",
+"merged_id": "murm_07ceff08ad89b2fb",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_f49770ec7d5b09e0",
+"kept_source": "transition_network",
+"merged_id": "murm_7cc5c080850a5f2c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_731107a0e21d0ace",
+"kept_source": "transition_network",
+"merged_id": "murm_0ca7a668b7229db2",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_bc97795a6d9df4a4",
+"kept_source": "transition_network",
+"merged_id": "murm_c87d302297eaef8e",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_85b2a1c0af5f961c",
+"kept_source": null,
+"merged_id": "murm_baf38ed30a47ef41",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_a83d4333c25a4005",
+"kept_source": "transition_network",
+"merged_id": "murm_e96bc20380f6a44a",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_755d626c22b61e30",
+"kept_source": null,
+"merged_id": "murm_12be01068b511579",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_e66918b6ffb6393b",
+"kept_source": null,
+"merged_id": "murm_8145c628c64a3a6d",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_035301dee8bae812",
+"kept_source": "transition_network",
+"merged_id": "murm_ef50ee22c30c92ed",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_0fbf471a7c70f51e",
+"kept_source": "transition_network",
+"merged_id": "murm_80a135f845ec6b86",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_750a6c343d6935ee",
+"kept_source": "transition_network",
+"merged_id": "murm_6332e2596862d244",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_b59cf020958b9f66",
+"kept_source": null,
+"merged_id": "murm_c48ff79bfb9a8380",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_267b2eb39cf3c3d4",
+"kept_source": "transition_network",
+"merged_id": "murm_1503eb6aa74be596",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_249b0686854eb788",
+"kept_source": "transition_network",
+"merged_id": "murm_9b7de90052883c1f",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_5c9089752ec8c04e",
+"kept_source": null,
+"merged_id": "murm_526ddda89d90a079",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_d84bccfd953c218a",
+"kept_source": null,
+"merged_id": "murm_1f970f557db7e097",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_bdd0135907f3c6a0",
+"kept_source": null,
+"merged_id": "murm_d19b7dc67898cbd5",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_03146008b3367dae",
+"kept_source": null,
+"merged_id": "murm_23eac4c9831259be",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_ca05d2e2f09def22",
+"kept_source": "transition_network",
+"merged_id": "murm_797077c30ee5496c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_bbefad2086451951",
+"kept_source": "transition_network",
+"merged_id": "murm_ae5060b219771fa9",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_dbb0f12f20fe3c1b",
+"kept_source": "transition_network",
+"merged_id": "murm_f9b7a130df743cb7",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_5ca449e815ce09ed",
+"kept_source": null,
+"merged_id": "murm_368f100575f65290",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_85e44eea7407708c",
+"kept_source": "transition_network",
+"merged_id": "murm_e6f26d46772ebb71",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_feab36e40d05bbf5",
+"kept_source": null,
+"merged_id": "murm_adf79423f67d6cf1",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_91e22e4f6c0d07bb",
+"kept_source": null,
+"merged_id": "murm_62333a92e600f06d",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_20cab6e8fced609f",
+"kept_source": null,
+"merged_id": "murm_ce6b9d7335980d03",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_7f8793de896139cc",
+"kept_source": null,
+"merged_id": "murm_2da27d0fdb6e622c",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_efeb30cb9ecee86b",
+"kept_source": "transition_network",
+"merged_id": "murm_a546004f57f4245c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_6d6336b7a0331f9e",
+"kept_source": "transition_network",
+"merged_id": "murm_1ba508381200d05e",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_4010b908ed6213f5",
+"kept_source": null,
+"merged_id": "murm_6101cf5c24492c61",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_f9c95e426586cc31",
+"kept_source": null,
+"merged_id": "murm_576e4d237ed0e714",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_e92e566b0240e64b",
+"kept_source": "transition_network",
+"merged_id": "murm_df48c7fedaadd1a0",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_1b525983fad8d199",
+"kept_source": "transition_network",
+"merged_id": "murm_1424be88d5275d54",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_d5050d06a9d3f9d7",
+"kept_source": null,
+"merged_id": "murm_68988f8b302403a1",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_849503d82225fef6",
+"kept_source": null,
+"merged_id": "murm_70118acddb98a0d5",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_edf95a3d9bacef12",
+"kept_source": "transition_network",
+"merged_id": "murm_ecb81eaecd13cf14",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_5a158cc5df90f7fb",
+"kept_source": "transition_network",
+"merged_id": "murm_5aba714d70535499",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_9e208d5b7aade849",
+"kept_source": null,
+"merged_id": "murm_cfd5b9dc421ec36b",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_095c9417a86726c4",
+"kept_source": "transition_network",
+"merged_id": "murm_6fd6f32eeea17570",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_03e3f09374499023",
+"kept_source": "transition_network",
+"merged_id": "murm_2cfb1762dcc4bbed",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_489cbeec23d4bcca",
+"kept_source": "transition_network",
+"merged_id": "murm_b472016b58db0e11",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_27dd3a66ed059184",
+"kept_source": "transition_network",
+"merged_id": "murm_092b0a5dfcfb1f65",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_26192a5c562bbeab",
+"kept_source": "transition_network",
+"merged_id": "murm_39bc1ee0522c35c3",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c687a283ccdccbbe",
+"kept_source": "transition_network",
+"merged_id": "murm_cc14ea21aa7a5910",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c5e9c5e3837f7d11",
+"kept_source": "transition_network",
+"merged_id": "murm_eec6c3e748bd74ad",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_c0ae3d453afa16b9",
+"kept_source": "transition_network",
+"merged_id": "murm_f26fe18bb5dde1d1",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_b9024582024e6ee0",
+"kept_source": "transition_network",
+"merged_id": "murm_4d6ab0b95bb5dae2",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_808eeedcc076e159",
+"kept_source": "transition_network",
+"merged_id": "murm_f55eaab860f4cb60",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_1cddadb79a8e8976",
+"kept_source": "transition_network",
+"merged_id": "murm_281e92661b625066",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_b1f57cac4aace617",
+"kept_source": "transition_network",
+"merged_id": "murm_e0b1da481b4b8684",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_965a1992e9179bcf",
+"kept_source": "transition_network",
+"merged_id": "murm_6d967d609874679f",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_a7702161e82950d0",
+"kept_source": null,
+"merged_id": "murm_872e0af9077009ba",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"geo_source",
+"lat",
+"location_precision",
+"lon"
+]
+},
+{
+"kept_id": "rec_5f2c29990f43bfd1",
+"kept_source": "transition_network",
+"merged_id": "murm_efeccca8340e453e",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_392dd14a3eb5a5e7",
+"kept_source": "transition_network",
+"merged_id": "murm_ce7fdad515bd3b77",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_7a3c5c9423de5f17",
+"kept_source": null,
+"merged_id": "murm_805b43a65409cb7c",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "rec_8c82495992ba5015",
+"kept_source": "transition_network",
+"merged_id": "murm_2b933970629bb0cb",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "org_903115",
+"kept_source": "transition_network",
+"merged_id": "murm_ee0b552ae5ec4fcc",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903134",
+"kept_source": "transition_network",
+"merged_id": "murm_690b2473ebd292d0",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903160",
+"kept_source": "transition_network",
+"merged_id": "murm_f6eb92e647f4764e",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903175",
+"kept_source": "transition_network",
+"merged_id": "murm_51e3848b461a76ff",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903182",
+"kept_source": "transition_network",
+"merged_id": "murm_d4657f8d3c7c3cb0",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903185",
+"kept_source": "transition_network",
+"merged_id": "murm_dea8b947759267cc",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903504",
+"kept_source": "transition_network",
+"merged_id": "murm_f5f9ee1c3c1aa840",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903560",
+"kept_source": "transition_network",
+"merged_id": "murm_4ced31453d8228ac",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "org_903611",
+"kept_source": "transition_network",
+"merged_id": "murm_5fdb68d0f27264c1",
+"evidence": "location",
+"country": "US",
+"fields_copied": [
+"website"
+]
+},
+{
+"kept_id": "murm_96c1a97ed0d2bf4a",
+"kept_source": "murmurations",
+"merged_id": "murm_01693ad7bf1e32ba",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "murm_8b9df94f8b30d53a",
+"kept_source": "murmurations",
+"merged_id": "murm_61bbb558baf91ab2",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "murm_ac563611fc18e265",
+"kept_source": "murmurations",
+"merged_id": "murm_a465f73c52de3c80",
+"evidence": "location",
+"country": "US",
+"fields_copied": []
+},
+{
+"kept_id": "murm_a0fc5a5e613bc7aa",
+"kept_source": "murmurations",
+"merged_id": "murm_273b54c9d38ff84c",
+"evidence": "location",
+"country": "ZA",
+"fields_copied": []
+}
+]
