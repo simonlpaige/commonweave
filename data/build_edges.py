@@ -29,7 +29,6 @@ import csv
 import json
 import math
 import os
-import sqlite3
 import sys
 from collections import defaultdict, Counter
 from datetime import datetime, timezone
@@ -40,8 +39,10 @@ except ImportError:
     print("PyYAML required: pip install pyyaml", file=sys.stderr)
     sys.exit(1)
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import map_rows
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-DB_PATH = os.path.join(ROOT, 'data', 'commonweave_directory.db')
 MAP_DIR = os.path.join(ROOT, 'data', 'map')
 FEDERATIONS_YAML = os.path.join(ROOT, 'data', 'federations.yaml')
 RELATIONSHIPS_CSV = os.path.join(ROOT, 'data', 'relationships.csv')
@@ -83,29 +84,37 @@ def confidence_band(w):
 def load_orgs(db):
     """Pull every Tier A/B/C geocoded org. Edges only ever live between these.
 
-    Returns a dict: org_id -> { 'id', 'lat', 'lon', 'f' (section), 't' (tier),
-    'name', 'cc' }.
+    Returns a dict keyed by the published id: { 'id', 'lat', 'lon',
+    'f' (section), 't' (tier), 'name', 'cc' }. Which rows qualify, and how the
+    tier is read, is decided in map_rows.py so every map file agrees.
     """
+    columns = map_rows.table_columns(db)
     c = db.cursor()
-    c.execute("""
-        SELECT id, name, lat, lon, framework_area, country_code, quality_tier
+    c.execute(f"""
+        SELECT id, name, lat, lon, framework_area, country_code, {map_rows.tier_sql(columns)}
         FROM organizations
-        WHERE status='active' AND lat IS NOT NULL AND lon IS NOT NULL
-          AND quality_tier IN ('tier_a', 'tier_b', 'tier_c')
+        WHERE {map_rows.map_where(columns)}
+        ORDER BY id
     """)
     orgs = {}
     for org_id, name, lat, lon, area, cc, tier in c.fetchall():
-        orgs[org_id] = {
-            'id': f'org_{org_id}',
-            '_db_id': org_id,
+        pid = map_rows.public_id(org_id)
+        orgs[pid] = {
+            'id': pid,
+            '_db_id': pid,
             'name': name or '',
             'lat': lat,
             'lon': lon,
-            'f': area or 'democracy',
+            'f': map_rows.canonical_section(area),
             'cc': cc or '',
-            't': (tier or 'tier_d').replace('tier_', '').upper(),
+            't': tier,
         }
     return orgs
+
+
+def short_id(pid):
+    """org_123 -> 123, so edge ids for integer-keyed rows keep their old form."""
+    return pid[4:] if pid.startswith('org_') and pid[4:].isdigit() else pid
 
 
 def score_derived(p1, p2, dist_km):
@@ -177,7 +186,7 @@ def build_proximity_edges(orgs, weak=False):
                 if not weak and score < WEAK_LINK_FLOOR:
                     continue
                 cands.append((dist, score, p2, same_section, key))
-            cands.sort(key=lambda x: -x[1])  # highest score first
+            cands.sort(key=lambda x: (-x[1], x[2]['_db_id']))  # highest score first; id breaks ties
             for dist, score, p2, same_section, key in cands[:MAX_EDGES_PER_ORG]:
                 if edge_count[p1['_db_id']] >= MAX_EDGES_PER_ORG:
                     break
@@ -196,7 +205,7 @@ def build_proximity_edges(orgs, weak=False):
                     )
                 a, b = sorted([p1['_db_id'], p2['_db_id']])
                 edges.append({
-                    'id': f'edge_org_{a}_org_{b}',
+                    'id': f'edge_{a}_{b}',
                     'source_id': p1['id'],
                     'target_id': p2['id'],
                     'edge_type': edge_type,
@@ -228,30 +237,31 @@ def build_federation_edges(orgs, db):
 
     edges = []
     c = db.cursor()
+    columns = map_rows.table_columns(db)
     for fed in cfg.get('federations', []):
-        hub_id = fed.get('hub_id')
+        hub_id = map_rows.public_id(fed.get('hub_id'))
         if hub_id not in orgs:
-            print(f"  skipping {fed.get('name')}: hub org_{hub_id} not geocoded / not Tier A/B/C")
+            print(f"  skipping {fed.get('name')}: hub {hub_id} is not on the map")
             continue
         hub = orgs[hub_id]
         members = fed.get('members') or {}
         member_ids = set()
         if 'from_source' in members:
             src = members['from_source']
-            c.execute("""SELECT id FROM organizations
-                         WHERE source = ? AND status='active'
-                           AND lat IS NOT NULL AND lon IS NOT NULL
-                           AND quality_tier IN ('tier_a','tier_b','tier_c')""", (src,))
+            c.execute(f"""SELECT id FROM organizations
+                          WHERE source = ? AND {map_rows.map_where(columns)}""", (src,))
             for (mid,) in c.fetchall():
+                mid = map_rows.public_id(mid)
                 if mid != hub_id and mid in orgs:
                     member_ids.add(mid)
         for mid in members.get('member_ids', []) or []:
+            mid = map_rows.public_id(mid)
             if mid != hub_id and mid in orgs:
                 member_ids.add(mid)
 
-        for mid in member_ids:
+        for mid in sorted(member_ids):
             m = orgs[mid]
-            a, b = sorted([hub_id, mid])
+            a, b = sorted([short_id(hub_id), short_id(mid)])
             edge_id = f'edge_fed_{a}_{b}'
             explanation = (
                 f"{m['name']} is listed as a member of {fed.get('short') or fed.get('name')}."
@@ -292,9 +302,9 @@ def build_verified_edges(orgs):
         reader = csv.DictReader(f)
         for row in reader:
             try:
-                sid = int(row['source_id'].replace('org_', ''))
-                tid = int(row['target_id'].replace('org_', ''))
-            except (ValueError, KeyError):
+                sid = map_rows.public_id(row['source_id'].strip())
+                tid = map_rows.public_id(row['target_id'].strip())
+            except (AttributeError, KeyError):
                 skipped += 1
                 continue
             if sid not in orgs or tid not in orgs:
@@ -303,7 +313,7 @@ def build_verified_edges(orgs):
             s = orgs[sid]
             t = orgs[tid]
             edges.append({
-                'id': row.get('id') or f'edge_rel_{min(sid, tid)}_{max(sid, tid)}',
+                'id': row.get('id') or 'edge_rel_' + '_'.join(sorted([short_id(sid), short_id(tid)])),
                 'source_id': s['id'],
                 'target_id': t['id'],
                 'edge_type': 'verified_relationship',
@@ -327,12 +337,14 @@ def main():
     parser.add_argument('--out', default=os.path.join(MAP_DIR, 'edges.json'))
     parser.add_argument('--legacy-out', default='',
                         help='Optional: also write a legacy compact edges file. Empty disables.')
+    parser.add_argument('--db', help="database to read (default: COMMONWEAVE_DB, then this clone's data directory)")
     args = parser.parse_args()
 
     os.makedirs(MAP_DIR, exist_ok=True)
 
-    print(f"Loading orgs from {DB_PATH}...")
-    db = sqlite3.connect(DB_PATH)
+    db_path = map_rows.resolve_db_path(args.db)
+    print(f"Loading orgs from {db_path}...")
+    db = map_rows.connect_readonly(db_path)
     orgs = load_orgs(db)
     print(f"  {len(orgs):,} geocoded Tier A/B/C orgs")
 

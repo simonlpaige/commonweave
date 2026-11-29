@@ -19,13 +19,16 @@ bar. Each feature carries:
   properties.completeness  # 0..100, brief's section_coverage * quality
   properties.section_count # how many of 10 sections are present
 """
+import argparse
 import json
 import os
-import sqlite3
+import sys
 from collections import defaultdict, Counter
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import map_rows
+
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
-DB_PATH = os.path.join(ROOT, 'data', 'commonweave_directory.db')
 SRC_TOPO = os.path.join(ROOT, 'data', 'map', '_src', 'countries-50m.topojson')
 OUT_PATH = os.path.join(ROOT, 'data', 'map', 'regions.geojson')
 
@@ -224,13 +227,16 @@ def topojson_to_geojson(topo, object_name='countries'):
 
 def build_country_aggregates(db):
     """Per-country aggregates joined to ISO alpha-2 country codes."""
+    columns = map_rows.table_columns(db)
+    tier = map_rows.tier_sql(columns)
+    tiers = ','.join(f"'{t}'" for t in map_rows.MAP_TIERS)
     c = db.cursor()
-    c.execute("""
+    c.execute(f"""
         SELECT country_code, framework_area, COUNT(*),
-               SUM(CASE WHEN quality_tier IN ('tier_a','tier_b') THEN 1 ELSE 0 END)
+               SUM(CASE WHEN {tier} IN ('A','B') THEN 1 ELSE 0 END)
         FROM organizations
-        WHERE status='active' AND framework_area IS NOT NULL
-          AND quality_tier IN ('tier_a','tier_b','tier_c')
+        WHERE {map_rows.active_sql(columns)} AND framework_area IS NOT NULL
+          AND {tier} IN ({tiers})
         GROUP BY country_code, framework_area
     """)
     countries = defaultdict(lambda: {
@@ -241,7 +247,7 @@ def build_country_aggregates(db):
             continue
         countries[cc]['org_count'] += count
         countries[cc]['verified_count'] += (verified or 0)
-        countries[cc]['sections'][area] += count
+        countries[cc]['sections'][map_rows.canonical_section(area)] += count
 
     # Completeness: section_coverage * (0.5 + 0.5 * quality_ratio).
     for cc, data in countries.items():
@@ -250,11 +256,14 @@ def build_country_aggregates(db):
         quality_ratio = (data['verified_count'] / data['org_count']) if data['org_count'] else 0
         data['completeness'] = round(section_coverage * (0.5 + 0.5 * quality_ratio) * 100, 1)
         data['section_count'] = section_count
-        data['sections'] = dict(data['sections'])
+        data['sections'] = dict(sorted(data['sections'].items()))
     return dict(countries)
 
 
 def main():
+    parser = argparse.ArgumentParser(description='Build data/map/regions.geojson.')
+    parser.add_argument('--db', help="database to read (default: COMMONWEAVE_DB, then this clone's data directory)")
+    args = parser.parse_args()
     if not os.path.exists(SRC_TOPO):
         raise SystemExit(f"Missing {SRC_TOPO}. Download world-atlas@2 countries-50m.json first.")
     print("Loading TopoJSON...")
@@ -264,7 +273,7 @@ def main():
     print(f"  decoded {len(features)} country features")
 
     print("Loading aggregates from DB...")
-    db = sqlite3.connect(DB_PATH)
+    db = map_rows.connect_readonly(map_rows.resolve_db_path(args.db))
     aggs = build_country_aggregates(db)
     db.close()
     print(f"  {len(aggs)} countries with at least one Tier A/B/C org")

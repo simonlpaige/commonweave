@@ -34,6 +34,12 @@ Mapping:
   - geo_source     = 'murmurations' (publisher-supplied; precision unknown)
   - framework_area = from tags, '' when no tag matches (never guessed)
   - alignment_score= 2, the floor used by other thematic ingesters
+  - tier           = not set. A profile in an opt-in index is not a review,
+                     so new rows carry no trust tier and stay off the map
+                     until one is recorded.
+  - id             = assigned by the database when ids are integers; when the
+                     database keys rows by text, 'murm_' + a hash of the
+                     profile URL (see row_id).
 
 Usage:
     python ingest_murmurations.py --dry-run          # fetch + count, no DB needed
@@ -169,16 +175,56 @@ def fetch_all(refresh=False):
     return nodes, total
 
 
+REQUIRED_COLUMNS = ('source_id', 'alignment_score', 'date_added', 'tags')
+
+
+def row_id(evidence_url):
+    """Stable id for a new row when the database keys rows by text.
+
+    Derived from the profile URL, so a second run yields the same id. Rows
+    that already exist keep whatever id they have; nothing is renumbered.
+    """
+    return 'murm_' + hashlib.sha1(evidence_url.encode('utf-8')).hexdigest()[:16]
+
+
+def table_shape(db):
+    """Return (column names, True when `id` is an auto-assigned integer key)."""
+    info = list(db.execute('PRAGMA table_info(organizations)'))
+    columns = {row[1] for row in info}
+    id_type = next((str(row[2] or '').upper() for row in info if row[1] == 'id'), '')
+    return columns, id_type == 'INTEGER'
+
+
 def upsert(db, rows):
+    columns, integer_id = table_shape(db)
+    missing = [col for col in REQUIRED_COLUMNS if col not in columns]
+    if missing:
+        raise RuntimeError(
+            'organizations lacks ' + ', '.join(missing) + '. This looks like a database rebuilt from '
+            'public exports; run data/migrations/005_recovered_schema_columns.py against it first.')
     for col, typedef in [('evidence_url', 'TEXT'), ('evidence_fetched_at', 'TEXT'),
                          ('legibility', "TEXT DEFAULT 'unknown'")]:
         ensure_column(db, 'organizations', col, typedef)
+    columns, integer_id = table_shape(db)
+    # A database rebuilt from public exports keys rows by text and assigns
+    # nothing itself, so an insert without an id would create a row no export
+    # or merge can refer to.
+    extra_cols, extra_marks = '', ''
+    if not integer_id:
+        extra_cols, extra_marks = ', id', ',?'
+    stamp_cols = [col for col in ('created_at', 'updated_at') if col in columns]
     c = db.cursor()
     now = datetime.now(timezone.utc).isoformat()
     inserted = updated = 0
     for r in rows:
-        c.execute('SELECT id FROM organizations WHERE source=? AND source_id=?', (SOURCE, r['source_id']))
+        c.execute('SELECT id, evidence_url FROM organizations WHERE source=? AND source_id=?',
+                  (SOURCE, r['source_id']))
         existing = c.fetchone()
+        if existing and existing[1] and existing[1] != r['evidence_url']:
+            # Same source_id, different profile: source_id is only the last
+            # URL segment, so two publishers can share one. Never rename an
+            # existing row to another organization.
+            continue
         if existing:
             # Refresh publisher-supplied fields; never overwrite a reviewed
             # framework_area, description or legibility.
@@ -196,16 +242,22 @@ def upsert(db, rows):
                  r['tags'], r['framework_area'], r['evidence_url'], now, existing[0]))
             updated += 1
         else:
+            values = [r['name'], r['country_code'], r['state_province'], r['city'], r['lat'], r['lon'],
+                      SOURCE if r['lat'] is not None else None,
+                      r['website'], r['framework_area'], r['tags'], SOURCE, r['source_id'],
+                      now, r['evidence_url'], now]
+            if not integer_id:
+                values.append(row_id(r['evidence_url']))
+            values += [now] * len(stamp_cols)
             c.execute(
-                """INSERT INTO organizations
+                f"""INSERT INTO organizations
                    (name, country_code, state_province, city, lat, lon, geo_source,
                     website, framework_area, tags, source, source_id, alignment_score,
-                    status, date_added, legibility, evidence_url, evidence_fetched_at)
-                   VALUES (?,?,?,?,?,?,?,?,?,?,?,?,2,'active',?,'unknown',?,?)""",
-                (r['name'], r['country_code'], r['state_province'], r['city'], r['lat'], r['lon'],
-                 SOURCE if r['lat'] is not None else None,
-                 r['website'], r['framework_area'], r['tags'], SOURCE, r['source_id'],
-                 now, r['evidence_url'], now))
+                    status, date_added, legibility, evidence_url, evidence_fetched_at
+                    {extra_cols}{''.join(', ' + col for col in stamp_cols)})
+                   VALUES (?,?,?,?,?,?,?,?,?,?,?,?,2,'active',?,'unknown',?,?
+                           {extra_marks}{',?' * len(stamp_cols)})""",
+                values)
             inserted += 1
     db.commit()
     return inserted, updated
@@ -235,16 +287,28 @@ def main():
     ap.add_argument('--out', help='also write parsed rows to this JSON file')
     args = ap.parse_args()
 
+    if not args.dry_run and not os.environ.get('COMMONWEAVE_DB'):
+        sys.exit('A real run writes to a database. Name it with COMMONWEAVE_DB; '
+                 'there is no implicit default. Nothing was fetched or changed.')
+
     print(f"{'[DRY RUN] ' if args.dry_run else ''}Ingesting Murmurations ({SCHEMA})")
     nodes, total = fetch_all(refresh=args.refresh)
-    seen, rows = set(), []
+    seen, rows, shadowed = {}, [], 0
     for n in nodes:
         r = parse_node(n)
-        if r and r['source_id'] not in seen:
-            seen.add(r['source_id'])
+        if not r:
+            continue
+        if r['source_id'] not in seen:
+            seen[r['source_id']] = r['evidence_url']
             rows.append(r)
+        elif seen[r['source_id']] != r['evidence_url']:
+            shadowed += 1
 
     lines = [f"Mode: {'dry-run' if args.dry_run else 'real'}"] + summarize(nodes, rows, total)
+    # Known limit: source_id is the last segment of the profile URL, so
+    # profiles published as <site>/murmurations.json all share one id and only
+    # the first is kept. Counted here so the gap is visible in every run.
+    lines.append(f'Profiles not used because another profile has the same source id: {shadowed}')
     if args.out:
         with open(args.out, 'w', encoding='utf-8') as f:
             json.dump(rows, f, ensure_ascii=False)
@@ -253,7 +317,7 @@ def main():
         db = get_db()
         inserted, updated = upsert(db, rows)
         db.close()
-        lines += [f'Inserted: {inserted}', f'Updated: {updated}']
+        lines += [f"Database: {os.environ['COMMONWEAVE_DB']}", f'Inserted: {inserted}', f'Updated: {updated}']
     print('\n' + '\n'.join(lines))
     with open(LOG_PATH, 'a', encoding='utf-8') as f:
         f.write(f"\n# ingest_murmurations run - {datetime.now(timezone.utc):%Y-%m-%d %H:%M:%SZ}\n\n")
