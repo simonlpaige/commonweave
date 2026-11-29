@@ -1,30 +1,29 @@
 {
   "orgs_total_db": 154480,
   "orgs_in_directory": 154480,
-  "orgs_on_map": 29423,
+  "orgs_on_map": 18034,
   "countries_with_at_least_one_org": 174,
   "countries_with_geocoded_org": 102,
   "by_tier": {
     "A_curated": 0,
-    "B_verified": 15042,
-    "C_inferred": 4538,
+    "B_verified": 3879,
+    "C_inferred": 14155,
     "D_unverified_off_map": 0
   },
   "by_section": {
-    "democracy": 9583,
-    "healthcare": 6072,
-    "education": 3867,
-    "food": 3518,
-    "housing_land": 2642,
-    "ecology": 2274,
-    "cooperatives": 1264,
-    "recreation_arts": 127,
+    "democracy": 7871,
+    "food": 3168,
+    "healthcare": 2688,
+    "housing_land": 2085,
+    "cooperatives": 1102,
+    "ecology": 919,
+    "education": 110,
     "energy_digital": 75,
-    "unknown": 1
+    "recreation_arts": 16
   },
   "by_country": {
     "US": 13557,
-    "GB": 13316,
+    "GB": 1928,
     "DE": 389,
     "CH": 302,
     "IT": 157,
@@ -88,5 +87,24 @@
   ],
   "last_built": "2026-05-22T23:29:26Z",
   "last_built_date": "2026-05-22",
-  "source_script": "commonweave/tools/rebuild_map_data.py"
+  "source_script": "commonweave/tools/rebuild_map_data.py",
+  "map_repair": {
+    "script": "data/repair_map_points.py",
+    "date": "2026-11-29",
+    "tier_reference": "a33bb86:data/map/orgs.geojson",
+    "points_before": 29423,
+    "points_with_valid_tier_before": 19580,
+    "points_after": 18034,
+    "tiers_restored": {
+      "B": 135,
+      "C": 9707
+    },
+    "moved_to_city_centroid": {
+      "GB": 11
+    },
+    "taken_off_map": {
+      "no_usable_locality": 11388,
+      "tier_not_in_reference": 1
+    }
+  }
 }

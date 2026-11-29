@@ -58,7 +58,7 @@ The shipped release, search, and map files disagree. Counts below describe recor
 |---|---:|---|
 | April 27 release | 158,715 distinct record IDs | Candidate rows; entity deduplication and activity still need review. |
 | Country search files | 144,731 rows | Actual files differ from the search index's claimed total. |
-| Map points file | 29,423 points | Many coordinates are approximate or shared centroids; a pin does not establish service reach. |
+| Map points file | 18,034 points | 29,423 at the audit; on 2026-11-29, 11,388 UK rows with no usable locality were taken off the country centroid and off the map ([list](data/map/unplaced.json)). Many remaining coordinates are approximate or shared centroids; a pin does not establish service reach. |
 
 See the [audit and limits](docs/DATA-AUDIT-2026-09-05.md) and [machine-readable report](reports/data-audit-2026-09-05/summary.json). Do not combine old database counts with public-map counters or describe a structural audit as verification of every organization.
 
