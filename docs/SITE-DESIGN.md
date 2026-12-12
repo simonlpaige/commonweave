@@ -1,6 +1,6 @@
 # Commonweave site design and voice
 
-Updated November 28, 2026. This replaces the September paper-and-serif design.
+Updated December 11, 2026.
 
 ## What the site is for
 
@@ -23,6 +23,12 @@ by how well each combination is documented. Each goal links to the map's List
 view for that goal (`map.html#goal=<id>&view=list`). A test in
 `tests/knowledge.test.js` fails if the home page and the goal data disagree.
 
+The topic and text filters in `assets/js/goals.js` work together. A goal can
+belong to several topics. Keep its `data-topics` values in sync with the
+buttons and add common synonyms in `data-keywords`. Leave links and evidence
+groups in HTML so all goals work without JavaScript. Keep untested ideas
+distinct from documented combinations even in filtered results.
+
 ## Look
 
 `assets/css/site.css` holds the tokens and every content-page style.
@@ -30,22 +36,17 @@ view for that goal (`map.html#goal=<id>&view=list`). A test in
 audit tools. Briefs get `briefs/briefs.css`, written by
 `tools/build-circuit-briefs.py`.
 
-- **Ground and ink.** White ground, near-black text, grey rules. Sections are
-  separated by a single ink rule, with the heading in a left column on wide
-  screens (`.band`).
-- **Blue means you can act on it.** Links, buttons, focus rings, the current
-  page. Do not use blue for decoration.
-- **Yellow means unverified.** The `.note` block, the `mark` highlight and the
-  dashed `.status-open` label carry caveats about the data: approximate pins,
-  unreviewed records, untested combinations, missing roles. Keep caveats in
-  these, next to the data they qualify.
-- **Type.** Archivo, self-hosted from `assets/fonts/` (SIL Open Font License;
-  no request leaves the site). Headings use the narrower width at weight 700.
-  No uppercase letter-spaced labels and no italic display type.
-- **Shapes.** 4px corners, 1px borders, no shadows on content, no gradients.
-  Lists and ruled rows are preferred to cards.
-- **Dark mode** follows the visitor's system setting through the tokens. The
-  map canvas stays light because the basemap and point colours are fixed.
+- **Ground and ink.** Use warm ivory, forest ink and fine rules. Keep dense
+  results in lists. Rust marks active topics, and yellow flags uncertainty.
+  Keep an explicit text explanation beside every caveat.
+- **Typography.** Fraunces for display headings and the brand, Archivo for
+  controls, prose and smaller headings. Both are local WOFF2 files with
+  their SIL Open Font Licenses in `assets/fonts/`.
+- **Illustration.** The home landscape is an AI-generated illustration of a
+  fictional place. It is decorative, so it has empty alt text. Keep the
+  words in HTML and the text clear of the illustration at zoom.
+- **Dark mode.** Follow the system setting. Keep the illustrated cover
+  and map canvas light with their own contrasting ink.
 - Color can distinguish map categories, but must not be the only identifier:
   category names are always written in ink beside the dot.
 

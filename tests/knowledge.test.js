@@ -84,3 +84,26 @@ test('home page offers every map goal, with evidence links that resolve', () => 
     assert.ok(heading, 'Missing circuit heading for ' + goal.circuit.anchor);
   }
 });
+
+test('topic filters cover every static goal and only reference available buttons', () => {
+  const home = fs.readFileSync(path.join(base, 'index.html'), 'utf8');
+  const filters = [...home.matchAll(/data-filter="([^"]+)"/g)].map(m => m[1]).filter(t => t !== 'all');
+  const rows = [...home.matchAll(/<li data-topics="([^"]+)".*?<a class="goal"/g)];
+  assert.equal(rows.length, (home.match(/<a class="goal"/g) || []).length);
+  assert.ok(filters.length > 0);
+  assert.deepEqual(new Set(rows.flatMap(m => m[1].split(' '))), new Set(filters));
+  assert.match(home, /class="topics"[^>]+hidden/);
+});
+
+test('the debate and its links to claims, tests and revisions open in the reader', () => {
+  const {headingSlug} = require('../assets/js/document-reader.js');
+  for (const name of ['RED-TEAM', 'FALSIFIERS', 'CLAIMS', 'README', 'OPEN-PROBLEMS', 'THEORY-OF-CHANGE']) {
+    const source = fs.readFileSync(path.join(base, name + '.md'), 'utf8');
+    for (const [, file, hash] of source.matchAll(/\]\(([A-Z-]+)\.md#([^)]+)\)/g)) {
+      if (name !== 'RED-TEAM' && !['RED-TEAM', 'FALSIFIERS', 'CLAIMS'].includes(file)) continue;
+      const target = fs.readFileSync(path.join(base, file + '.md'), 'utf8');
+      const ids = [...target.matchAll(/^#{1,6} (.+)$/gm)].map(m => headingSlug(m[1]));
+      assert.ok(ids.includes(hash), name + ' links to missing ' + file + '#' + hash);
+    }
+  }
+});

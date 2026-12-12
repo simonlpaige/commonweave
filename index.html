@@ -33,9 +33,9 @@
 </script>
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=bbb05598465e">
+<link rel="stylesheet" href="assets/css/site.css?v=ade914bedbcd">
 </head>
-<body>
+<body class="home">
 <a class="skip-link" href="#main-content">Skip to content</a>
 <!-- cw:header:start -->
 <header data-site-header class="cw-header">
@@ -45,73 +45,95 @@
   </nav>
 </header>
 <!-- cw:header:end -->
-<main id="main-content" class="page" tabindex="-1">
+<main id="main-content" tabindex="-1">
   <section class="home-hero" aria-labelledby="home-heading">
-    <h1 id="home-heading">Find organizations already working on a <mark>shared need</mark>.</h1>
-    <p class="lede">Commonweave is an open directory of cooperatives, community land trusts, mutual aid networks and other community organizations. Pick something you want to do and a place. It lists organizations to investigate for each role, and shows the roles where it has no record.</p>
-    <div class="actions">
-      <a class="btn" href="#goals">Choose a goal</a>
-      <a class="btn-secondary" href="map.html">Open the map</a>
-      <a class="btn-secondary" href="directory.html">Search by country</a>
+    <div class="page">
+      <h1 id="home-heading">Find groups that<br> <em>share your goal.</em></h1>
+      <p class="lede">Explore an open directory of cooperatives, land trusts and mutual aid networks working on shared needs around the world.</p>
+      <div class="actions">
+        <a class="btn" href="map.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17m6-14v17"/></svg>Explore the map</a>
+        <a class="btn-secondary" href="directory.html">Browse directory <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a>
+      </div>
     </div>
-    <p class="note">Every record is a lead to check, not an endorsement. A listing does not establish current services, and a suggested connection is not a partnership. <a href="pipeline.html">What the data can tell you</a></p>
+    <img src="assets/images/river-valley.webp" alt="" width="1682" height="935" fetchpriority="high">
   </section>
 
-  <section id="goals" class="band band-wide" aria-labelledby="goals-heading">
-    <header>
-      <h2 id="goals-heading">Start with a goal</h2>
-      <p>Each goal needs several kinds of organization. Choosing one opens the list of candidates for each role; pick a country and city there. Goals are grouped by how well the combination is documented.</p>
+  <div class="page">
+  <section id="goals" aria-labelledby="goals-heading">
+    <header class="goals-top">
+      <h2 id="goals-heading">Explore by goal</h2>
+      <label class="goal-search" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+        <span class="sr-only">Search goals</span><input id="goal-query" type="search" placeholder="Search goals" autocomplete="off">
+      </label>
     </header>
+    <div class="topics" role="group" aria-label="Filter goals by topic" hidden>
+      <button type="button" data-filter="all" aria-pressed="true"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 3h12v12H3zm18 0h12v12H21zM3 21h12v12H3zm18 0h12v12H21z"/></svg>All goals</button>
+      <button type="button" data-filter="housing" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 16 14 5l12 11M5 14v18h18V14M11 32V21h6v11M21 11l6-5 7 7M31 11v21h-8M27 17v3m0 4v3"/><circle cx="14" cy="14" r="2"/></svg>Housing</button>
+      <button type="button" data-filter="food" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 33V9M18 10Q12 5 18 1q6 4 0 9ZM18 17Q9 16 8 7q9 1 10 10ZM18 17q9-1 10-10-9 1-10 10ZM18 25Q9 24 8 15q9 1 10 10ZM18 25q9-1 10-10-9 1-10 10ZM18 32Q6 31 3 21q12 1 15 11Zm0 0q12-1 15-11-12 1-15 11Z"/></svg>Food</button>
+      <button type="button" data-filter="care" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M18 17 9 9C4 2 14-2 18 5c4-7 14-3 9 4ZM2 13v10l9 10h14l9-10V13q-4 0-5 8l-6 5 5-5q-1-3-4-1l-6 5-6-5q-3-2-4 1l5 5-6-5q-1-8-5-8ZM18 25v8"/></svg>Health & care</button>
+      <button type="button" data-filter="work" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M2 13h6v16H2zm26 0h6v16h-6zM8 16l6-5 6 1 8 4M8 26l9 6q2 1 3-1l7-6M28 26 17 16l-4 4q-3 2-4-1l7-7M17 23l6 5m-9-2 6 5M18 2v5M9 4l3 4m15-4-3 4"/></svg>Work</button>
+      <button type="button" data-filter="earth" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M3 33 26 10M9 27C0 4 22 11 32 2c0 17-1 32-23 25ZM15 21h10m-5-5h6m-11 5v-7m5 2v-4M1 10h6M4 7v6"/></svg>Environment</button>
+      <button type="button" data-filter="tech" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m11 33 7-21 7 21M14 25h8m-10 6 9-9m3 9-9-9M10 5a10 10 0 0 0 0 14m16 0a10 10 0 0 0 0-14M6 2a15 15 0 0 0 0 20m24 0a15 15 0 0 0 0-20"/><circle cx="18" cy="12" r="3"/></svg>Technology</button>
+      <button type="button" data-filter="civic" aria-pressed="false"><svg viewBox="0 0 36 36" aria-hidden="true"><path d="m2 12 16-9 16 9ZM3 15h30M6 18v9m4-9v9m6-9v9m4-9v9m6-9v9m4-9v9M4 30h28M2 33h32"/><circle cx="18" cy="8.5" r="1"/></svg>Civic life</button>
+    </div>
+    <div class="goal-summary">
+      <p id="goal-count" role="status" hidden></p>
+      <button id="reset-goals" type="button" hidden>Clear filters</button>
+      <a href="find-community-organizations.html">How to check a lead <span aria-hidden="true">→</span></a>
+    </div>
+    <p id="no-goals" class="note" hidden>Try another topic or a shorter search, or <a href="directory.html">look up an organization by name</a>.</p>
     <div class="goal-group">
-      <h3>Tried together <span class="status status-ok">Combination documented</span></h3>
-      <p>Sources show these kinds of organization working together on the problem. Each write-up lists what went wrong as well.</p>
+      <h3>Tried together</h3>
+      <p>These roles have worked together somewhere. Check each local lead before you rely on it.</p>
       <ul class="goal-list">
-          <li><a class="goal" href="map.html#goal=circuit-labor_for_housing&amp;view=list">Build permanently affordable homes with organized labor</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#labor-for-housing-pipeline" aria-label="Evidence for: Build permanently affordable homes with organized labor">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-housing_justice_pipeline&amp;view=list">Help tenants stay, or buy their building</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#tenant-purchase-and-anti-displacement-pipeline" aria-label="Evidence for: Help tenants stay, or buy their building">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-housing_first&amp;view=list">Move people from homelessness into stable housing</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#housing-first-partnership" aria-label="Evidence for: Move people from homelessness into stable housing">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-worker_transition&amp;view=list">Keep jobs when a firm closes or its owner retires</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#worker-ownership-transition" aria-label="Evidence for: Keep jobs when a firm closes or its owner retires">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-care_work_ownership&amp;view=list">Make care jobs sustainable for the people doing them</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#care-work-with-a-union-and-a-stake" aria-label="Evidence for: Make care jobs sustainable for the people doing them">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-anchor_procurement&amp;view=list">Keep institutional spending in the local economy</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#anchor-procurement-and-community-wealth" aria-label="Evidence for: Keep institutional spending in the local economy">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-crisis_response&amp;view=list">Send health responders to mental health and welfare calls</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#non-police-crisis-response" aria-label="Evidence for: Send health responders to mental health and welfare calls">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-community_food_system&amp;view=list">Connect growers, a food hub and food access</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#local-food-security-loop" aria-label="Evidence for: Connect growers, a food hub and food access">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-community_broadband&amp;view=list">Bring fast internet to an underserved rural area</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#cooperative-rural-broadband" aria-label="Evidence for: Bring fast internet to an underserved rural area">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-cooperative_incubator&amp;view=list">Set up cooperative development support</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#cooperative-development-pipeline" aria-label="Evidence for: Set up cooperative development support">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-community_schools&amp;view=list">Support children and families through a school</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-school-hub" aria-label="Evidence for: Support children and families through a school">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-participatory_budgeting&amp;view=list">Give residents a say over part of a public budget</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#participatory-budgeting" aria-label="Evidence for: Give residents a say over part of a public budget">Evidence</a></li>
+          <li data-topics="housing work" data-keywords="union affordable homes"><a class="goal" href="map.html#goal=circuit-labor_for_housing&amp;view=list">Build permanently affordable homes with organized labor</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#labor-for-housing-pipeline" aria-label="Evidence for: Build permanently affordable homes with organized labor">Evidence</a></li>
+          <li data-topics="housing" data-keywords="rent renters eviction"><a class="goal" href="map.html#goal=circuit-housing_justice_pipeline&amp;view=list">Help tenants stay, or buy their building</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#tenant-purchase-and-anti-displacement-pipeline" aria-label="Evidence for: Help tenants stay, or buy their building">Evidence</a></li>
+          <li data-topics="housing care"><a class="goal" href="map.html#goal=circuit-housing_first&amp;view=list">Move people from homelessness into stable housing</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#housing-first-partnership" aria-label="Evidence for: Move people from homelessness into stable housing">Evidence</a></li>
+          <li data-topics="work" data-keywords="cooperative worker ownership"><a class="goal" href="map.html#goal=circuit-worker_transition&amp;view=list">Keep jobs when a firm closes or its owner retires</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#worker-ownership-transition" aria-label="Evidence for: Keep jobs when a firm closes or its owner retires">Evidence</a></li>
+          <li data-topics="care work"><a class="goal" href="map.html#goal=circuit-care_work_ownership&amp;view=list">Make care jobs sustainable for the people doing them</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#care-work-with-a-union-and-a-stake" aria-label="Evidence for: Make care jobs sustainable for the people doing them">Evidence</a></li>
+          <li data-topics="work civic"><a class="goal" href="map.html#goal=circuit-anchor_procurement&amp;view=list">Keep institutional spending in the local economy</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#anchor-procurement-and-community-wealth" aria-label="Evidence for: Keep institutional spending in the local economy">Evidence</a></li>
+          <li data-topics="care civic"><a class="goal" href="map.html#goal=circuit-crisis_response&amp;view=list">Send health responders to mental health and welfare calls</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#non-police-crisis-response" aria-label="Evidence for: Send health responders to mental health and welfare calls">Evidence</a></li>
+          <li data-topics="food" data-keywords="farm agriculture"><a class="goal" href="map.html#goal=circuit-community_food_system&amp;view=list">Connect growers, a food hub and food access</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#local-food-security-loop" aria-label="Evidence for: Connect growers, a food hub and food access">Evidence</a></li>
+          <li data-topics="civic tech" data-keywords="broadband wifi"><a class="goal" href="map.html#goal=circuit-community_broadband&amp;view=list">Bring fast internet to an underserved rural area</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#cooperative-rural-broadband" aria-label="Evidence for: Bring fast internet to an underserved rural area">Evidence</a></li>
+          <li data-topics="work"><a class="goal" href="map.html#goal=circuit-cooperative_incubator&amp;view=list">Set up cooperative development support</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#cooperative-development-pipeline" aria-label="Evidence for: Set up cooperative development support">Evidence</a></li>
+          <li data-topics="civic care"><a class="goal" href="map.html#goal=circuit-community_schools&amp;view=list">Support children and families through a school</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-school-hub" aria-label="Evidence for: Support children and families through a school">Evidence</a></li>
+          <li data-topics="civic"><a class="goal" href="map.html#goal=circuit-participatory_budgeting&amp;view=list">Give residents a say over part of a public budget</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#participatory-budgeting" aria-label="Evidence for: Give residents a say over part of a public budget">Evidence</a></li>
       </ul>
     </div>
     <div class="goal-group">
-      <h3>Each part has evidence <span class="status status-part">Parts documented separately</span></h3>
+      <h3>Documented separately</h3>
       <p>Every role has a record of working somewhere. The combination itself has not been documented.</p>
       <ul class="goal-list">
-          <li><a class="goal" href="map.html#goal=circuit-community_health_mesh&amp;view=list">Reach people that clinics miss</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-health-mesh" aria-label="Evidence for: Reach people that clinics miss">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-safety_and_repair&amp;view=list">Reduce violence and repair harm without relying only on prison</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-safety-and-repair" aria-label="Evidence for: Reduce violence and repair harm without relying only on prison">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-land_stewardship_alliance&amp;view=list">Keep land healthy and in use</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#land-stewardship-alliance" aria-label="Evidence for: Keep land healthy and in use">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-community_energy_transition&amp;view=list">Start a community energy project</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-energy-transition" aria-label="Evidence for: Start a community energy project">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-disaster_resilience_grid&amp;view=list">Prepare neighbours and services before a disaster</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#disaster-resilience-grid" aria-label="Evidence for: Prepare neighbours and services before a disaster">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-eldercare_commons&amp;view=list">Help older neighbours stay at home</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#eldercare-commons" aria-label="Evidence for: Help older neighbours stay at home">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-technology_oversight&amp;view=list">Give workers and residents a say over AI and surveillance tools</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-oversight-of-technology" aria-label="Evidence for: Give workers and residents a say over AI and surveillance tools">Evidence</a></li>
+          <li data-topics="care"><a class="goal" href="map.html#goal=circuit-community_health_mesh&amp;view=list">Reach people that clinics miss</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-health-mesh" aria-label="Evidence for: Reach people that clinics miss">Evidence</a></li>
+          <li data-topics="civic"><a class="goal" href="map.html#goal=circuit-safety_and_repair&amp;view=list">Reduce violence and repair harm without relying only on prison</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-safety-and-repair" aria-label="Evidence for: Reduce violence and repair harm without relying only on prison">Evidence</a></li>
+          <li data-topics="earth"><a class="goal" href="map.html#goal=circuit-land_stewardship_alliance&amp;view=list">Keep land healthy and in use</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#land-stewardship-alliance" aria-label="Evidence for: Keep land healthy and in use">Evidence</a></li>
+          <li data-topics="earth"><a class="goal" href="map.html#goal=circuit-community_energy_transition&amp;view=list">Start a community energy project</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-energy-transition" aria-label="Evidence for: Start a community energy project">Evidence</a></li>
+          <li data-topics="earth civic"><a class="goal" href="map.html#goal=circuit-disaster_resilience_grid&amp;view=list">Prepare neighbours and services before a disaster</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#disaster-resilience-grid" aria-label="Evidence for: Prepare neighbours and services before a disaster">Evidence</a></li>
+          <li data-topics="care"><a class="goal" href="map.html#goal=circuit-eldercare_commons&amp;view=list">Help older neighbours stay at home</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#eldercare-commons" aria-label="Evidence for: Help older neighbours stay at home">Evidence</a></li>
+          <li data-topics="work civic tech"><a class="goal" href="map.html#goal=circuit-technology_oversight&amp;view=list">Give workers and residents a say over AI and surveillance tools</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#community-oversight-of-technology" aria-label="Evidence for: Give workers and residents a say over AI and surveillance tools">Evidence</a></li>
       </ul>
     </div>
     <div class="goal-group">
-      <h3>Untested <span class="status status-open">Hypothesis, no checked precedent</span></h3>
+      <h3>Untested ideas</h3>
+      <p>We haven’t verified a precedent for these combinations.</p>
       <ul class="goal-list">
-          <li><a class="goal" href="map.html#goal=circuit-food_waste_loop&amp;view=list">Turn surplus food into meals and compost</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#food-waste-to-soil-loop" aria-label="Evidence for: Turn surplus food into meals and compost">Evidence</a></li>
-          <li><a class="goal" href="map.html#goal=circuit-civic_information_commons&amp;view=list">Rebuild shared local information</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#civic-information-commons" aria-label="Evidence for: Rebuild shared local information">Evidence</a></li>
+          <li data-topics="earth food"><a class="goal" href="map.html#goal=circuit-food_waste_loop&amp;view=list">Turn surplus food into meals and compost</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#food-waste-to-soil-loop" aria-label="Evidence for: Turn surplus food into meals and compost">Evidence</a></li>
+          <li data-topics="civic tech"><a class="goal" href="map.html#goal=circuit-civic_information_commons&amp;view=list">Rebuild shared local information</a><a class="goal-evidence" href="doc.html?file=SOLUTION-CIRCUITS#civic-information-commons" aria-label="Evidence for: Rebuild shared local information">Evidence</a></li>
       </ul>
     </div>
     <div class="goal-group">
       <h3>Broad starting points</h3>
       <p>Category searches with no specific precedent behind them.</p>
       <ul class="goal-list">
-          <li><a class="goal" href="map.html#goal=food&amp;view=list">Build a community food project</a></li>
-          <li><a class="goal" href="map.html#goal=housing&amp;view=list">Explore community owned housing</a></li>
-          <li><a class="goal" href="map.html#goal=cooperative&amp;view=list">Start or strengthen a cooperative</a></li>
-          <li><a class="goal" href="map.html#goal=energy&amp;view=list">Explore community energy</a></li>
-          <li><a class="goal" href="map.html#goal=care&amp;view=list">Strengthen community care</a></li>
+          <li data-topics="food"><a class="goal" href="map.html#goal=food&amp;view=list">Build a community food project</a></li>
+          <li data-topics="housing"><a class="goal" href="map.html#goal=housing&amp;view=list">Explore community owned housing</a></li>
+          <li data-topics="work"><a class="goal" href="map.html#goal=cooperative&amp;view=list">Start or strengthen a cooperative</a></li>
+          <li data-topics="earth"><a class="goal" href="map.html#goal=energy&amp;view=list">Explore community energy</a></li>
+          <li data-topics="care"><a class="goal" href="map.html#goal=care&amp;view=list">Strengthen community care</a></li>
       </ul>
     </div>
-    <p class="small muted" style="margin:20px 0 0">Not sure where to begin? <a href="find-community-organizations.html">Read the short guide to building a shortlist</a>, or <a href="doc.html?file=SOLUTION-CIRCUITS">compare all the combinations and their evidence</a>.</p>
+    <p class="small muted">A listing gives you a lead to check. You’ll need to confirm current services and partnerships. A missing record may reflect a gap in our data. <a href="doc.html?file=SOLUTION-CIRCUITS">Compare the evidence</a>.</p>
   </section>
 
   <section class="band" aria-labelledby="use-heading">
@@ -128,7 +150,7 @@
   <section id="about" class="band" aria-labelledby="about-heading">
     <header>
       <h2 id="about-heading">What the data can and cannot tell you</h2>
-      <p>Counted from the published files in the audit of September 5, 2026.</p>
+      <p>The September 5, 2026 audit covers the download and search files. The map was rebuilt later.</p>
     </header>
     <div>
       <dl class="figures">
@@ -155,6 +177,7 @@
       <h2 id="topics-heading">The framework behind it</h2>
       <p>A set of proposals about meeting shared needs through cooperation, common ownership and democratic decisions. They are hypotheses, published with their critique.</p>
       <p><a href="knowledge.html">Read the framework</a></p>
+      <p><a href="doc.html?file=RED-TEAM">Explore four challenges to the proposal</a></p>
     </header>
     <ul class="link-list">
       <li><a href="knowledge.html#healthcare">Healthcare</a><span>Care, access and the people who provide it</span></li>
@@ -179,7 +202,9 @@
       <div class="actions"><a class="btn-secondary" href="participate.html">Contribute a correction or idea</a></div>
     </div>
   </section>
+  </div>
 </main>
+<script src="assets/js/goals.js?v=75070c4e7371"></script>
 <!-- cw:footer:start -->
 <footer data-site-footer class="cw-footer">
   <div class="cw-footer-inner">

@@ -17,7 +17,7 @@ None of these problems is solved. Several positions below are weaker than the cl
 | [Nation states](#nation-states) | #2 | States stay; work through national enabling law and municipal practice | Medium |
 | [Power vacuum](#power-vacuum) | #3 | After a transition, sustained mobilization pointed at building institutions predicts survival | Medium |
 | [Historical wrongs](#historical-wrongs) | #4 | Material repair plus truth-telling; neither works alone | Medium |
-| [Principled refusers](#principled-refusers) | #5 | Allow exit from paying and receiving together, where a community supports its own | Low |
+| [Principled refusers](#principled-refusers) | #5 | Let people decline governance while retaining individual access to essentials | Low |
 | [Prisons](#prisons) | #6 | Shrink the use of prison where evidence exists; say plainly where it does not | Medium |
 | [AI governance](#ai-governance) | #7 | Binding limits come from law and bargaining; consultation alone has not changed decisions | Medium |
 | [Cultural diversity](#cultural-diversity) | #8 | Protect exit and a floor of rights; leave the rest local | Low |
@@ -119,7 +119,7 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 *How do you handle people who genuinely don't want to participate in collective governance?*
 
-**Working position.** Ostrom-style sanctions address people who take without contributing. A person who refuses on principle is different, and existing law has handled that by pairing the exemption with a waiver: you may stop paying if you also stop receiving, and if your community demonstrably looks after its own.
+**Working position.** People can decline to govern, volunteer or receive a service, and can return later. Neither a group nor its representative can waive another person’s access to essentials. Duties to fund shared services or respect ecological limits need separate public justification. The narrow exemptions below are analogies with limits.
 
 **Evidence.**
 - US law lets members of a recognized religious sect opposed to insurance apply for exemption from the self-employment tax, provided they waive all benefits and the sect makes provision for its dependent members. [26 U.S.C. § 1402(g)](https://www.law.cornell.edu/uscode/text/26/1402).
@@ -127,11 +127,11 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 **Against.** Both exemptions are narrow and religious. The Yoder opinion says a philosophical and personal choice, like Thoreau's, would not qualify, and one justice dissented in part over whether the children's own wishes were heard. An exit that parents choose for children is not consent. Universal entitlements cannot be waived on a child's behalf under the framework's own first principle.
 
-**Test.** If a community that has opted out of a shared system shows worse outcomes for its children or dependent adults than the surrounding population, the exemption is harming people who did not choose it and should be narrowed.
+**Test.** Compare fictional requests with equal needs, varying membership and attendance. A refusal, delay beyond the service deadline or demand for public disclosure on those grounds defeats the access claim. Remove the condition and repeat the test. A successful exercise still needs evidence of actual receipt, including by dependents.
 
 **Organizations.** None. This is a rule question.
 
-**Still needed.** Any evidence from non-religious cases, and a position on refusal that harms others, such as refusing vaccination or ecological limits.
+**Still needed.** Compare secular arrangements for sharing costs when people use different providers. Who funds continuity if a group stops delivering?
 
 ## Prisons
 
@@ -193,7 +193,7 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 *What is the role of spirituality, religion, and personal belief systems?*
 
-**Working position.** No special role and no exclusion. Faith communities are participants on the same terms as others, and they are already a large share of the directory's food, care and housing records. The accommodation in [principled refusers](#principled-refusers) applies.
+**Working position.** No special role and no exclusion. Faith communities are participants on the same terms as others, and they are already a large share of the directory's food, care and housing records. Every person retains the option to seek essentials independently of a group. See [principled refusers](#principled-refusers).
 
 **Evidence.** Only the legal accommodations cited above were checked. The directory shows the practical point: for example, the eldercare and food-access role rules match many church-run pantries and homes.
 
@@ -280,7 +280,7 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 *Democratic Sovereignty vs. Ecological Equilibrium: who defines planetary boundaries, and who enforces them when democratic institutions disagree?*
 
-**Working position.** No single body does this, and the README's claim that limits are "pre-political" overstates it. Three imperfect mechanisms exist and work better together: constitutional courts that protect future people's freedoms, statutory guardians who speak for a place or for future generations, and secure community tenure. Each has failed alone.
+**Working position.** Independent assessments can bound the risks. Deciding whose risks to accept requires public authority and a right of appeal. Possible checks include constitutional courts, guardians for a place or future generations, and secure community tenure. Their combined effectiveness remains uncertain.
 
 **Evidence.**
 - Scientists assess six of nine planetary boundaries as transgressed ([Richardson et al., 2023](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10499318/)), and seven by a 2025 update ([Stockholm Resilience Centre](https://www.stockholmresilience.org/news--events/general-news/2025-09-24-seven-of-nine-planetary-boundaries-now-breached)).
@@ -292,17 +292,17 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 **Against.** The German ruling rested on freedom over time; the court rejected the claim that the state had failed a duty to protect. Wales's commissioner can only recommend, with a duty on bodies to comply or explain, and the 2019 decision against a motorway cited cost and environmental harm without crediting the Act ([decision letter](https://www.gov.wales/sites/default/files/publications/2019-06/m4-corridor-around-newport-decision-letter.pdf)). Citizens' assemblies are advisory; Ireland's 2018 referendum passed with 1,429,981 votes to 723,632 ([official result](https://www.referendum.ie/archive/referendum-on-the-regulation-of-termination-of-pregnancy-thirty-sixth-amendment-of-the-constitution-bill-2018/)) only after parliament and government chose to act. The review of Ostrom's principles is "uncertain as to whether the principles may apply to systems at a variety of scales".
 
-**Test.** Track the three German, Welsh and New Zealand mechanisms for ten years. If none has blocked a major extraction or infrastructure decision that a government wanted, they are symbolic and the tension is unresolved in practice.
+**Test.** For one shared basin, publish the period, cumulative limit, uncertainty, allocation, prior use and authority to intervene. At period end reconcile actual withdrawals across jurisdictions, unmet essential needs and displaced harm. An overrun defeats the claim that the limit held. Missing measurements leave it unresolved. Even a successful veto cannot establish a net reduction by itself. [Try the shortage case](RED-TEAM.md#what-if-there-is-too-little-water).
 
 **Organizations.** [Land stewardship alliance](SOLUTION-CIRCUITS.md#land-stewardship-alliance), [Community energy transition](SOLUTION-CIRCUITS.md#community-energy-transition).
 
-**Still needed.** The README sentence "Planetary boundaries are pre-political" should be revisited. The measurements are scientific. Choosing which risks to accept is a political act.
+**Still needed.** Who can revise a limit when credible assessments conflict? Define how downstream people and rights holders can contest decisions without suspending emergency delivery.
 
 ## Unglamorous work
 
 *Voluntary Contribution vs. Universal Sufficiency: who does the necessary work nobody wants?*
 
-**Working position.** Paid workers, with a union and where possible an ownership stake. The documented attempts to cover care through volunteering or time credits shrank once paid public provision arrived. This supports claim C3 and narrows "voluntary contribution" to mean nobody works under threat of destitution.
+**Working position.** Budget for paid coverage and backup. Give workers collective bargaining power and a role in scheduling. The cases below give reasons to question reliance on unpaid labor. Whether a premium over regular pay is necessary remains open.
 
 **Evidence.**
 - Cooperative Home Care Associates combines worker ownership with a union contract and reports turnover below comparable agencies. [Rutgers case study](https://cleo.rutgers.edu/wp-content/uploads/2023/01/CASE-STUDY-CHCA.pdf).
@@ -311,11 +311,11 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 **Against.** Fewer than half of the home-care co-op's workers are members, and its wages depend on public reimbursement rates. Community health worker programs show a positive return in one analysis, but the underlying differences in hospital use were not statistically significant ([Kangovi et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC8564553/)). Nothing here covers sanitation or night work outside care.
 
-**Test.** FALSIFIERS.md F-FW-2 stands: one large care network sustained for ten years on unpaid labor without elevated burnout would weaken this.
+**Test.** [F-FW-2](FALSIFIERS.md#f-fw-2-skilled-care-work-cannot-be-sustained-as-voluntary-surplus) asks whether unpaid care can sustain coverage. Compare regular pay with extra pay separately, holding the staffing and scheduling model constant.
 
 **Organizations.** [Care work with a union and a stake](SOLUTION-CIRCUITS.md#care-work-with-a-union-and-a-stake), [Eldercare commons](SOLUTION-CIRCUITS.md#eldercare-commons).
 
-**Still needed.** The README's ordering "automation first, then rotation, then compensation premiums" has no evidence behind rotation. Pay should come first until someone finds some.
+**Still needed.** Compare coverage, retention, missed care and family hours across pay arrangements. A full rota can hide pressure on relatives.
 
 ## Local exclusion
 
@@ -327,7 +327,7 @@ None of these problems is solved. Several positions below are weaker than the cl
 
 **Against.** Local control has excluded people in documented cases (see [cultural diversity](#cultural-diversity)). Members can also vote a commons out of existence, as at Seward Park ([history](https://sewardparkcoop.com/spc_history.html)), and a 68% vote kept Penn South limited-equity only in exchange for tax relief ([history](https://www.pennsouth.coop/penn-south-history.html)).
 
-**Test.** If a commons institution's member demographics diverge from its catchment area by more than a set margin for five years with no corrective action, the floor is not being enforced.
+**Test.** A demographic gap warrants investigation. Even with proportional membership, test whether someone unable to travel or attend meetings can receive the same service in time and seek a confidential remedy. An avoidable denial calls for immediate relief and independent review. Do not wait for a demographic trend or ask someone to risk a real denial. Where no reviewer can order relief, identify that protection as missing.
 
 **Organizations.** [Tenant purchase and anti-displacement pipeline](SOLUTION-CIRCUITS.md#tenant-purchase-and-anti-displacement-pipeline).
 

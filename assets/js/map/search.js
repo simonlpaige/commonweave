@@ -69,7 +69,12 @@
     if (circuit.sensitive) box.append(el('p', 'pathway-gap', 'Care needed: ' + circuit.sensitive));
     return box;
   }
+  function updateListTitle() {
+    const goal = P().GOALS.find(item => item.id === $('need-goal').value);
+    $('list-title').textContent = goal ? goal.label : 'Organizations and possible roles';
+  }
   function renderResults() {
+    updateListTitle();
     resultInto($('need-result'), false);
     resultInto($('discovery-list-results'), true);
   }
@@ -189,6 +194,7 @@
     return true;
   }
   function invalidateResults() {
+    updateListTitle();
     lastResult = null; chosen = {}; stepPages = {};
     $('need-result').replaceChildren();
     $('discovery-list-results').replaceChildren(el('p', 'pathway-gap', $('need-status').textContent));
