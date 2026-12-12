@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated": "2026-11-29T00:00-06:00",
+  "updated": "2026-12-11T00:00-06:00",
   "notes": "Machine-readable list of agent-ready tasks for Commonweave. Pick one. See AGENTS.md for workflow.",
   "tasks": [
     {
@@ -434,6 +434,7 @@
       "acceptance_criteria": [
         "The person consents to notes being published, or the notes are anonymized",
         "The first point of confusion is recorded in their words",
+        "Record whether they can clear a topic and search, open a goal, and distinguish a documented combination from a confirmed local partnership",
         "One change is proposed, and the largest obstacle is fixed or filed",
         "No outreach is sent by an automated agent"
       ]

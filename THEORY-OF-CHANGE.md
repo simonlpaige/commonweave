@@ -198,11 +198,13 @@ The specific mechanism: economic obsolescence of the colonial project (it was si
 
 ### Mechanism 4: Parallel Institution Building
 
-**The argument:** When the alternative is demonstrably better, migration happens whether the incumbent consents or not. Email didn't ask the postal service for permission. Wikipedia didn't negotiate with Encyclopaedia Britannica. Build the replacements and let migration occur.
+**The argument.** A credible alternative can give people a way out or improve their bargaining position. A cheaper offer can still fail if households cannot pay connection fees, face contractual barriers or distrust the provider. Even widespread switching may leave control of rates unchanged.
 
-**Where it worked:**
+[The broadband test](FALSIFIERS.md#f-fw-6-broadband-switching-and-control) separates a local forecast of switching from a claim about power. [The cost objection](RED-TEAM.md#who-pays-for-an-exit) asks who covers the old service after users leave.
 
-*Wikipedia vs. Encyclopaedia Britannica:* EB (in print form) was sold for approximately 400 dollars for the complete set. Wikipedia is free. EB stopped printing in 2012. This was not a campaign or a negotiation; it was just migration to a better product.
+**Limits of the analogies**
+
+A reader can try Wikipedia while keeping a printed encyclopedia. A tenant may need a landlord’s permission to connect a new service. Substitution in one setting tells us little about barriers in the other.
 
 *Rojava (Democratic Federation of Northern Syria):* From 2012-2013, in the vacuum created by the Syrian civil war, Kurdish communities in northeast Syria built parallel institutions based on Murray Bookchin's "democratic confederalism": people's communes at the neighborhood level, district councils, cooperatives, women's councils with blocking power on decisions affecting women, and the women's defense units (YPJ) providing security. By 2024 this administration governs roughly 4-5 million people across a territory the size of Massachusetts.
 
@@ -232,7 +234,7 @@ The lesson is specific and important: the Commune had working parallel instituti
 
 Marx's "The Civil War in France" (1871) drew the conclusion that the bourgeois state cannot be repurposed but must be broken. Lenin operationalized this into "the dictatorship of the proletariat." The framework here reaches a different conclusion: the Commune's failure was specifically a military-security problem, not a governance-design problem. The institutions worked. They needed either armed defense or a demilitarization of the opposing force -- not a more revolutionary governance model.
 
-**The honest assessment:** Parallel institution building is the most promising pre-transfer strategy because it doesn't require opponents' permission and creates working proof-of-concept. But it has two hard limits:
+**Assessment.** Building an alternative can test whether an idea works locally. Scaling it raises further problems, including these two risks.
 1. Within capitalist markets, cooperatives and commons reach competitive ceilings they cannot individually break through.
 2. Institutions without security provision are vulnerable to armed destruction.
 
@@ -262,19 +264,12 @@ Marx's "The Civil War in France" (1871) drew the conclusion that the bourgeois s
 
 ## Phase 2: The Transfer
 
-Not a revolution -- a migration. But a migration that some will resist, and that resistance can be violent.
+The proposed outcome is a durable shift in who controls a specific decision. A local experiment might change bargaining terms, reach new people, coexist with the existing service or fail. The five mechanisms above could reinforce or undermine one another. Whether any combination works across sectors remains open.
 
-The transfer is not a single event. It is a phase shift. Conditions accumulate gradually and transformation appears sudden -- which is how phase transitions work. You heat water for a long time and then it boils.
-
-The framework's theory of transfer requires all five mechanisms operating simultaneously in mutual reinforcement:
-
-1. **Selective abundance crosses key thresholds.** Automation, AI, and renewable energy make specific necessities dramatically cheaper -- not universally free, but cheap enough that the old economy's logic starts breaking in visible ways. Energy, information, and basic food production lead. Housing, care, and land follow on different timelines.
-
-2. **The network activates.** Prepared systems go live at scale. What was a local pilot becomes regional infrastructure. What was a prototype becomes the default.
-
-3. **Institutions transform from within and under pressure.** People inside governments, corporations, hospitals, and schools -- who have been part of the network or who simply see that the new way works -- begin redirecting their institutions toward the new systems. Internal defectors are critical, especially within security institutions. Where institutions resist, coalition pressure, democratic processes, and nonviolent non-cooperation provide the force that goodwill alone cannot.
-
-4. **The old system loses its base.** Some structures become unnecessary and are absorbed into new democratic frameworks. Others are actively dismantled through democratic processes. Others resist and are bypassed. Not all transitions are graceful.
+1. **Name the constraint.** Would a lower production cost reach users after distribution, maintenance and labor? Compare a new provider with improving the current service on the same budget.
+2. **Check participation.** Record new access, continued use, barriers to switching and effects on those who stay. A public subsidy or a family’s time counts as a resource.
+3. **Trace authority.** Identify who controlled a consequential decision before and after, who could block it and what actually changed. A vote that nobody implements gives weak evidence of power.
+4. **Decide whether to expand.** If essential access worsens or labor becomes coerced, protect existing users and repair the harm before expansion. A benefit limited to members merits a narrower claim.
 
 **What makes peaceful transfer possible:**
 - The new systems are already working and visibly better -- proof, not promises
@@ -330,12 +325,12 @@ The most dangerous thing a framework can become is sacred.
 
 The moment people defend the framework because it's *the framework* rather than because it's *working*, it has become the rigid ideology it sought to replace.
 
-**Proposed mechanism for self-revision:** Any core principle can be amended through a three-stage process: (1) public proposal with evidence that the principle is producing harmful outcomes, (2) citizens' assembly deliberation with structured pro/con testimony, (3) supermajority ratification (67%+). Deliberately hard but deliberately possible.
+**Proposed civic revision process.** Publish a proposed change and evidence of harm, hear opposing testimony in a citizens’ assembly and seek supermajority approval (67% is an untested suggestion). Changing a delivery rule is one thing. Letting a majority deprive dissenters of essentials would defeat equal standing. How to review a fundamental conflict remains open. Changes to this repository follow [its separate governance process](GOVERNANCE.md#what-cannot-be-decided-by-maintainers-alone).
 
 **Multi-horizon governance:**
 - *Short-term (1-5 years):* Elected/sortition-selected bodies handle operational governance.
 - *Medium-term (5-50 years):* Dedicated futures bodies (modeled on Finland's Parliamentary Committee for the Future or Wales's Future Generations Commissioner) with legal authority to block policies that sacrifice long-term wellbeing for short-term gain.
-- *Long-term (50-500+ years):* Ecological governance. Scientific bodies with democratic accountability but insulation from electoral pressure monitor and enforce ecological limits.
+- *Long-term (50-500+ years):* Independent scientific bodies assess ecological risks. Accountable authorities set and enforce shared limits subject to challenge by affected people. [Open questions](OPEN-PROBLEMS.md#ecological-limits).
 - *Precedent: The Iroquois Confederacy's seventh-generation principle* -- decisions evaluated for impact seven generations out (roughly 175 years). The question is not whether to aspire to this; it's how to institutionalize it.
 
 **Nested governance at scale (Ostrom's Principle 8):**

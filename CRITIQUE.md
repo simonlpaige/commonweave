@@ -1,6 +1,6 @@
 ﻿# Commonweave: Honest Critique & Correction Playbook
 
-> A section-by-section audit of logic flaws, magical thinking, and blind spots — followed by concrete fixes.
+> The original audit below preserves objections to earlier drafts. Some passages describe positions the project has since revised. For the latest debate on access, costs and control, see [Who gains power when people cooperate?](RED-TEAM.md) and the [current tests](FALSIFIERS.md).
 
 ---
 

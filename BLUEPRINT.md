@@ -229,15 +229,11 @@ Already covered in housing section above. The circular dependency is real and sh
 
 ### Democratic Sovereignty vs. Ecological Equilibrium
 
-What happens when a democratic majority votes to allow resource extraction that violates planetary limits? This is not hypothetical -- it is the story of every coal-dependent community that votes to keep mines open, every fishing village that votes against catch limits.
+A local vote can authorize a withdrawal that leaves another town short. Estimate the cumulative effect across the shared resource, including uncertainty and damage displaced elsewhere. Give affected communities, downstream residents and rights holders standing to challenge the evidence and the allocation.
 
-**The framework's position:** Ecological limits function like constitutional rights -- they are not subject to majority override. Just as a majority vote cannot legally strip a minority of civil rights in a constitutional democracy, a majority vote cannot strip future generations of a livable planet. Planetary boundaries are pre-political: they exist whether or not anyone votes for them.
+**Working rule.** Separate the independent assessment of risk from the public decision about a protective limit. Name the authority responsible for allocating within it and an independent reviewer empowered to order relief. A town may change its delivery rules within the limit. It cannot spend another town’s share or draw on an unapproved reserve.
 
-This means democratic sovereignty is real but bounded. You may govern how you live within the limits of what the earth can sustain. You may not vote to exceed those limits.
-
-**Open problem:** Who defines the planetary boundaries, and who enforces them when democratic institutions disagree? This requires a body of scientific governance that is itself democratically accountable but insulated from short-term political pressure. No such body currently exists at adequate scale. The IPCC comes closest in the climate domain but has no enforcement authority.
-
-This is a genuine constitutional design problem, not a rhetorical one. See Issue #35.
+[What if essential needs exceed the whole budget?](RED-TEAM.md#what-if-there-is-too-little-water) Who can revise a disputed limit remains open in [Issue #35’s working notes](OPEN-PROBLEMS.md#ecological-limits).
 
 ---
 
@@ -245,16 +241,9 @@ This is a genuine constitutional design problem, not a rhetorical one. See Issue
 
 If contribution is truly voluntary, who does the unglamorous work? Sewage treatment. Garbage collection. Elder care at 3 AM. Slaughterhouse labor. Psychiatric emergency response.
 
-Every intentional community, commune, and cooperative in history has confronted this. The kibbutz movement developed elaborate systems for task rotation, compensation differentials, and eventually reintroduced wage labor for roles voluntarism could not reliably fill. Historical analysis: Near & Moshe, "The Kibbutz Movement: A History" (2008).
+**Working rule.** A service guarantee needs funded staff and backup. Ask workers and service users, including nonmembers, to set coverage and workload limits. Give workers a way to refuse unsafe assignments without retaliation. Participation in a rotation is voluntary. Extra pay, different scheduling or automation each need a test against missed service, unpaid work and safety.
 
-**The framework's position:** Voluntary contribution means work is not performed under threat of starvation. It does not mean all work is equally pleasant. Mechanisms for necessary-but-unpleasant work, in order of preference:
-
-1. **Automation** -- priority target. If a task is necessary and undesirable, automate it first.
-2. **Rotation** -- shared burden distributed on a schedule.
-3. **Compensation premiums** -- additional resources for roles that remain undesirable after automation.
-4. **Genuine voluntarism** -- some people find meaning in work others find unpleasant. This is real and documented, not wishful thinking.
-
-**Open problem:** Free-rider dynamics are documented in every commons. Ostrom's design principles (clear boundaries, monitoring, graduated sanctions, conflict resolution, external recognition) are the best available empirical framework for managing realistic human behavior, but they require enforcement mechanisms not yet fully specified here. See RESEARCH.md and Issue #35.
+Informal help can fill gaps. State its limits and name who will review uncovered hours. If refusing a shift costs a family essential access, restore access and suspend the condition. [Evidence and limitations](OPEN-PROBLEMS.md#unglamorous-work).
 
 ---
 

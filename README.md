@@ -22,7 +22,7 @@ Ownership, institutions, public policy, and bargaining power all influence who b
 
 The directory includes cooperatives, community land trusts, mutual aid networks, open-source tools, participatory governance projects, community energy, and connector networks. These are candidate records, not endorsements or confirmed service providers. The [September 2026 audit](docs/DATA-AUDIT-2026-09-05.md) documents inconsistent public exports, unreliable locations, and evidence gaps. Suggested connections are hypotheses; a shared location or use case does not establish a partnership.
 
-It's not a manifesto. It's more like an engineering problem with a lot of political and historical constraints. The goal is to figure out what needs to be true for people to have food, shelter, healthcare, and a say in their own lives -- and then figure out how to make those things true.
+**What would count as progress?** Compare a cooperative with the best feasible public, private or mixed alternative for the same people and budget. Ask who actually receives the service, who carries the cost and who can change a decision. Those answers may point in different directions. [Four challenges to the framework](RED-TEAM.md) show why.
 
 ### Selective Abundance, Not Post-Scarcity
 
@@ -35,7 +35,7 @@ Different resource categories may require different governance mechanisms. The t
 | Material provision (energy, basic food) | Solar power, community gardens | Production cost, distribution, affordability, storage, land and labor | Cooperative provision; shared infrastructure; access rules | Unfunded maintenance, exclusion, or capture of distribution | Centre for Renewable Energy and Action on Climate Change [NG] |
 | Digital resources (information, software) | Learning platforms, shared reference works | Access, hosting, maintenance, accessibility, contributor time | Open licensing; accountable stewardship; funded maintenance | Platform capture, neglected upkeep, unequal access | [Moodle](https://moodle.com/about/open-source/); [Wikimedia Foundation](https://wikimediafoundation.org/who-we-are/) — software and knowledge infrastructure, not evidence of universal access |
 | Persistently scarce (land, fresh water, rare minerals) | Urban land, aquifers, lithium | Physical limits; rival consumption | Democratic allocation; stewardship/usufruct models; Ostrom-style commons with monitoring and graduated sanctions | Enclosure; privatization of the governance body itself | ADDISON COURT HOUSING COOPERATIVE INC [US]; LANDWELL HOUSING COOPERATIVE [US] |
-| Skilled care (healthcare, childcare, eldercare) | Community health workers, midwives, teachers | Human labor hours; training pipeline | Recognized as essential work; compensation premiums; community health worker networks | Burnout and wage suppression when treated as volunteer surplus | Cooperative Home Care Associates (CHCA) [US] — a worker-owned home-care agency whose workers are also unionized; fewer than half of its workers are members ([case study](https://cleo.rutgers.edu/wp-content/uploads/2023/01/CASE-STUDY-CHCA.pdf), checked 2026-11-26) |
+| Skilled care (healthcare, childcare, eldercare) | Community health workers, midwives, teachers | Human labor hours; training pipeline | Funded staffing and backup, worker voice and a test of whether hard shifts need extra pay | Burnout and wage suppression when treated as volunteer surplus | Cooperative Home Care Associates (CHCA) [US] — a worker-owned home-care agency whose workers are also unionized; fewer than half of its workers are members ([case study](https://cleo.rutgers.edu/wp-content/uploads/2023/01/CASE-STUDY-CHCA.pdf), checked 2026-11-26) |
 | Ecological systems (atmosphere, oceans, biodiversity) | Carbon cycle, ocean fisheries, pollinator networks | Extraction limits, interdependence, delayed feedback; some uses are rival | Monitoring and use limits with democratic accountability; explicit review and appeal rules | Excess extraction, weak enforcement, or regulatory capture | Environmental Monitoring Group (EMG) [ZA] |
 | Attention and meaning | Culture, community, creative work | Cannot be manufactured or stockpiled | Cultural and institutional responses; time sovereignty | Commodification; algorithmic capture of attention for extraction | [NEEDS EXAMPLE] |
 | Cooperative economics (worker ownership, mutual aid) | Worker co-ops, mutual aid networks, credit unions | Capital access; competition from non-cooperative firms | Solidarity economy networks; preferential sourcing between co-ops; policy support (Marcora Law model) | Scale pressure causes drift back to conventional employment (Mondragon precedent) | Mutual Aid Twin Cities Housing Cooperative [US]; PRAGYA [GB] |
@@ -127,7 +127,7 @@ Three phases, one connective tissue. The phases are parallel tracks that co-evol
 
 **Phase 1 -- Pre-transfer:** Build the alternatives before anything collapses. Democratic infrastructure, food/healthcare/housing/energy systems designed for sufficiency rather than profit, cooperative economics. These need to be working at small scale before any transfer is realistic -- think of it as load testing before launch. Full specification: [BLUEPRINT.md](BLUEPRINT.md).
 
-**Phase 2 -- The transfer:** Not a revolution, a migration with resistance. The prepared alternatives scale up, institutions transform from within and under pressure, the old economy loses its revenue base. Full analysis of mechanisms and historical cases: [THEORY-OF-CHANGE.md](THEORY-OF-CHANGE.md).
+**Phase 2 — Shifts in power.** A credible alternative may attract users, improve the terms offered elsewhere or leave incumbents in control. Test each possibility sector by sector. [Theory of change](THEORY-OF-CHANGE.md#phase-2-the-transfer).
 
 **Phase 3 -- Maintenance:** The hard part isn't building the good world, it's keeping it from sliding back. Anti-backsliding mechanisms, beyond-GDP measurement, nested governance, ecological restoration. Phase 3 is the immune system. [THEORY-OF-CHANGE.md](THEORY-OF-CHANGE.md).
 
@@ -155,12 +155,12 @@ The framework requires an honest answer to the hardest question: *why would thos
 
 Most won't. Not voluntarily. Power does not become "irrelevant" because better alternatives exist. The history of fossil fuels, tobacco, feudal land tenure, and colonial governance shows that entrenched power fights to preserve itself long after superior alternatives are available.
 
-The framework relies on five mechanisms, in order of realism:
+Five mechanisms could shift power. Their relative importance is an open question.
 
 1. **Economic obsolescence.** Some power structures erode when technology changes -- newspaper classified ad revenue, taxi medallions, music label distribution monopolies. The framework identifies which current power structures are vulnerable to technological displacement and builds alternatives there first.
 2. **Democratic capture in reverse.** Electing people committed to commons-based policy into existing structures. Already happening: roughly 11,700 participatory budgeting processes counted worldwide in 2019, many required by national law ([OPEN-PROBLEMS.md](OPEN-PROBLEMS.md#nation-states)), community wealth building in Preston and Cleveland, state-level cooperative development legislation. Slow, boring, effective.
 3. **Coalition pressure.** Labor movements, consumer boycotts, shareholder activism, divestment campaigns. The anti-apartheid movement, marriage equality, the tobacco settlement -- none waited for the powerful to see the light.
-4. **Parallel institution-building.** Email didn't ask the postal service for permission. Wikipedia didn't negotiate with Encyclopaedia Britannica. When commons-based alternatives are demonstrably better, migration happens.
+4. **Parallel institution-building.** An alternative can give people leverage even when few switch. Measure access, sustained switching and authority over decisions separately. [A broadband test](FALSIFIERS.md#f-fw-6-broadband-switching-and-control) would let the switching and control claims fail independently.
 5. **Nonviolent non-cooperation.** When power refuses to yield: strikes, tax resistance, civil disobedience. The framework is nonviolent. It is not passive.
 
 **What the framework does NOT assume:** That power holders will voluntarily step aside. That the transition will be smooth or painless. Some power will have to be taken, even if the taking is nonviolent. Full engagement with historical cases: [THEORY-OF-CHANGE.md](THEORY-OF-CHANGE.md).
@@ -169,15 +169,14 @@ The framework relies on five mechanisms, in order of realism:
 
 ## Tensions and Tradeoffs
 
-The core principles are in tension with each other. These are not bugs -- they are the hardest design problems. They do not have clean answers.
+These are working interpretations of the principles. [Four hard cases](RED-TEAM.md) explain the objections behind them.
 
-**Democratic Sovereignty vs. Ecological Equilibrium:** What happens when a democratic majority votes to allow resource extraction that violates planetary boundaries? The framework's position: ecological limits function like constitutional rights -- not subject to majority override. A majority vote cannot strip future generations of a livable planet. Planetary boundaries are pre-political. **Open problem:** Who defines them, and who enforces them when democratic institutions disagree? No such body currently exists at adequate scale. (See Issue #35; working position in [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md#ecological-limits))
+**Who decides how much a community can use?** Physical limits constrain the choices. Science can estimate harms and uncertainty. Choosing a safety margin and sharing the remaining supply require accountable decisions across the whole affected area. A local majority cannot assign the costs to people downstream. [Who can revise a contested limit?](OPEN-PROBLEMS.md#ecological-limits)
 
-**Voluntary Contribution vs. Universal Sufficiency:** If contribution is truly voluntary, who does the unglamorous work? Sewage treatment, garbage collection, elder care at 3 AM. Every commune and cooperative in history has confronted this. The framework's position: voluntary contribution means work is not performed under threat of starvation. Mechanisms in order of preference: automation first, then rotation, then compensation premiums, then genuine voluntarism. **Open problem:** Free-rider dynamics are documented in every commons. Ostrom's design principles are the best available framework but require enforcement mechanisms not yet fully specified here. (See Issue #35; working position in [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md#unglamorous-work))
+**Who covers the night shift?** Someone must be able to turn down work without losing essentials. Budget for trained staff and backup before promising reliable care. Welcome voluntary help, count unpaid hours and test whether pay premiums improve coverage. [Who bears the gaps?](OPEN-PROBLEMS.md#unglamorous-work)
 
-**Common Ownership vs. Cultural Adaptation:** Local communities may govern *how* resources are distributed. They may not govern *whether* a person is entitled to food, shelter, healthcare, or safety. **Open problem:** Who decides when a community has crossed from adaptation into exclusion? This is the federalism problem in its oldest form. (See Issue #35; working position in [OPEN-PROBLEMS.md](OPEN-PROBLEMS.md#local-exclusion))
+**Can someone decline membership?** Local groups can choose how to deliver essentials. People retain their claim if they skip a meeting, decline a shift or leave a group. A shortage creates an obligation to report unmet need and seek relief. Check actual receipt, make an accessible alternative available and provide independent review. [What would reveal exclusion?](OPEN-PROBLEMS.md#local-exclusion)
 
-The framework does not assume humans are angels. It assumes systems designed for the full range of human behavior -- free-riding, status competition, in-group formation, apathy -- will produce better outcomes than systems that punish people for surviving under coercive conditions. See [RESEARCH.md](RESEARCH.md).
 
 ---
 

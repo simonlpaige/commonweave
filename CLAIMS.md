@@ -44,15 +44,12 @@ Related files: README.md (Selective Abundance section)
 Needed work: Cite at least 3 longitudinal studies of commons-based distribution outcomes for energy, software, or food. Add to RESEARCH.md.
 2026-11-26 note: one relevant case was source-checked. UK community energy growth collapsed when the feed-in tariff closed; 97% of new community capacity in 2019 had depended on it (SOLUTION-CIRCUITS.md, Community energy transition). That is one country and one policy, so the status stays draft, but it points toward the falsifier. See also C11.
 
-### C3. Skilled care work is a persistent scarcity that requires recognition and compensation premiums.
+### C3. A large care network relying on volunteers alone will struggle to sustain skilled care without excess burnout.
 
-Status: draft
-Confidence: medium
-Evidence: README "Selective Abundance" governance matrix. No directory examples currently filled in (cell marked [NEEDS EXAMPLE]).
-Falsifiers: Evidence that automation or AI substitutes substantially reduce demand for human caregivers (community health workers, midwives, eldercare) within a 10-year horizon. Or evidence that volunteer-only models scale sustainably.
-Related files: README.md (Selective Abundance section)
-Needed work: Cite community health worker compensation studies.
-2026-11-26 note: the README cell is filled with Cooperative Home Care Associates. Checked evidence leans toward the claim: Japan's eldercare time-credit schemes shrank after paid public care insurance began, and most kibbutzim moved to differential wages (OPEN-PROBLEMS.md, Unglamorous work). Neither is a test of the 10-year automation falsifier.
+- **Status** — draft, low confidence.
+- **Evidence** — [Unglamorous work](OPEN-PROBLEMS.md#unglamorous-work) reviews care work, time credits and worker ownership. Those cases do not isolate the effect of a wage premium.
+- **Falsifier** — [F-FW-2](FALSIFIERS.md#f-fw-2-skilled-care-work-cannot-be-sustained-as-voluntary-surplus).
+- **Needed work** — compare networks serving similar needs. The [README](README.md#tensions-and-tradeoffs) budgets for paid backup as a precaution. Whether hard shifts require extra pay is unresolved.
 
 ### C4. Directory entries with alignment_score >= 5 reflect organizations actually doing what the framework predicts.
 
@@ -129,6 +126,13 @@ Evidence: OPEN-PROBLEMS.md (Partial abundance). Checked cases where provision sh
 Falsifiers: A sample of 20 commons-based services that lost their main public funding line, of which more than half were still operating at similar scale two years later.
 Related files: OPEN-PROBLEMS.md, SOLUTION-CIRCUITS.md, README.md (Selective Abundance)
 Needed work: Build the sample. This claim cuts against a reading of C2 in which commons provision is self-sustaining.
+
+### C12. In a specified broadband rollout, a cheaper comparable cooperative offer will meet its year-one switching target and every subscriber class will gain a binding say over rates.
+
+- **Status** — unresolved, low confidence. No rollout selected or results claimed.
+- **Source of the prediction** — a narrower version of [parallel institution-building in the README](README.md#the-framework-in-90-seconds) and [Mechanism 4](THEORY-OF-CHANGE.md#mechanism-4-parallel-institution-building). The general prediction of automatic migration has been withdrawn.
+- **Counterexample to counting members as voters** — [Rural Broadband Cooperative bylaws](https://ruralbroadbandcoop.org/bylaws/), sections 1.2 and 3.6. Check the Basic Member exclusion alongside the general voting rule. The text alone cannot establish current practice.
+- **Falsifier and needed work** — [F-FW-6](FALSIFIERS.md#f-fw-6-broadband-switching-and-control). Register one forecast before launch and trace the first rate decision. Report both results even if they diverge.
 
 ---
 

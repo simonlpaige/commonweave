@@ -68,8 +68,7 @@ What changes if falsified: Add a "fragility" section to the framework. Identify 
 ### F-FW-2. Skilled care work cannot be sustained as voluntary surplus.
 
 Tied to: C3
-Test: A counterexample: a community health worker, midwife, or eldercare network that has operated at scale (>1,000 participants) for >10 years on volunteer labor without substantial wage compensation, and where worker burnout is not above non-volunteer baselines.
-What changes if falsified: Weaken the wage-premium claim. Add the conditions under which volunteer care can scale.
+A counterexample would be a volunteer-only skilled care network serving over 1,000 people annually for more than ten years. Compare like needs with a paid network over the same period using the same burnout measure, including leavers, missed care and unpaid family hours. If coverage holds without higher burnout or shifted work, withdraw the presumption against volunteer-only provision under those conditions. Incomplete records leave the comparison open. This test cannot establish whether an additional pay premium works.
 
 ### F-FW-3. Mycelial Strategy (cross-phase connective tissue) is necessary.
 
@@ -88,6 +87,22 @@ What changes if falsified: Move toward post-scarcity framing. Most current evide
 Tied to: C11, C2
 Test: Take 20 documented cases where a circuit's main public funding line or legal support was withdrawn. Record whether the service was operating at similar scale two years later.
 What changes if falsified: If more than half survive, C11 is wrong and the "partial abundance" position in OPEN-PROBLEMS.md is too pessimistic. If fewer than a quarter survive, the framework should describe these as publicly funded services with community governance, and stop describing them as alternatives to public provision.
+
+### F-FW-6. Broadband switching and control
+
+[Claim C12](CLAIMS.md#c12-in-a-specified-broadband-rollout-a-cheaper-comparable-cooperative-offer-will-meet-its-year-one-switching-target-and-every-subscriber-class-will-gain-a-binding-say-over-rates) makes two predictions. This is a proposed field test, separate from the directory usability pilot.
+
+**Before launch.** Archive the service boundary, start date, incumbent household count and the financing plan’s positive target for household switches still active at month 12. Fix comparable speed and reliability thresholds and compare first-year prices including installation, equipment and exit fees. Record prior voting rights. Without a comparable lower-cost offer, a defined cohort and a specific switch target, leave the migration forecast unresolved. Overall break-even subscriptions cannot substitute for switches.
+
+**After 12 months.** Count confirmed retained switches from that original cohort. Keep lockouts and refusals in the denominator. Report newly connected households, business accounts, unmet demand and incumbent price changes separately. Publish safe aggregates and the counting method. An independent reviewer should be able to reproduce the bounds without publishing household records.
+
+- If confirmed switches reach the target, the forecast holds locally.
+- If confirmed plus all unknown switches fall short, withdraw the forecast and revise the financing plan before proposing expansion.
+- Otherwise the forecast remains unresolved. For example, 34 confirmed and 4 unknown miss a target of 40. With 7 unknown the same forecast remains open.
+
+**At the first rate decision.** Trace each subscriber class, including discounted users, through the bylaws, elections, minutes, vetoes and implemented rates. A gain requires a new binding vote on rates or the right to elect a board with effective authority. An excluded class, unchanged rights for a class or an outside override defeats the claim of a gain for everyone. Withdraw that claim even if subscriptions exceed the target. Missing evidence or no decision yet leaves practice unresolved.
+
+**Interpretation.** Passing both tests supports this forecast in this place. It cannot identify why people switched or establish a general transition. When only access improves, report that narrower outcome. [Read the debate](RED-TEAM.md#who-gets-a-vote).
 
 ---
 
