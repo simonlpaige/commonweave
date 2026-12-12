@@ -181,6 +181,11 @@ async function loadIndex() {
       $('search-input').value = searchQuery;
       $('clear-btn').style.display = searchQuery ? '' : 'none';
       await selectCountry(initialCountry);
+      const state = initial.get('state');
+      if (currentCountry === 'US' && initialCountry === 'US' && state &&
+          usStateMeta && Object.hasOwn(usStateMeta.states, state) && !currentState) {
+        await selectState(state);
+      }
     }
   } catch(e) {
     content.innerHTML = '<div class="state-msg"><p>The directory could not load. <button onclick="location.reload()">Try again</button> or <a href="DIRECTORY.md">read the text directory</a>.</p></div>';
