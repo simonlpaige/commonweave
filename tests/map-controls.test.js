@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
-async function harness() {
+async function harness(extra = []) {
   const elements = new Map();
   class Element {
     constructor(tag) { this.tag = tag; this.value = ''; this.textContent = ''; this.children = []; this.events = {}; this.disabled = false; this.classList = { add() {}, remove() {} }; }
@@ -18,6 +18,7 @@ async function harness() {
   const document = { getElementById(id) { if (!elements.has(id)) elements.set(id, new Element('div')); return elements.get(id); }, createElement(tag) { return new Element(tag); } };
   const points = Array.from({ length: 8 }, (_, i) => ({ id: 'us-' + i, n: 'Food ' + i, f: 'food', t: 'B', cc: 'US', ci: 'Springfield', st: 'IL' }));
   points.push({ id: 'ca', n: 'Canadian Food', f: 'food', t: 'B', cc: 'CA', ci: 'Springfield', st: 'ON' });
+  points.push(...extra);
   let visible = [], resetCount = 0;
   const context = vm.createContext({ document, allPoints: points, Intl, URL, URLSearchParams, console,
     _setDiscoveryResultIds(ids) { visible = Array.from(ids); },
@@ -93,4 +94,26 @@ test('changing or clearing the practice updates the actual list and visible IDs'
   h.elements.get('need-clear').click();
   assert.equal(h.elements.get('need-practice').value, '');
   assert.equal(h.visible().length, 9);
+});
+
+test('KC guide link and two-city scope preserve distinct states and inference opt-in', async () => {
+  const base = {n: 'Garden', ci: 'KANSAS CITY', cc: 'US', st: 'KS', t: 'B', f: 'food'};
+  const h = await harness([{}, {st: 'MO'}, {st: 'MO', t: 'C'}, {st: 'IL'}, {ci: 'Overland Park'}]
+    .map((p, i) => ({...base, ...p, id: 'kc-' + i})));
+  const city = name => h.change('need-city', name);
+  h.change('need-country', 'US');
+  city('Kansas City, KS + MO, US');
+  assert.deepEqual(h.visible(), ['kc-0', 'kc-1']);
+  assert.equal(h.context.CommonweaveSearch.lastResult().inferredCount, 1);
+  assert.equal(h.elements.get('kc-list-guide').hidden, false);
+  city('Kansas City, MO, US');
+  assert.deepEqual(h.visible(), ['kc-1']);
+  city('Kansas City, KS, US');
+  assert.deepEqual(h.visible(), ['kc-0']);
+  city('Kansas City, IL, US');
+  assert.equal(h.elements.get('kc-guide').hidden, true);
+  city('Kansas City, KS + MO, US');
+  h.change('need-country', 'CA');
+  assert.deepEqual(h.visible(), ['ca']);
+  assert.equal(h.elements.get('kc-list-guide').hidden, true);
 });

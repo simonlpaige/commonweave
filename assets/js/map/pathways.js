@@ -96,11 +96,12 @@
     const inferredHidden = opts.countInferred && !opts.tiers.includes('C');
     const scoped = [], inferred = [];
     const cityKey = city && normalize(city.city);
+    const regions = city && (city.regions || [city.region || '']);
     for (const p of points) {
       if ((!opts.tiers.includes(p.t) && !(inferredHidden && p.t === 'C')) ||
           (opts.country && p.cc !== opts.country) || (opts.area && p.f !== opts.area) ||
           (opts.filter && !opts.filter(p))) continue;
-      if (city && (p.cc !== city.country || (p.st || '') !== (city.region || '') || normalize(p.ci) !== cityKey)) continue;
+      if (city && (p.cc !== city.country || !regions.includes(p.st || '') || normalize(p.ci) !== cityKey)) continue;
       if (practice && !global.CommonweavePractices.signals(p)[practice.key]) continue;
       if (inferredHidden && p.t === 'C') inferred.push(p);
       else scoped.push(p);

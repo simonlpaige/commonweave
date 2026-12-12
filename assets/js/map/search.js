@@ -86,7 +86,8 @@
     container.replaceChildren();
     if (!lastResult) return;
     const r = lastResult;
-    const place = r.city ? 'with recorded locality ' + cityLabel(r.city) : r.country ? 'in ' + r.country : 'across all countries';
+    const place = r.city?.regions ? 'in Kansas City, Kansas and Kansas City, Missouri'
+      : r.city ? 'with recorded locality ' + cityLabel(r.city) : r.country ? 'in ' + r.country : 'across all countries';
     const total = r.total.toLocaleString() + (r.total === 1 ? ' candidate record ' : ' candidate records ');
     const searched = r.total === r.searched ? '' : ' Searched ' + r.searched.toLocaleString() + ' records.';
     if (full) container.append(el('p', 'nr-summary', total + place + '.' + searched));
@@ -159,7 +160,7 @@
     const params = new URLSearchParams();
     const cc = r.country || r.city?.country;
     if (cc) params.set('country', cc);
-    if (cc === 'US' && r.city?.region) params.set('state', r.city.region);
+    if (cc === 'US' && r.city?.region && !r.city.regions) params.set('state', r.city.region);
     const query = $('need-input').value.trim() || r.city?.city;
     if (query) params.set('q', query);
     link.href = 'directory.html?' + params;
@@ -185,6 +186,9 @@
   function run(fit = true) {
     if (!ready) return;
     const city = selectedCity();
+    const kc = city?.country === 'US' && P().normalize(city.city) === 'kansas city' &&
+      (city.regions || ['KS', 'MO'].includes(city.region));
+    $('kc-guide').hidden = $('kc-list-guide').hidden = !kc;
     if ($('need-city').value.trim() && !city) {
       $('need-status').textContent = 'Choose a listed city including its region and country, or clear the city to search more broadly.';
       invalidateResults(); return false;
@@ -268,6 +272,10 @@
       const key = [P().normalize(c.city), c.region, c.country].join('|');
       if (!localities.has(key) || c.city !== c.city.toUpperCase()) localities.set(key, c);
     });
+    // Explicit two-city option. Keep exact state matching for each individual city.
+    if (['KS', 'MO'].every(st => localities.has('kansas city|' + st + '|US'))) {
+      localities.set('kc-pair', {city: 'Kansas City', region: 'KS + MO', regions: ['KS', 'MO'], country: 'US'});
+    }
     cities = [...localities.values()].sort((a, b) => cityLabel(a).localeCompare(cityLabel(b)));
     refreshCities();
     if (global._restoreDiscoveryUrl) global._restoreDiscoveryUrl();
