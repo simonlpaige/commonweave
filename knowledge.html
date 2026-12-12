@@ -27,7 +27,7 @@
   <script src="assets/js/knowledge.js?v=03b1fd6ce6d4" defer></script>
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=bbb05598465e">
+<link rel="stylesheet" href="assets/css/site.css?v=ade914bedbcd">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -40,17 +40,45 @@
 </header>
 <!-- cw:header:end -->
   <main id="main" class="page">
-    <header class="page-head">
-      <h1 id="knowledge-title">The framework, and the case against it</h1>
-      <p class="lede">How could people meet shared needs through cooperation, common ownership and democratic decisions? These are working hypotheses, published with their critique and open to correction.</p>
-      <p class="note">Older research notes contain claims still awaiting source review. A named example is a research lead, not proof that a proposal works. Looking for organizations instead? <a href="map.html">Use the map</a> or <a href="find-community-organizations.html">follow the short guide</a>.</p>
-    </header>
+    <section class="framework-intro" aria-labelledby="knowledge-title">
+      <header>
+        <h1 id="knowledge-title">Who gains power when people cooperate?</h1>
+        <p class="lede">Commonweave asks how people can meet basic needs and have a say in the decisions that affect them. Four hard cases put that idea to the test.</p>
+        <div class="actions">
+          <a class="btn" href="doc.html?file=README">Read the framework</a>
+          <a href="doc.html?file=CRITIQUE">Read the original critique</a>
+        </div>
+      </header>
+      <div class="cases">
+        <h2>Four challenges</h2>
+        <details open>
+          <summary>Who gets a vote?</summary>
+          <p>A family joins a broadband cooperative at a discount. They can attend meetings but cannot vote on rates. How much control did they gain?</p>
+          <a href="doc.html?file=RED-TEAM#who-gets-a-vote">Check the bylaws and the argument →</a>
+        </details>
+        <details>
+          <summary>Who pays for an exit?</summary>
+          <p>Twenty households switch providers. What happens to the bills of the 80 who stay?</p>
+          <a href="doc.html?file=RED-TEAM#who-pays-for-an-exit">Follow the money →</a>
+        </details>
+        <details>
+          <summary>Can a caregiver say no?</summary>
+          <p>A night shift is covered because a relative fears losing access to care. How would anyone know the work was coerced?</p>
+          <a href="doc.html?file=RED-TEAM#can-a-caregiver-say-no">Examine the guarantee →</a>
+        </details>
+        <details>
+          <summary>What if there is too little water?</summary>
+          <p>Two towns need 80 units of water. The river can supply 70. Who can change the limit, and who actually receives water?</p>
+          <a href="doc.html?file=RED-TEAM#what-if-there-is-too-little-water">Consider the shortage →</a>
+        </details>
+      </div>
+    </section>
 
     <section class="band" aria-labelledby="reading-path-title">
       <header><h2 id="reading-path-title">A short reading path</h2><p>Three documents, in this order.</p></header>
       <ol class="steps">
         <li><a href="doc.html?file=README">Understand the proposal</a><p>What exists, what is proposed, and what is still missing.</p></li>
-        <li><a href="doc.html?file=CRITIQUE">Examine the weaknesses</a><p>Assumptions, contradictions and questions the framework needs to answer.</p></li>
+        <li><a href="doc.html?file=RED-TEAM">Read the debate</a><p>Five AI reviewers challenged the proposals. Their conclusions still need testing by affected people.</p></li>
         <li><a href="doc.html?file=FRAMEWORK-OPERATING-MODEL">Plan a bounded test</a><p>One problem and place, a baseline, accountable roles and a decision on results.</p></li>
       </ol>
     </section>
@@ -59,6 +87,7 @@
       <div class="band band-wide" style="padding-bottom:0">
         <header><h2 id="find-reading-title">Find a reading</h2><p>Search these curated titles, descriptions and topics.</p></header>
       </div>
+      <p class="small muted">Older notes contain claims awaiting source review. Check examples before relying on them. <a href="map.html">Find organizations</a> or <a href="find-community-organizations.html">read the short guide</a>.</p>
       <form id="knowledge-search-form" class="knowledge-tools" role="search" hidden>
         <div class="knowledge-search-field">
           <label for="knowledge-query">Search the knowledge base</label>
@@ -113,6 +142,7 @@
       <section class="band knowledge-group" id="evidence" data-knowledge-group="evidence" aria-labelledby="evidence-heading">
         <header><h2 id="evidence-heading">Evidence and critique</h2><p>Distinguish a proposal from evidence, and look for what would change the conclusion.</p></header>
         <ul class="link-list">
+          <li data-knowledge-resource data-topic="evidence" data-keywords="red team debate control power rights refusal wages ecology switching"><h3><a href="doc.html?file=RED-TEAM">Four challenges to the framework</a></h3><p>Who gets a vote, who pays, who covers care and who decides during a water shortage?</p></li>
           <li data-knowledge-resource data-topic="evidence" data-keywords="criticism weaknesses assumptions limitations"><h3><a href="doc.html?file=CRITIQUE">Critique of the framework</a></h3><p>A section-by-section account of weak arguments, missing evidence and unresolved tensions.</p></li>
           <li data-knowledge-resource data-topic="evidence" data-keywords="claims confidence evidence ledger"><h3><a href="doc.html?file=CLAIMS">Claim ledger</a></h3><p>The framework's explicit claims, their support and their stated uncertainty.</p></li>
           <li data-knowledge-resource data-topic="evidence" data-keywords="open problems questions positions tests prisons AI governance power transfer nation states ecological limits corrections"><h3><a href="doc.html?file=OPEN-PROBLEMS">Open problems: working positions and tests</a></h3><p>Each open question with a default position, the sources checked, the strongest counter-evidence and what would change it.</p></li>

@@ -34,6 +34,7 @@ async function harness() {
 
 test('actual controls require an explicit choice and reset removes the plan', async () => {
   const h = await harness(); h.change('need-goal', 'food');
+  assert.equal(h.elements.get('list-title').textContent, 'Build a community food project');
   assert.equal(h.buttons('Download this plan')[0].disabled, true);
   assert.equal(h.results().filter(n => n.textContent === 'No organization chosen').length, 3);
   h.buttons('Use in this plan')[0].click();
@@ -41,6 +42,7 @@ test('actual controls require an explicit choice and reset removes the plan', as
   assert.equal(h.buttons('Remove choice').length, 1);
   h.elements.get('need-clear').click();
   assert.equal(h.resets(), 1);
+  assert.equal(h.elements.get('list-title').textContent, 'Organizations and possible roles');
   assert.equal(h.buttons('Download this plan').length, 0);
   h.change('need-goal', 'food');
   assert.equal(h.buttons('Download this plan')[0].disabled, true);

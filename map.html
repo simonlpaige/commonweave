@@ -54,8 +54,8 @@
 <script src="https://unpkg.com/@turf/turf@7/turf.min.js"></script>
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css?v=bbb05598465e">
-<link rel="stylesheet" href="assets/css/map.css?v=822267f6f1c3">
+<link rel="stylesheet" href="assets/css/site.css?v=ade914bedbcd">
+<link rel="stylesheet" href="assets/css/map.css?v=431eb1fada84">
 </head>
 <body class="cw-map">
 <a class="skip-link" href="#layout" onclick="event.preventDefault();document.getElementById('layout').focus()">Skip to map</a>
@@ -152,7 +152,7 @@
     </div>
     <div class="map-stage">
       <section id="discovery-list" hidden aria-label="Organization results">
-        <div class="discovery-list-heading"><h2>Organizations and possible roles</h2><button class="need-clear" id="list-edit" type="button">Change goal or place</button></div>
+        <div class="discovery-list-heading"><h2 id="list-title">Organizations and possible roles</h2><button class="need-clear" id="list-edit" type="button">Change goal or place</button></div>
         <div id="discovery-list-results"></div>
       </section>
       <!-- Map and Coverage views: MapLibre basemap. Hidden in Network view. -->
@@ -191,7 +191,7 @@
 <script src="assets/js/map/scoring.js?v=93f540fb8718"></script>
 <script src="assets/js/map/circuits-data.js?v=3139dceca5f7"></script>
 <script src="assets/js/map/pathways.js?v=b0e8934e7b98"></script>
-<script src="assets/js/map/search.js?v=b64ce610fb97"></script>
+<script src="assets/js/map/search.js?v=9906eed557ac"></script>
 <script>
 'use strict';
 
@@ -285,7 +285,9 @@ let pointsById = new Map();      // stable id (org_X) → node index, for URL st
 let nodeEdgesMap = new Map();    // nodeIndex → [edgeIndices]
 let quadtree = null;
 let zoomBehavior = null;
-let transform = d3.zoomIdentity;
+// The list and the geographic map can run without the D3 network canvas.
+const hasNetwork = typeof d3 !== 'undefined';
+let transform = hasNetwork ? d3.zoomIdentity : null;
 let viewMode = 'geo';        // 'network' | 'geo' | 'health' | 'list'
 let activeSection = null;
 // Default: source-backed records (Tier A + B). Tier C is opt-in.
@@ -594,6 +596,7 @@ function buildSimulation() {
       f: e.f, w: e.w
     }));
 
+  if (!hasNetwork) return null;
   return d3.forceSimulation(simNodes)
     .force('x', d3.forceX(d => (SECTION_CENTERS[d.f] || [SIM_W / 2])[0]).strength(0.10))
     .force('y', d3.forceY(d => (SECTION_CENTERS[d.f] || [0, SIM_H / 2])[1]).strength(0.10))
@@ -640,11 +643,7 @@ function buildQuadtree() {
 }
 
 function rebuildQuadtree() {
-  if (!quadtree) return;
-  quadtree = d3.quadtree()
-    .x(d => viewMode === 'geo' ? d.geoX : d.x)
-    .y(d => viewMode === 'geo' ? d.geoY : d.y)
-    .addAll(simNodes.filter(n => isNodeVisible(n)));
+  if (quadtree) buildQuadtree();
   // Filter changes also need to repaint deck.gl in geo mode. Cheap enough
   // to call here since rebuildQuadtree runs only on state change, not per
   // frame.
@@ -1735,7 +1734,16 @@ function renderBuiltFooter() {
   }
 }
 
+function disableBasemap() {
+  document.getElementById('btn-geo').disabled = true;
+  document.getElementById('btn-health').disabled = true;
+  document.querySelector('.map-trust-note').textContent =
+    'The basemap could not load. List search is available. Check locations and connections at the source.';
+}
+
 function setViewMode(mode) {
+  if ((mode === 'network' && !hasNetwork) ||
+      ((mode === 'geo' || mode === 'health') && document.getElementById('btn-geo').disabled)) mode = 'list';
   viewMode = mode;
   if (mode === 'network' && pendingNetworkSimulation) {
     const simulation = pendingNetworkSimulation;
@@ -1773,7 +1781,7 @@ function setViewMode(mode) {
         updateViewportHealth();
       });
     }
-    if (vh) vh.hidden = false;
+    if (vh && mlMap) vh.hidden = false;
   } else {
     if (cnv) cnv.style.display = mode === 'list' ? 'none' : 'block';
     if (ml) ml.style.display = 'none';
@@ -1846,7 +1854,7 @@ function initGeoMapIfNeeded() {
     maxZoom: 18,
     attributionControl: { compact: true },
     hash: false,
-  }); } catch (e) { console.warn('Basemap unavailable; showing list results.', e); setViewMode('list'); return; }
+  }); } catch (e) { console.warn('Basemap unavailable; showing list results.', e); disableBasemap(); setViewMode('list'); return; }
   mlMap.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'top-right');
   mlMap.once('styledata', tintBasemap);
 
@@ -2602,8 +2610,15 @@ async function main() {
   // so we defer those until the loading screen is gone.
   const sim = buildSimulation();
   pendingNetworkSimulation = sim;
-  buildQuadtree();
-  setupCanvas();
+  if (hasNetwork) {
+    buildQuadtree();
+    setupCanvas();
+  } else {
+    document.getElementById('btn-network').disabled = true;
+    document.querySelector('.map-trust-note').textContent =
+      'Network view could not load. Pins are approximate and connections are suggestions.';
+  }
+  if (typeof maplibregl === 'undefined') disableBasemap();
   setupSidebar(tierCounts);
   setupMobile();
   updateStats(allPoints.length, allEdges.length, tierCounts);
@@ -2652,6 +2667,7 @@ async function main() {
   window.addEventListener('hashchange', () => {
     if (isRestoringUrl) return;
     applyUrlState();
+    setViewMode(viewMode);
     if (window.CommonweaveSearch) window.CommonweaveSearch.refresh();
     syncTierButtons();
     syncHighConfidenceToggle();
