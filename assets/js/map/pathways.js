@@ -92,18 +92,31 @@
     const tokens = query.split(' ').filter(Boolean);
     const categories = Object.entries(global.CommonweaveScoring ? global.CommonweaveScoring.SECTION_KEYWORDS : {}).filter(([, words]) => words.some(w => phrase(query, w))).map(([area]) => area);
     const city = opts.city;
-    const scoped = points.filter(p => opts.tiers.includes(p.t) && (!opts.country || p.cc === opts.country) && (!opts.area || p.f === opts.area) && (!opts.filter || opts.filter(p))).filter(p => {
-      if (!city) return true;
-      // The public export has no location precision. Country centroids must
-      // never be used as evidence of physical proximity or service coverage.
-      return normalize(p.ci) === normalize(city.city) && p.cc === city.country && (p.st || '') === (city.region || '');
-    });
+    const practice = global.CommonweavePractices?.practices.find(p => p.key === opts.practice);
+    const inferredHidden = opts.countInferred && !opts.tiers.includes('C');
+    const scoped = [], inferred = [];
+    const cityKey = city && normalize(city.city);
+    for (const p of points) {
+      if ((!opts.tiers.includes(p.t) && !(inferredHidden && p.t === 'C')) ||
+          (opts.country && p.cc !== opts.country) || (opts.area && p.f !== opts.area) ||
+          (opts.filter && !opts.filter(p))) continue;
+      if (city && (p.cc !== city.country || (p.st || '') !== (city.region || '') || normalize(p.ci) !== cityKey)) continue;
+      if (practice && !global.CommonweavePractices.signals(p)[practice.key]) continue;
+      if (inferredHidden && p.t === 'C') inferred.push(p);
+      else scoped.push(p);
+    }
+    function inGoal(org) {
+      return !goal || goal.steps.some(([area, , , rule]) => rule ? matchRule(rule, org) : org.f === area);
+    }
+    function rank(org) {
+      if (!query) return 0;
+      const hay = ' ' + normalize([org.n, org.d, org.ci, org.cc].filter(Boolean).join(' ')) + ' ';
+      return tokens.every(t => hay.includes(' ' + t + ' ')) ? 2 : categories.includes(org.f) ? 1 : 0;
+    }
+    const extra = inferred.filter(org => (!query || rank(org)) && inGoal(org)).length;
     const ranked = scoped.map(org => {
-      const hay = normalize([org.n, org.d, org.ci, org.cc].filter(Boolean).join(' '));
-      const textMatch = tokens.length > 0 && tokens.every(t => phrase(hay, t));
-      const categoryMatch = categories.includes(org.f);
-      return { org, distance: null, rank: textMatch ? 2 : categoryMatch ? 1 : 0, reasons: [AREAS[org.f] ? 'Listed under ' + AREAS[org.f] : 'Category not assigned', org.ci ? 'Recorded locality: ' + org.ci : 'Locality not recorded'] };
-    }).filter(r => !query || r.rank > 0).sort((a, b) => b.rank - a.rank || (a.distance ?? Infinity) - (b.distance ?? Infinity) || normalize(a.org.n).localeCompare(normalize(b.org.n)) || String(a.org.id).localeCompare(String(b.org.id)));
+      return { org, distance: null, rank: rank(org), sortName: normalize(org.n), reasons: [AREAS[org.f] ? 'Listed under ' + AREAS[org.f] : 'Category not assigned', org.ci ? 'Recorded locality: ' + org.ci : 'Locality not recorded'] };
+    }).filter(r => !query || r.rank > 0).sort((a, b) => b.rank - a.rank || (a.distance ?? Infinity) - (b.distance ?? Infinity) || a.sortName.localeCompare(b.sortName) || String(a.org.id).localeCompare(String(b.org.id)));
     // `area` is the step key used for choices and paging. For category goals it
     // is the category; for circuit goals it is the role key.
     const steps = goal ? goal.steps.map(([area, label, question, rule, roleLabel]) => {
@@ -117,7 +130,8 @@
     // Connect roles only. Alphabetical category candidates must never be
     // promoted into a named pathway without the user's assessment and choice.
     const bridges = steps.slice(1).map((step, i) => ({ sourceRole: steps[i].label, targetRole: step.label, basis: 'Proposed role sequence; no organization or partnership selected' }));
-    return { goal, steps, matches, bridges, total: goal ? matches.length : ranked.length, searched: scoped.length, city, country: opts.country };
+    const inferredCount = inferredHidden ? extra : matches.filter(m => m.org.t === 'C').length;
+    return { goal, steps, matches, bridges, practice, inferredCount, total: goal ? matches.length : ranked.length, searched: scoped.length, city, country: opts.country };
   }
   global.CommonweavePathways = { GOALS, AREAS, matchRule, normalize, phrase, safeUrl, evidence, discover, planText };
   if (typeof module !== 'undefined' && module.exports) module.exports = global.CommonweavePathways;

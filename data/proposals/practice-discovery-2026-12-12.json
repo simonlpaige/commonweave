@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "status": "pending_maintainer_review",
+  "proposals": [
+    {
+      "proposal_id": "practice-20261212-kc-food-hub",
+      "operation": "add",
+      "changes": {
+        "name": "The Kansas City Food Hub",
+        "description": "Farmers own and run a cooperative that distributes local food to retail and wholesale buyers.",
+        "website": "https://thekcfoodhub.com/contact-us/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "food",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://thekcfoodhub.com/contact-us/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://thekcfoodhub.com/contact-us/",
+          "excerpt": "Reviewer summary (paraphrased) — Farmers own and run a cooperative that distributes local food to retail and wholesale buyers. The page identifies Kansas City, MO.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-816-bike",
+      "operation": "add",
+      "changes": {
+        "name": "816 Bicycle Collective",
+        "description": "The Kansas City collective accepts donated bicycles and involves volunteers in helping people repair bikes.",
+        "website": "https://816bike.org/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "education",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://816bike.org/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://816bike.org/",
+          "excerpt": "Reviewer summary (paraphrased) — The Kansas City collective accepts donated bicycles and involves volunteers in helping people repair bikes. The page identifies Kansas City, MO.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-pcs-kc",
+      "operation": "add",
+      "changes": {
+        "name": "PCs for People — Kansas City",
+        "description": "The Kansas City branch combines electronics recycling with access to affordable computers, internet and digital skills training.",
+        "website": "https://www.pcsforpeople.org/locations/kansascity/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "energy_digital",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.pcsforpeople.org/locations/kansascity/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://www.pcsforpeople.org/locations/kansascity/",
+          "excerpt": "Reviewer summary (paraphrased) — The Kansas City branch combines electronics recycling with access to affordable computers, internet and digital skills training. The page identifies Kansas City, MO.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-reusefull",
+      "operation": "add",
+      "changes": {
+        "name": "Re.Use.Full",
+        "description": "Re.Use.Full connects donors of usable items with nonprofits and organizes reuse events in the Kansas City area.",
+        "website": "https://reusefull.org/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "ecology"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public-facing group. Keep the location at country level and omit individual sites and participants."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://reusefull.org/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://reusefull.org/",
+          "excerpt": "Reviewer summary (paraphrased) — Re.Use.Full connects donors of usable items with nonprofits and organizes reuse events in the Kansas City area.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-bridging",
+      "operation": "add",
+      "changes": {
+        "name": "Bridging The Gap",
+        "description": "Kansas City residents organizing neighborhood litter cleanups can borrow equipment from this environmental nonprofit.",
+        "website": "https://bridgingthegap.org/litter/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "ecology",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://bridgingthegap.org/litter/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://bridgingthegap.org/litter/",
+          "excerpt": "Reviewer summary (paraphrased) — Kansas City residents organizing neighborhood litter cleanups can borrow equipment from this environmental nonprofit.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "city",
+            "state_province"
+          ],
+          "url": "https://bridgingthegap.org/contact/",
+          "excerpt": "Reviewer summary (paraphrased) — The organization lists a location in Kansas City, MO.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-cultivate",
+      "operation": "add",
+      "changes": {
+        "name": "Cultivate KC",
+        "description": "Cultivate KC runs a tool library where members can reserve equipment for urban farms, gardens and neighborhood projects.",
+        "website": "https://cultivatekc.lend-engine.com/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "food"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public-facing group. Keep the location at country level and omit individual sites and participants."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://cultivatekc.lend-engine.com/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://cultivatekc.lend-engine.com/",
+          "excerpt": "Reviewer summary (paraphrased) — Cultivate KC runs a tool library where members can reserve equipment for urban farms, gardens and neighborhood projects.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-kc-digital",
+      "operation": "add",
+      "changes": {
+        "name": "KC Digital Drive",
+        "description": "KC Digital Drive convenes digital inclusion providers in the Kansas City region through the Digital Life Exchange.",
+        "website": "https://www.kcdigitaldrive.org/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "energy_digital",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.kcdigitaldrive.org/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://www.kcdigitaldrive.org/",
+          "excerpt": "Reviewer summary (paraphrased) — KC Digital Drive convenes digital inclusion providers in the Kansas City region through the Digital Life Exchange.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "city",
+            "state_province"
+          ],
+          "url": "https://www.kcdigitaldrive.org/wp-content/uploads/2025/10/Office-Coordinator-V2.pdf#page=1",
+          "excerpt": "Reviewer summary (paraphrased) — The organization lists a location in Kansas City, MO.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-heartland",
+      "operation": "add",
+      "changes": {
+        "name": "Heartland Conservation Alliance",
+        "description": "This land trust works with other groups to protect and restore the Blue River watershed in the Kansas City region.",
+        "website": "https://www.heartlandconservationalliance.org/conservation-program/",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "ecology"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public-facing group. Keep the location at country level and omit individual sites and participants."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.heartlandconservationalliance.org/conservation-program/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://www.heartlandconservationalliance.org/conservation-program/",
+          "excerpt": "Reviewer summary (paraphrased) — This land trust works with other groups to protect and restore the Blue River watershed in the Kansas City region.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-pingala",
+      "operation": "add",
+      "changes": {
+        "name": "Pingala Community Energy",
+        "description": "Pingala works with community groups on shared solar and battery projects in Australia.",
+        "website": "https://www.pingala.org.au/",
+        "source": "organization_website",
+        "country_code": "AU",
+        "framework_area": "energy_digital"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public-facing group. Keep the location at country level and omit individual sites and participants."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.pingala.org.au/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://www.pingala.org.au/",
+          "excerpt": "Reviewer summary (paraphrased) — Pingala works with community groups on shared solar and battery projects in Australia.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-som-energia",
+      "operation": "add",
+      "changes": {
+        "name": "Som Energia",
+        "description": "The energy cooperative held its 2026 general assembly with members taking part in Girona and online.",
+        "website": "https://participa.somenergia.coop/",
+        "source": "organization_website",
+        "country_code": "ES",
+        "framework_area": "energy_digital",
+        "city": "Girona"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://participa.somenergia.coop/processes/SomAG26?locale=es"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area",
+            "city"
+          ],
+          "url": "https://participa.somenergia.coop/processes/SomAG26?locale=es",
+          "excerpt": "Reviewer summary (paraphrased) — The energy cooperative held its 2026 general assembly with members taking part in Girona and online. The page identifies Girona.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-equal-exchange",
+      "operation": "add",
+      "changes": {
+        "name": "Equal Exchange",
+        "description": "Equal Exchange describes a worker cooperative with an equal stake and vote for each worker-owner.",
+        "website": "https://www.info.equalexchange.coop/articles/a-worker-owned-cooperative",
+        "source": "organization_website",
+        "country_code": "US",
+        "framework_area": "cooperatives",
+        "city": "West Bridgewater",
+        "state_province": "MA"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.info.equalexchange.coop/articles/a-worker-owned-cooperative"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://www.info.equalexchange.coop/articles/a-worker-owned-cooperative",
+          "excerpt": "Reviewer summary (paraphrased) — Equal Exchange describes a worker cooperative with an equal stake and vote for each worker-owner.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "city",
+            "state_province"
+          ],
+          "url": "https://shop.equalexchange.coop/pages/contact",
+          "excerpt": "Reviewer summary (paraphrased) — The organization lists a location in West Bridgewater, MA.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-riverford",
+      "operation": "add",
+      "changes": {
+        "name": "Riverford Organic Farmers",
+        "description": "Riverford describes its transition to full employee ownership through a trust for the people who work in the business.",
+        "website": "https://www.riverford.co.uk/ethics-and-ethos/employee-ownership",
+        "source": "organization_website",
+        "country_code": "GB",
+        "framework_area": "food",
+        "city": "Buckfastleigh",
+        "state_province": "Devon"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public program or organization. Only a published locality is included. No individual, street address or pin."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.riverford.co.uk/ethics-and-ethos/employee-ownership"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://www.riverford.co.uk/ethics-and-ethos/employee-ownership",
+          "excerpt": "Reviewer summary (paraphrased) — Riverford describes its transition to full employee ownership through a trust for the people who work in the business.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "city",
+            "state_province"
+          ],
+          "url": "https://www.riverford.co.uk/privacy?src=footer-nav",
+          "excerpt": "Reviewer summary (paraphrased) — The organization lists a location in Buckfastleigh, Devon.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-nayal",
+      "operation": "add",
+      "changes": {
+        "name": "Café Nayal",
+        "description": "Café Nayal brings together seven coffee cooperatives representing small producers in Chiapas, Mexico.",
+        "website": "https://www.cafenayal.com/home_esp.html",
+        "source": "organization_website",
+        "country_code": "MX",
+        "framework_area": "food"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public-facing group. Keep the location at country level and omit individual sites and participants."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.cafenayal.com/home_esp.html"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://www.cafenayal.com/home_esp.html",
+          "excerpt": "Reviewer summary (paraphrased) — Café Nayal brings together seven coffee cooperatives representing small producers in Chiapas, Mexico.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "practice-20261212-cooperlinia",
+      "operation": "add",
+      "changes": {
+        "name": "Cooperlínia Ambiental do Brasil",
+        "description": "This Brazilian cooperative brings recycling professionals together to manage waste and recover materials.",
+        "website": "https://cooperlinia.coop.br/",
+        "source": "organization_website",
+        "country_code": "BR",
+        "framework_area": "ecology"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public-facing group. Keep the location at country level and omit individual sites and participants."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://cooperlinia.coop.br/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "description",
+            "website",
+            "source",
+            "country_code",
+            "framework_area"
+          ],
+          "url": "https://cooperlinia.coop.br/",
+          "excerpt": "Reviewer summary (paraphrased) — This Brazilian cooperative brings recycling professionals together to manage waste and recover materials.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

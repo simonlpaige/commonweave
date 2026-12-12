@@ -226,11 +226,16 @@
    * missing in the visible bbox, the verified ratio, and a few suggested
    * bridge orgs.
    */
+  function inViewport(bbox, p) {
+    // MapLibre can return unwrapped longitudes after panning across the dateline.
+    const width = bbox.east - bbox.west;
+    const offset = ((p.lo - bbox.west) % 360 + 360) % 360;
+    return p.la >= bbox.south && p.la <= bbox.north &&
+      offset <= (width < 0 ? width + 360 : width) + 1e-9;
+  }
+
   function computeViewportHealth(bbox, points, edges) {
-    const inside = points.filter(p => {
-      return p.lo >= bbox.west && p.lo <= bbox.east &&
-             p.la >= bbox.south && p.la <= bbox.north;
-    });
+    const inside = points.filter(p => inViewport(bbox, p));
     const sectionCount = {};
     let verifiedCount = 0;
     inside.forEach(p => {
@@ -274,6 +279,7 @@
     runQuery,
     scoreOrg,
     distKm,
+    inViewport,
     computeViewportHealth,
     SECTION_KEYWORDS,
     NEEDS_OFFERS,

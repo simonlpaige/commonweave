@@ -23,6 +23,10 @@
     button.append(el('span', 'nr-name', org.n || org.id));
     button.append(el('span', 'nr-meta', [org.ci, org.st, org.cc].filter(Boolean).join(', ') || 'Locality not recorded'));
     button.append(el('span', 'nr-meta', candidate.reasons[0]));
+    if (lastResult.practice) {
+      button.append(el('span', 'nr-meta', global.CommonweavePractices.signals(org)[lastResult.practice.key]));
+    }
+    if (global.CommonweavePractices) button.append(el('span', 'nr-meta', global.CommonweavePractices.precision(org)));
     button.append(el('span', 'nr-meta', org.t === 'A' ? 'Tier A · reviewed record' : org.t === 'B' ? 'Tier B · source backed; service availability unconfirmed' : 'Tier C · inferred candidate'));
     button.addEventListener('click', () => { closeSheet(); if (global._selectOrgById) global._selectOrgById(org.id); });
     return button;
@@ -71,7 +75,7 @@
   }
   function updateListTitle() {
     const goal = P().GOALS.find(item => item.id === $('need-goal').value);
-    $('list-title').textContent = goal ? goal.label : 'Organizations and possible roles';
+    $('list-title').textContent = goal ? goal.label : lastResult?.practice?.label || 'Organizations and possible roles';
   }
   function renderResults() {
     updateListTitle();
@@ -83,7 +87,9 @@
     if (!lastResult) return;
     const r = lastResult;
     const place = r.city ? 'with recorded locality ' + cityLabel(r.city) : r.country ? 'in ' + r.country : 'across all countries';
-    container.append(el('p', 'nr-summary', r.total.toLocaleString() + ' candidate records ' + place + '. ' + r.searched.toLocaleString() + ' records searched with the current filters.'));
+    const total = r.total.toLocaleString() + (r.total === 1 ? ' candidate record ' : ' candidate records ');
+    const searched = r.total === r.searched ? '' : ' Searched ' + r.searched.toLocaleString() + ' records.';
+    if (full) container.append(el('p', 'nr-summary', total + place + '.' + searched));
     if (!full) {
       if (r.goal) {
         container.append(el('p', 'pathway-caution', 'A proposed sequence of roles to explore:'));
@@ -150,11 +156,25 @@
       }
     }
     const link = el('a', 'discovery-link', 'Search the full directory, including unmapped records');
-    link.href = 'directory.html'; container.append(link);
+    const params = new URLSearchParams();
+    const cc = r.country || r.city?.country;
+    if (cc) params.set('country', cc);
+    if (cc === 'US' && r.city?.region) params.set('state', r.city.region);
+    const query = $('need-input').value.trim() || r.city?.city;
+    if (query) params.set('q', query);
+    link.href = 'directory.html?' + params;
+    container.append(link);
   }
   function selectedCity() {
     const val = $('need-city').value.trim();
-    return val ? cities.find(c => cityLabel(c) === val) || null : null;
+    if (!val) return null;
+    const country = $('need-country').value;
+    const key = P().normalize(val);
+    const candidates = cities.filter(c => (!country || c.country === country) &&
+      P().normalize(cityLabel(c)) === key);
+    if (candidates.length !== 1) return null;
+    $('need-city').value = cityLabel(candidates[0]);
+    return candidates[0];
   }
   function cityLabel(c) { return [c.city, c.region, c.country].filter(Boolean).join(', '); }
   function refreshCities() {
@@ -162,7 +182,7 @@
     const list = $('need-cities'); list.replaceChildren();
     cities.filter(c => !country || c.country === country).forEach(c => list.append(option(cityLabel(c), cityLabel(c))));
   }
-  function run() {
+  function run(fit = true) {
     if (!ready) return;
     const city = selectedCity();
     if ($('need-city').value.trim() && !city) {
@@ -176,6 +196,7 @@
     const filters = global._discoveryFilters ? global._discoveryFilters() : {};
     lastResult = P().discover(global.allPoints || [], Object.assign({}, filters, {
       query: $('need-input').value, goal: $('need-goal').value,
+      practice: $('need-practice').value, countInferred: true,
       country: $('need-country').value, city
     }));
     page = 0;
@@ -186,28 +207,37 @@
       if (!lastResult.steps.some(s => s.area === area && s.candidates.some(c => c.org.id === chosen[area]))) delete chosen[area];
     }
     if (global._setDiscoveryResultIds) global._setDiscoveryResultIds(lastResult.matches.map(m => m.org.id));
+    const included = filters.tiers?.includes('C');
+    const count = lastResult.inferredCount.toLocaleString();
+    $('list-inferred').hidden = !included && !lastResult.inferredCount;
+    $('list-inferred').textContent = included ? 'Hide inferred records (' + count + ')' : 'Include ' + count + ' inferred ' + (count === '1' ? 'record' : 'records');
+    $('practice-note').textContent = lastResult.practice ? 'Check the match. ' + lastResult.practice.question : '';
+    if (fit && global._fitResults) global._fitResults();
     $('need-result').hidden = false;
     renderResults();
-    $('need-status').textContent = lastResult.total.toLocaleString() + ' candidates. ' + (lastResult.goal ? 'Explore the steps below.' : 'Open List view for all results.');
+    $('need-status').textContent = lastResult.total.toLocaleString() + (lastResult.total === 1 ? ' match' : ' matches') +
+      (lastResult.inferredCount ? (included ? ' · ' + count + ' inferred' : ' · ' + count + ' more if you include inferred records') : '');
     if (global._setNeedHighlight) global._setNeedHighlight(null);
     if (global._writeDiscoveryUrl) global._writeDiscoveryUrl();
     return true;
   }
   function invalidateResults() {
-    updateListTitle();
     lastResult = null; chosen = {}; stepPages = {};
+    $('list-inferred').hidden = true;
+    $('practice-note').textContent = '';
+    updateListTitle();
     $('need-result').replaceChildren();
     $('discovery-list-results').replaceChildren(el('p', 'pathway-gap', $('need-status').textContent));
     if (global._setDiscoveryResultIds) global._setDiscoveryResultIds([]);
   }
   function clear() {
     chosen = {}; stepPages = {};
-    ['need-input', 'need-goal', 'need-country', 'need-city'].forEach(id => { $(id).value = ''; });
+    ['need-input', 'need-goal', 'need-practice', 'need-country', 'need-city'].forEach(id => { $(id).value = ''; });
     if (global._resetDiscoveryFilters) global._resetDiscoveryFilters();
     refreshCities(); run();
     if (global._setNeedHighlight) global._setNeedHighlight(null);
   }
-  function refresh() { if (ready) run(); }
+  function refresh() { if (ready) run(false); }
   async function init() {
     const groups = [['Broad category pathways', g => !g.circuit], ['Combinations with a track record', g => g.circuit && g.circuit.evidence === 'combination_documented'],
       ['Parts evidenced separately', g => g.circuit && g.circuit.evidence === 'components_documented'], ['Untested ideas', g => g.circuit && g.circuit.evidence === 'hypothesis']];
@@ -222,6 +252,9 @@
     $('need-go').addEventListener('click', run);
     $('need-clear').addEventListener('click', clear);
     $('need-goal').addEventListener('change', run);
+    $('need-practice').addEventListener('change', run);
+    $('need-city').addEventListener('change', run);
+    $('need-city').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); run(); } });
     $('need-country').addEventListener('change', () => { $('need-city').value = ''; refreshCities(); run(); });
     $('need-input').addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); run(); } });
     $('need-list').addEventListener('click', () => { if (run()) { global._showDiscoveryList(); closeSheet(); } });
@@ -232,11 +265,13 @@
     const localities = new Map();
     (global.allPoints || []).filter(p => p.ci && p.cc).forEach(p => {
       const c = { city: p.ci, region: p.st || '', country: p.cc };
-      localities.set(cityLabel(c), c);
+      const key = [P().normalize(c.city), c.region, c.country].join('|');
+      if (!localities.has(key) || c.city !== c.city.toUpperCase()) localities.set(key, c);
     });
     cities = [...localities.values()].sort((a, b) => cityLabel(a).localeCompare(cityLabel(b)));
     refreshCities();
     if (global._restoreDiscoveryUrl) global._restoreDiscoveryUrl();
+    refreshCities();
     ready = true; run();
   }
   global.CommonweaveSearch = { init, run, clear, refresh, lastResult: () => lastResult };

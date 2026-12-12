@@ -55,7 +55,7 @@
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css?v=ade914bedbcd">
-<link rel="stylesheet" href="assets/css/map.css?v=431eb1fada84">
+<link rel="stylesheet" href="assets/css/map.css?v=1d760757bd47">
 </head>
 <body class="cw-map">
 <a class="skip-link" href="#layout" onclick="event.preventDefault();document.getElementById('layout').focus()">Skip to map</a>
@@ -82,6 +82,9 @@
         <h1 class="discovery-title">Find organizations</h1>
         <label for="need-goal">What do you want to do?</label>
         <select id="need-goal" class="need-input"><option value="">Just browse organizations</option></select>
+        <label for="need-practice">Community practice</label>
+        <select id="need-practice" aria-describedby="practice-note"><option value="">All practices</option></select>
+        <p id="practice-note" class="nr-meta"></p>
         <label for="need-country">Country</label>
         <select id="need-country" class="need-input"><option value="">All countries</option></select>
         <label for="need-city">City <span class="optional">optional</span></label>
@@ -93,10 +96,12 @@
           <button class="need-btn" id="need-go" type="button">Search</button>
           <button class="need-clear" id="need-clear" type="button">Reset</button>
         </div>
+        <label class="inferred-switch"><input type="checkbox" id="include-inferred"> Include inferred records</label>
         <p id="need-status" role="status" aria-live="polite"></p>
         <div class="need-result" id="need-result" hidden></div>
         <button class="need-clear" id="need-list" type="button">Show results as a list</button>
-        <p class="need-hint">City search uses the city name on each record. Pins do not establish distance or service area.</p>
+        <button type="button" class="more-leads" id="open-directory">Explore more directory leads <span aria-hidden="true">→</span></button>
+        <p class="need-hint">Pins can share a location. A match doesn’t confirm services, coverage or shared values.</p>
       </section></div>
 
       <details class="map-details"><summary>Filter by category and record quality</summary>
@@ -148,11 +153,15 @@
         <button class="view-btn" id="btn-health" type="button" aria-pressed="false" title="How complete the records are in each region">Coverage</button>
         <button class="view-btn" id="btn-network" type="button" aria-pressed="false" title="Organizations grouped by category, with suggested links">Network</button>
       </div>
-      <p class="map-trust-note">Pins may be city or country approximations. Lines are suggestions unless a source is shown.</p>
+      <p class="map-trust-note">Green circles zoom in. Rust circles open records sharing a pin. Check locations before visiting.</p>
     </div>
     <div class="map-stage">
       <section id="discovery-list" hidden aria-label="Organization results">
         <div class="discovery-list-heading"><h2 id="list-title">Organizations and possible roles</h2><button class="need-clear" id="list-edit" type="button">Change goal or place</button></div>
+        <div class="more-options">
+          <button type="button" class="need-clear" id="list-inferred" hidden></button>
+          <button type="button" class="more-leads" id="list-directory">More directory leads →</button>
+        </div>
         <div id="discovery-list-results"></div>
       </section>
       <!-- Map and Coverage views: MapLibre basemap. Hidden in Network view. -->
@@ -161,7 +170,7 @@
       <canvas id="viz-canvas"></canvas>
       <!-- Summary of what is in the current map view. Updates on pan and zoom. -->
       <div id="viewport-health" class="viewport-health" hidden>
-        <span class="vh-cell"><b id="vh-count">-</b> records in view</span>
+        <button type="button" id="browse-area">Browse <b id="vh-count">–</b> in view →</button>
         <span class="vh-cell"><b id="vh-sections">-</b> of 10 categories</span>
         <span class="vh-cell"><b id="vh-verified">-</b> source-backed</span>
         <span class="vh-cell vh-missing" id="vh-missing-cell"><span id="vh-missing-label">No records in view for:</span> <span class="vh-list" id="vh-missing">-</span></span>
@@ -172,6 +181,26 @@
 
   <div id="detail-panel"></div>
 </main>
+
+<dialog id="more-records" aria-labelledby="more-title">
+  <form method="dialog"><h2 id="more-title"></h2><button class="need-clear" aria-label="Close" autofocus>Close</button></form>
+  <p class="small" id="more-intro"></p>
+  <div id="more-filters" class="field-pair">
+    <label>Practice<select id="more-practice"><option value="">All practices</option></select></label>
+    <label>Country<select id="more-country"><option value="">All countries</option></select></label>
+  </div>
+  <label class="sr-only" for="more-query">Find a name</label>
+  <input id="more-query" type="search" placeholder="Find a name">
+  <p id="more-status" role="status"></p>
+  <details id="more-sources">
+    <summary>Find groups in other directories</summary>
+    <p>Follow the group’s own website to check who makes decisions, who benefits and what it offers now.</p>
+    <div id="more-links"></div>
+    <a class="more-leads" href="participate.html">Suggest a missing organization →</a>
+  </details>
+  <div id="more-list"></div>
+  <button id="more-next" class="need-clear" type="button">Show more</button>
+</dialog>
 
 <!-- Phones: the search panel and filters open in a bottom sheet. -->
 <button id="mobile-fab" type="button" aria-controls="mobile-sheet" aria-expanded="false"><span class="fab-closed">Search and filter</span><span class="fab-opened">Close</span></button>
@@ -188,10 +217,12 @@
 <script src="https://unpkg.com/topojson-client@3/dist/topojson-client.min.js"></script>
 <!-- Phase 3: need-pathway scoring + search panel. Pure functions; no DOM
      work happens until init() is called from the main script. -->
-<script src="assets/js/map/scoring.js?v=93f540fb8718"></script>
+<script src="assets/js/map/scoring.js?v=16523442c8b6"></script>
 <script src="assets/js/map/circuits-data.js?v=3139dceca5f7"></script>
-<script src="assets/js/map/pathways.js?v=b0e8934e7b98"></script>
-<script src="assets/js/map/search.js?v=9906eed557ac"></script>
+<script src="assets/js/map/pathways.js?v=930db1327d7e"></script>
+<script src="assets/js/map/practices.js?v=c28bae9ec34e"></script>
+<script src="assets/js/map/records.js?v=4fe906301bbc"></script>
+<script src="assets/js/map/search.js?v=3b42848c46b9"></script>
 <script>
 'use strict';
 
@@ -673,7 +704,6 @@ function setupCanvas() {
     .scaleExtent([0.05, 30])
     .on('zoom', (event) => {
       transform = event.transform;
-      updateVisibleCount();
       render();
       writeUrlState();
     });
@@ -790,12 +820,12 @@ function handleCanvasClick(e) {
 // ══════════════════════════════════════════════════════════════
 // TOOLTIP
 // ══════════════════════════════════════════════════════════════
-function updateTooltip(node, cx, cy) {
+function updateTooltip(node, cx, cy, count = 1) {
   const tt = document.getElementById('tooltip');
-  const color = AREA_COLORS[node.f] || '#888';
-  document.getElementById('tt-name').textContent = (node.n || 'Organization').slice(0, 70);
-  document.getElementById('tt-meta').textContent = AREA_SHORT[node.f] || node.f || '';
-    document.getElementById('tt-country').textContent = [
+  const shared = count > 1;
+  document.getElementById('tt-name').textContent = shared ? count + ' records at this pin' : (node.n || 'Organization').slice(0, 70);
+  document.getElementById('tt-meta').textContent = shared ? 'Select to browse the records' : AREA_SHORT[node.f] || node.f || '';
+  document.getElementById('tt-country').textContent = shared ? '' : [
     node.cc || '',
     node.w ? node.w.replace(/^https?:\/\//, '').split('/')[0] : ''
   ].filter(Boolean).join(' · ');
@@ -879,7 +909,8 @@ function showDetailPanel(node) {
       ${desc ? `<div class="pop-desc">${escHtml(desc)}</div>` : ''}
       <div class="pop-row"><strong>Section.</strong> ${escHtml(areaFull)}${secondary ? ` <span class="pop-muted">(also: ${escHtml(secondary)})</span>` : ''}</div>
       ${loc ? `<div class="pop-row"><strong>Recorded location.</strong> ${escHtml(loc)}</div>` : ''}
-      <div class="pop-row">Pin precision and current service area are unverified. Confirm the locality before planning a visit or referral.</div>
+      <div class="pop-row">${escHtml(CommonweavePractices.precision(node))} Confirm service area and location before visiting.</div>
+      <div id="pin-options"></div>
       ${website ? `<div class="pop-row"><strong>Website.</strong> <a href="${escHtml(website)}" target="_blank" rel="noopener">${escHtml(websiteDomain)} &#8599;</a></div>` : ''}
       ${contactUrl ? `<div class="pop-row"><strong>Contact.</strong> <a href="${escHtml(contactUrl)}" target="_blank" rel="noopener">${escHtml(contactUrl.replace(/^https?:\/\//, '').split('/')[0])} &#8599;</a></div>` : ''}
       ${srcLabel ? `<div class="pop-row"><strong>Source.</strong> ${escHtml(srcLabel)}</div>` : ''}
@@ -895,7 +926,21 @@ function showDetailPanel(node) {
       </div>
       ${renderConnections(node)}
     </div>`;
+  const options = document.getElementById('pin-options');
+  const practice = document.getElementById('need-practice').value;
+  const cue = CommonweavePractices.signals(node)[practice];
+  if (cue) options.textContent = cue + '. Check the organization’s actual practices.';
+  const shared = recordsAt(node);
+  if (shared.length > 1) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'more-leads';
+    button.textContent = 'Browse all ' + shared.length + ' records at this pin →';
+    button.addEventListener('click', () => CommonweaveRecords.showPin(recordsAt(node)));
+    options.append(button);
+  }
   panel.classList.add('open');
+  panel.scrollTop = 0;
 
   // Wire the copy button. Using a real handler (rather than inline onclick)
   // because we mutate the button text on success.
@@ -1012,14 +1057,11 @@ function updateViewportHealth() {
   if (!mlMap || !window.CommonweaveScoring) return;
   const vh = document.getElementById('viewport-health');
   if (!vh || vh.hidden) return;
-  const b = mlMap.getBounds();
-  const bbox = {
-    west: b.getWest(), south: b.getSouth(),
-    east: b.getEast(), north: b.getNorth(),
-  };
+  const bbox = viewportBounds();
   const visiblePoints = simNodes.filter(n => isNodeVisible(n));
   const health = window.CommonweaveScoring.computeViewportHealth(bbox, visiblePoints, allEdges);
   setText('vh-count', health.viewport_org_count.toLocaleString());
+  document.getElementById('browse-area').disabled = !health.viewport_org_count;
   setText('vh-sections', health.sections_present);
   setText('vh-verified', (health.viewport_org_count
     ? Math.round(health.verified_ratio * 100) + '%'
@@ -1041,7 +1083,17 @@ function setText(id, val) {
   if (el) el.textContent = val;
 }
 
+function viewportBounds() {
+  const b = mlMap.getBounds();
+  return {west: b.getWest(), south: b.getSouth(), east: b.getEast(), north: b.getNorth()};
+}
+
 function initViewportHealth() {
+  document.getElementById('browse-area').addEventListener('click', () => {
+    const bounds = viewportBounds();
+    const rows = simNodes.filter(n => isNodeVisible(n) && CommonweaveScoring.inViewport(bounds, n));
+    CommonweaveRecords.showArea(rows.sort((a, b) => (a.n || '').localeCompare(b.n || '')));
+  });
   const close = document.getElementById('vh-close');
   if (close) close.addEventListener('click', () => {
     const vh = document.getElementById('viewport-health');
@@ -1088,14 +1140,14 @@ window._resetDiscoveryFilters = function() {
 };
 window._showDiscoveryList = () => setViewMode('list');
 function addDiscoveryUrl(params) {
-  [['need-input', 'q'], ['need-goal', 'goal'], ['need-country', 'country'], ['need-city', 'city']].forEach(([id, key]) => {
+  [['need-input', 'q'], ['need-goal', 'goal'], ['need-practice', 'practice'], ['need-country', 'country'], ['need-city', 'city']].forEach(([id, key]) => {
     const value = document.getElementById(id).value.trim();
     if (value) params.set(key, value);
   });
 }
 function restoreDiscoveryUrl() {
   const params = readUrlState() || new URLSearchParams();
-  [['need-input', 'q'], ['need-goal', 'goal'], ['need-country', 'country'], ['need-city', 'city']].forEach(([id, key]) => {
+  [['need-input', 'q'], ['need-goal', 'goal'], ['need-practice', 'practice'], ['need-country', 'country'], ['need-city', 'city']].forEach(([id, key]) => {
     document.getElementById(id).value = params.get(key) || '';
   });
 }
@@ -1599,6 +1651,7 @@ function setupSidebar(tierCounts) {
       activePresetFilterFn = null; // manual override clears preset filter
       if (activeTiers.has(tier)) { activeTiers.delete(tier); btn.classList.remove('active'); btn.classList.add('inactive'); }
       else { activeTiers.add(tier); btn.classList.add('active'); btn.classList.remove('inactive'); }
+      syncTierButtons();
       syncHighConfidenceToggle();
       rebuildQuadtree();
       updateVisibleCount();
@@ -1606,6 +1659,18 @@ function setupSidebar(tierCounts) {
       writeUrlState();
     });
   });
+
+  const include = document.getElementById('include-inferred');
+  include.addEventListener('change', () => {
+    if (include.checked) activeTiers.add('C');
+    else activeTiers.delete('C');
+    syncTierButtons();
+    syncHighConfidenceToggle();
+    updateVisibleCount();
+    window._fitResults();
+    writeUrlState();
+  });
+  document.getElementById('list-inferred').addEventListener('click', () => include.click());
 
   // High-confidence toggle: the brief's promoted single switch. On = A+B only.
   // Off = include Tier C inferred candidates too. The state mirrors activeTiers.
@@ -1678,6 +1743,7 @@ function setupSidebar(tierCounts) {
 }
 
 function syncTierButtons() {
+  document.getElementById('include-inferred').checked = activeTiers.has('C');
   document.querySelectorAll('.tier-btn, .sheet-tier-btn').forEach(btn => {
     const t = btn.dataset.tier;
     const on = activeTiers.has(t);
@@ -1757,6 +1823,15 @@ function setViewMode(mode) {
     b.setAttribute('aria-pressed', String(mode === m));
   });
   document.getElementById('discovery-list').hidden = mode !== 'list';
+  if (!document.getElementById('btn-geo').disabled) {
+    const note = document.querySelector('.map-trust-note');
+    note.textContent = {
+      geo: 'Select a numbered circle to zoom in or browse records at a shared pin.',
+      health: 'Shading shows regional data completeness. Counts reflect the current filters.',
+      list: 'Check services and decision-making with the organization before relying on a match.',
+      network: 'Lines can represent a shared category. Check the source before assuming a partnership.'
+    }[mode];
+  }
   setHoveredNode(null);
   hideTooltip();
   setupRegions();
@@ -1776,6 +1851,7 @@ function setViewMode(mode) {
       const showChoropleth = mode === 'health';
       requestAnimationFrame(() => {
         mlMap.resize();
+        if (fitPending) fitResults();
         applyChoropleth(showChoropleth);
         updateDeckLayers();
         updateViewportHealth();
@@ -1865,6 +1941,7 @@ function initGeoMapIfNeeded() {
 
   mlMap.on('load', () => {
     addOrgClusterSource();
+    if (fitPending) fitResults();
     if (selectedNode && selectedNode.lo !== undefined) {
       mlMap.flyTo({ center: [selectedNode.lo, selectedNode.la], zoom: 6 });
     }
@@ -1886,15 +1963,14 @@ function addOrgClusterSource() {
   if (mlMap.getSource('orgs-src')) return;
   mlMap.addSource('orgs-src', {
     type: 'geojson',
-    data: orgsFeatureCollection,
+    data: {type: 'FeatureCollection', features: []},
     cluster: true,
     clusterMaxZoom: 10,
-    clusterRadius: IS_MOBILE ? 70 : 50,
+    clusterRadius: IS_MOBILE ? 46 : 36,
     promoteId: 'id',
   });
 
-  // Cluster bubbles: opacity + radius scale with point_count. Colour matches
-  // the moss/teal/clay ramp so the dark basemap doesn't drown them out.
+  // Cluster size and color reflect the filtered count.
   mlMap.addLayer({
     id: 'orgs-clusters',
     type: 'circle',
@@ -1903,10 +1979,10 @@ function addOrgClusterSource() {
     paint: {
       'circle-color': [
         'step', ['get', 'point_count'],
-        '#b9c6ff', 50,
-        '#7f97f7', 200,
-        '#3f61e8', 1000,
-        '#1633b3'
+        '#b1ddc2', 50,
+        '#7ac4a3', 200,
+        '#1c765c', 1000,
+        '#12392f'
       ],
       'circle-radius': [
         'step', ['get', 'point_count'],
@@ -1934,48 +2010,40 @@ function addOrgClusterSource() {
     },
   });
 
-  // Unclustered points: same colour-by-section + tier-driven radius the
-  // canvas/deck.gl renderer used to apply manually. MapLibre paints them
-  // natively now, so the GPU layer can stay idle until edges arrive.
+  // At street zoom, multiple records may still share a single centroid.
+  const shared = ['>', ['get', 'shared'], 1];
   mlMap.addLayer({
     id: 'orgs-points',
     type: 'circle',
     source: 'orgs-src',
     filter: ['!', ['has', 'point_count']],
     paint: {
-      'circle-color': [
-        'match', ['get', 'f'],
-        // Same hues as the legend (AREA_COLORS); the dark hairline keeps
-        // them legible on the light basemap.
-        ...Object.entries(AREA_COLORS).flat(),
-        '#888888'
-      ],
-      'circle-radius': [
-        'match', ['get', 't'],
-        'A', 6.5,
-        'B', 5,
-        3.6
-      ],
-      'circle-opacity': [
-        'match', ['get', 't'],
-        'C', 0.6,
-        0.92
-      ],
-      'circle-stroke-width': 0.8,
-      'circle-stroke-color': 'rgba(16,22,31,0.6)',
+      'circle-color': ['case', shared, '#a93d1c',
+        ['match', ['get', 'f'], ...Object.entries(AREA_COLORS).flat(), '#888888']],
+      'circle-radius': ['case', shared, 16, ['match', ['get', 't'], 'A', 6.5, 'B', 5, 3.6]],
+      'circle-opacity': ['case', shared, 1, ['match', ['get', 't'], 'C', 0.6, 0.92]],
+      'circle-stroke-width': 1,
+      'circle-stroke-color': ['case', shared, '#ffffff', 'rgba(16,22,31,0.6)'],
     },
   });
 
+  mlMap.addLayer({
+    id: 'orgs-shared-count', type: 'symbol', source: 'orgs-src',
+    filter: ['all', ['!', ['has', 'point_count']], shared],
+    layout: {'text-field': ['to-string', ['get', 'shared']], 'text-font': ['Noto Sans Bold'], 'text-size': 12, 'text-allow-overlap': true},
+    paint: {'text-color': '#ffffff'}
+  });
   applyMaplibreFilters();
 
-  mlMap.on('click', 'orgs-clusters', (e) => {
+  mlMap.on('click', 'orgs-clusters', async (e) => {
     const f = mlMap.queryRenderedFeatures(e.point, { layers: ['orgs-clusters'] })[0];
     if (!f) return;
-    const cid = f.properties.cluster_id;
-    mlMap.getSource('orgs-src').getClusterExpansionZoom(cid, (err, zoom) => {
-      if (err) return;
-      mlMap.easeTo({ center: f.geometry.coordinates, zoom });
-    });
+    try {
+      await CommonweavePractices.expandCluster(mlMap, f);
+    } catch (error) {
+      // A filter change can invalidate a cluster while its zoom is pending.
+      console.warn('Cluster changed during expansion', error);
+    }
   });
   mlMap.on('click', 'orgs-points', (e) => {
     const f = e.features && e.features[0];
@@ -1983,7 +2051,13 @@ function addOrgClusterSource() {
     const orgId = f.properties.id;
     if (!orgId || !pointsById.has(orgId)) return;
     const node = simNodes[pointsById.get(orgId)];
-    if (!node) return;
+    if (!node || !isNodeVisible(node)) return;
+    const shared = recordsAt(node);
+    if (shared.length > 1) {
+      hideTooltip();
+      CommonweaveRecords.showPin(shared);
+      return;
+    }
     selectedNode = node;
     showDetailPanel(node);
     writeUrlState();
@@ -1996,21 +2070,18 @@ function addOrgClusterSource() {
       }
     });
   });
+  function pointTooltip(e) {
+    const props = e.features?.[0]?.properties;
+    if (!props || !pointsById.has(props.id)) return;
+    const node = simNodes[pointsById.get(props.id)];
+    // The tooltip is fixed to the viewport. MapLibre's point is canvas-relative.
+    updateTooltip(node, e.originalEvent.clientX, e.originalEvent.clientY, props.shared);
+  }
   mlMap.on('mouseenter', 'orgs-points', (e) => {
-    if (mlMap.getCanvas()) mlMap.getCanvas().style.cursor = 'pointer';
-    const f = e.features && e.features[0];
-    if (!f) return;
-    const orgId = f.properties.id;
-    const node = orgId && pointsById.has(orgId) ? simNodes[pointsById.get(orgId)] : null;
-    if (node) updateTooltip(node, e.point.x, e.point.y);
+    mlMap.getCanvas().style.cursor = 'pointer';
+    pointTooltip(e);
   });
-  mlMap.on('mousemove', 'orgs-points', (e) => {
-    const f = e.features && e.features[0];
-    if (!f) return;
-    const orgId = f.properties.id;
-    const node = orgId && pointsById.has(orgId) ? simNodes[pointsById.get(orgId)] : null;
-    if (node) updateTooltip(node, e.point.x, e.point.y);
-  });
+  mlMap.on('mousemove', 'orgs-points', pointTooltip);
   mlMap.on('mouseleave', 'orgs-points', () => {
     if (mlMap.getCanvas()) mlMap.getCanvas().style.cursor = '';
     hideTooltip();
@@ -2023,12 +2094,26 @@ function addOrgClusterSource() {
   });
 }
 
-// Apply the active section + tier filters to the unclustered points layer.
-// Cluster aggregation stays at source level (we don't repartition clusters
-// per filter - the cluster bubbles always reflect the full dataset, which
-// matches the existing UX where cluster counts are a "where are the orgs"
-// answer rather than a filtered subset).
+function recordsAt(node) {
+  return CommonweavePractices.samePin(simNodes, node).filter(isNodeVisible);
+}
+
+// Filter before clustering, and count identical pins after filtering.
 let lastGeoFilterKey = null;
+let fitPending = false;
+function fitResults() {
+  if (!mlMap || !mlMap.getSource('orgs-src') || !['geo', 'health'].includes(viewMode)) return;
+  fitPending = false;
+  const rows = simNodes.filter(isNodeVisible);
+  if (!rows.length) return;
+  const bounds = new maplibregl.LngLatBounds();
+  rows.forEach(n => bounds.extend([n.lo, n.la]));
+  const bar = document.getElementById('viewport-health').offsetHeight;
+  const room = document.getElementById('ml-map').offsetHeight;
+  const padding = room > bar + 100 ? {left: 36, right: 36, top: 36, bottom: bar + 36} : 12;
+  mlMap.fitBounds(bounds, {padding, maxZoom: 11, duration: 0});
+}
+window._fitResults = () => { fitPending = true; fitResults(); };
 function applyMaplibreFilters() {
   if (!mlMap || !mlMap.getLayer('orgs-points')) return;
   const visible = new Set(simNodes.filter(isNodeVisible).map(p => p.id));
@@ -2036,7 +2121,8 @@ function applyMaplibreFilters() {
   if (key !== lastGeoFilterKey) {
     lastGeoFilterKey = key;
     // Filter the source, so cluster counts and unclustered points agree.
-    mlMap.getSource('orgs-src').setData({ type: 'FeatureCollection', features: orgsFeatureCollection.features.filter(f => visible.has((f.properties || {}).id || f.id)) });
+    const features = orgsFeatureCollection.features.filter(f => visible.has(f.properties.id || f.id));
+    mlMap.getSource('orgs-src').setData({ type: 'FeatureCollection', features: CommonweavePractices.countPins(features) });
   }
   mlMap.setFilter('orgs-points', ['!', ['has', 'point_count']]);
 }
@@ -2416,7 +2502,7 @@ function setupRegions() {
   const resetBtn = document.createElement('button');
   resetBtn.className = 'region-btn reset-btn';
   resetBtn.textContent = 'Reset view';
-  resetBtn.addEventListener('click', () => fitView(true));
+  resetBtn.addEventListener('click', () => viewMode === 'network' ? fitView(true) : fitResults());
   regionsEl.appendChild(resetBtn);
 
   if (viewMode === 'network') {
@@ -2472,6 +2558,7 @@ function setupMobile() {
     fab.setAttribute('aria-expanded', String(sheet.classList.contains('open')));
   });
   document.addEventListener('keydown', e => {
+    if (document.getElementById('more-records').open) return;
     if (e.key === 'Escape') { sheet.classList.remove('open'); fab.classList.remove('open'); fab.setAttribute('aria-expanded', 'false'); hideDetailPanel(); }
   });
   const content = document.getElementById('sheet-content');
@@ -2619,6 +2706,7 @@ async function main() {
       'Network view could not load. Pins are approximate and connections are suggestions.';
   }
   if (typeof maplibregl === 'undefined') disableBasemap();
+  CommonweaveRecords.init();
   setupSidebar(tierCounts);
   setupMobile();
   updateStats(allPoints.length, allEdges.length, tierCounts);
@@ -2668,7 +2756,7 @@ async function main() {
     if (isRestoringUrl) return;
     applyUrlState();
     setViewMode(viewMode);
-    if (window.CommonweaveSearch) window.CommonweaveSearch.refresh();
+    if (window.CommonweaveSearch) window.CommonweaveSearch.run();
     syncTierButtons();
     syncHighConfidenceToggle();
     document.querySelectorAll('.filter-btn').forEach(b => {

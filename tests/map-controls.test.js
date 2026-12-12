@@ -23,7 +23,7 @@ async function harness() {
     _setDiscoveryResultIds(ids) { visible = Array.from(ids); },
     _resetDiscoveryFilters() { resetCount++; },
     matchMedia() { return { matches: false }; } });
-  for (const file of ['pathways.js', 'search.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '../assets/js/map', file), 'utf8'), context);
+  for (const file of ['practices.js', 'pathways.js', 'search.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '../assets/js/map', file), 'utf8'), context);
   await context.CommonweaveSearch.init();
   function descendants(node) { return [node, ...node.children.flatMap(descendants)]; }
   const results = () => descendants(elements.get('discovery-list-results'));
@@ -82,4 +82,15 @@ test('candidate paging does not truncate the set shown on the map', async () => 
   assert.equal(h.buttons('Use in this plan').length, 2);
   assert.equal(h.buttons('Next candidates')[0].disabled, true);
   assert.equal(h.visible().length, 8);
+});
+
+test('changing or clearing the practice updates the actual list and visible IDs', async () => {
+  const h = await harness();
+  h.context.allPoints[0].n = 'Springfield Repair Café';
+  h.change('need-practice', 'reuse');
+  assert.deepEqual(h.visible(), ['us-0']);
+  assert.ok(h.results().some(n => n.textContent.includes('repair cafe')));
+  h.elements.get('need-clear').click();
+  assert.equal(h.elements.get('need-practice').value, '');
+  assert.equal(h.visible().length, 9);
 });
