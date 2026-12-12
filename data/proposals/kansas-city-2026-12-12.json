@@ -1,0 +1,499 @@
+{
+  "schema_version": 1,
+  "status": "pending_maintainer_review",
+  "proposals": [
+    {
+      "proposal_id": "kc-20261212-manheim",
+      "operation": "add",
+      "changes": {
+        "name": "Manheim Park Garden Conservancy",
+        "country_code": "US",
+        "description": "The conservancy runs Manheim Gardens, a volunteer-run neighborhood garden with shared growing space and free produce for neighbors. It names Manheim Community Land Trust as a partner.",
+        "website": "https://manheimgardens.org/About",
+        "source": "organization_website",
+        "framework_area": "food",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://manheimgardens.org/About"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://manheimgardens.org/About",
+          "excerpt": "Reviewer summary (paraphrased) — The conservancy runs Manheim Gardens, a volunteer-run neighborhood garden with shared growing space and free produce for neighbors. It names Manheim Community Land Trust as a partner. Use Get Involved to look for work sessions or ask about the committees.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-giving-grove",
+      "operation": "add",
+      "changes": {
+        "name": "Giving Grove, Inc.",
+        "country_code": "US",
+        "description": "Giving Grove, Inc. grew out of Kansas City Community Gardens and became a separate nonprofit in 2017. It supports community orchard programs across cities.",
+        "website": "https://kccg.org/wp-content/uploads/2026/01/New-Steward-Handbook-2026.pdf#page=4",
+        "source": "organization_website",
+        "framework_area": "food"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public program or organization. Omit granular location because the source describes a broader network, activity or catchment."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://kccg.org/wp-content/uploads/2026/01/New-Steward-Handbook-2026.pdf#page=4"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area"
+          ],
+          "url": "https://kccg.org/wp-content/uploads/2026/01/New-Steward-Handbook-2026.pdf#page=4",
+          "excerpt": "Reviewer summary (paraphrased) — Giving Grove, Inc. grew out of Kansas City Community Gardens and became a separate nonprofit in 2017. It supports community orchard programs across cities. For a Kansas City planting, work through the local KCCG team. Read the steward duties before committing.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-marc",
+      "operation": "add",
+      "changes": {
+        "name": "Mid-America Regional Council",
+        "country_code": "US",
+        "description": "The Mid-America Regional Council explains how Double Up Food Bucks matches eligible produce purchases for SNAP users at participating markets and stores.",
+        "website": "https://marc.org/aging-health/food-access",
+        "source": "organization_website",
+        "framework_area": "food"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public program or organization. Omit granular location because the source describes a broader network, activity or catchment."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://marc.org/aging-health/food-access"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area"
+          ],
+          "url": "https://marc.org/aging-health/food-access",
+          "excerpt": "Reviewer summary (paraphrased) — The Mid-America Regional Council explains how Double Up Food Bucks matches eligible produce purchases for SNAP users at participating markets and stores. Check participating locations and current limits. MARC also helps run RecycleSpot for local reuse and recycling.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "name",
+            "description"
+          ],
+          "url": "https://www.recyclespot.org/about",
+          "excerpt": "Reviewer summary (paraphrased) — RecycleSpot identifies the Mid-America Regional Council and its solid waste district as the organizations behind the initiative.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-joco",
+      "operation": "add",
+      "changes": {
+        "name": "Johnson County Library",
+        "country_code": "US",
+        "description": "The Black & Veatch MakerSpace at Central Resource Library offers shared equipment in Overland Park. Reservations cover one machine at a time.",
+        "website": "https://libcal.jocolibrary.org/spaces?lid=5826",
+        "source": "organization_website",
+        "framework_area": "education",
+        "city": "Overland Park",
+        "state_province": "KS"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://libcal.jocolibrary.org/spaces?lid=5826"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://libcal.jocolibrary.org/spaces?lid=5826",
+          "excerpt": "Reviewer summary (paraphrased) — The Black & Veatch MakerSpace at Central Resource Library offers shared equipment in Overland Park. Reservations cover one machine at a time. Choose a machine, check its requirements and reserve a slot. Look for same-day availability if a time opens up.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-clay",
+      "operation": "add",
+      "changes": {
+        "name": "KC Clay Guild",
+        "country_code": "US",
+        "description": "KC Clay Guild offers open studio time for wheel throwing and handbuilding in Kansas City, Missouri. Members and nonmembers can use the studio at different hourly rates.",
+        "website": "https://kcclayguild.org/open-studio",
+        "source": "organization_website",
+        "framework_area": "recreation_arts",
+        "city": "Kansas City",
+        "state_province": "MO"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://kcclayguild.org/open-studio"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://kcclayguild.org/open-studio",
+          "excerpt": "Reviewer summary (paraphrased) — KC Clay Guild offers open studio time for wheel throwing and handbuilding in Kansas City, Missouri. Members and nonmembers can use the studio at different hourly rates. Check pricing for materials and firing. Open studio is drop-in and depends on space.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "name",
+            "description"
+          ],
+          "url": "https://kcclayguild.org/membership",
+          "excerpt": "Reviewer summary (paraphrased) — Membership reduces the hourly studio fee and helps maintain the equipment.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-berkshire",
+      "operation": "add",
+      "changes": {
+        "name": "Berkshire Village Townhouses, Inc.",
+        "country_code": "US",
+        "description": "Berkshire Village is a housing cooperative in Kansas City, Kansas. Members elect other members to a board that sets cooperative policy.",
+        "website": "https://www.berkshirevillage.org/about-berkshire/",
+        "source": "organization_website",
+        "framework_area": "housing_land",
+        "city": "Kansas City",
+        "state_province": "KS"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.berkshirevillage.org/about-berkshire/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://www.berkshirevillage.org/about-berkshire/",
+          "excerpt": "Reviewer summary (paraphrased) — Berkshire Village is a housing cooperative in Kansas City, Kansas. Members elect other members to a board that sets cooperative policy. Read the bylaws and occupancy rules. Ask the office about current availability and required payments.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-wyco",
+      "operation": "add",
+      "changes": {
+        "name": "Build WyCo",
+        "country_code": "US",
+        "description": "Build WyCo offers housing counseling and homebuyer classes in Kansas City, Kansas. Its former name was Community Housing of Wyandotte County.",
+        "website": "https://buildwyco.org/education/",
+        "source": "organization_website",
+        "framework_area": "housing_land",
+        "city": "Kansas City",
+        "state_province": "KS"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://buildwyco.org/education/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://buildwyco.org/education/",
+          "excerpt": "Reviewer summary (paraphrased) — Build WyCo offers housing counseling and homebuyer classes in Kansas City, Kansas. Its former name was Community Housing of Wyandotte County. Choose between a group class and one-on-one counseling. Ask whether the counselor covers cooperative shares or ground leases.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "name",
+            "description"
+          ],
+          "url": "https://buildwyco.org/brand-update-faqs/",
+          "excerpt": "Reviewer summary (paraphrased) — Community Housing of Wyandotte County, previously known as CHWC, now uses Build WyCo.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-credit",
+      "operation": "add",
+      "changes": {
+        "name": "Kansas City Credit Union",
+        "country_code": "US",
+        "description": "Members of Kansas City Credit Union have equal ownership and one vote in elections for board and supervisory committee representatives.",
+        "website": "https://kansascitycreditunion.com/membership/",
+        "source": "organization_website",
+        "framework_area": "cooperatives"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public program or organization. Omit granular location because the source describes a broader network, activity or catchment."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://kansascitycreditunion.com/membership/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area"
+          ],
+          "url": "https://kansascitycreditunion.com/membership/",
+          "excerpt": "Reviewer summary (paraphrased) — Members of Kansas City Credit Union have equal ownership and one vote in elections for board and supervisory committee representatives. Read the membership criteria. Living, working or worshipping in Jackson, Cass or Clay County is one route.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-library",
+      "operation": "add",
+      "changes": {
+        "name": "Kansas City, Kansas Public Library",
+        "country_code": "US",
+        "description": "Kansas City, Kansas Public Library brings mobile library services and programming to stops in Wyandotte County. Weather can affect service.",
+        "website": "https://www.kckpl.org/hours-locations/mobile",
+        "source": "organization_website",
+        "framework_area": "education",
+        "city": "Kansas City",
+        "state_province": "KS"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.kckpl.org/hours-locations/mobile"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://www.kckpl.org/hours-locations/mobile",
+          "excerpt": "Reviewer summary (paraphrased) — Kansas City, Kansas Public Library brings mobile library services and programming to stops in Wyandotte County. Weather can affect service. Choose a mobile library route and check cancellations before heading to a stop.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-bpu",
+      "operation": "add",
+      "changes": {
+        "name": "Kansas City Board of Public Utilities",
+        "country_code": "US",
+        "description": "A locally elected board governs this community-owned water and electric utility serving Wyandotte County and parts of Johnson County.",
+        "website": "https://bpu.com/about/",
+        "source": "organization_website",
+        "framework_area": "energy_digital"
+      },
+      "visibility_review": {
+        "decision": "country_only",
+        "reason": "Public program or organization. Omit granular location because the source describes a broader network, activity or catchment."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://bpu.com/about/"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area"
+          ],
+          "url": "https://bpu.com/about/",
+          "excerpt": "Reviewer summary (paraphrased) — A locally elected board governs this community-owned water and electric utility serving Wyandotte County and parts of Johnson County. Find the next public meeting and read the rules for public comments and remote access.",
+          "checked_at": "2026-12-12"
+        },
+        {
+          "fields": [
+            "name",
+            "description"
+          ],
+          "url": "https://bpu.com/about/policies/board-rules-of-procedure/",
+          "excerpt": "Reviewer summary (paraphrased) — The utility publishes procedural rules for its elected board, including public meetings.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "proposal_id": "kc-20261212-lenexa",
+      "operation": "add",
+      "changes": {
+        "name": "City of Lenexa",
+        "country_code": "US",
+        "description": "Lenexa’s Adopt-A-Spot program provides supplies and training to volunteers who commit to three cleanups per year for two years.",
+        "website": "https://www.lenexa.com/Events-Activities/Get-Involved/Volunteer-Opportunities/Adopt-A-Spot",
+        "source": "organization_website",
+        "framework_area": "ecology",
+        "city": "Lenexa",
+        "state_province": "KS"
+      },
+      "visibility_review": {
+        "decision": "public",
+        "reason": "Public institution or public-facing program. Only the published city and state are included, without addresses or coordinates."
+      },
+      "reuse": {
+        "basis": "original_factual_summary",
+        "url": "https://www.lenexa.com/Events-Activities/Get-Involved/Volunteer-Opportunities/Adopt-A-Spot"
+      },
+      "review": {
+        "decision": "pending",
+        "reviewer": ""
+      },
+      "evidence": [
+        {
+          "fields": [
+            "name",
+            "country_code",
+            "description",
+            "website",
+            "source",
+            "framework_area",
+            "city",
+            "state_province"
+          ],
+          "url": "https://www.lenexa.com/Events-Activities/Get-Involved/Volunteer-Opportunities/Adopt-A-Spot",
+          "excerpt": "Reviewer summary (paraphrased) — Lenexa’s Adopt-A-Spot program provides supplies and training to volunteers who commit to three cleanups per year for two years. Choose a location and check whether your group can cover all six sessions before applying.",
+          "checked_at": "2026-12-12"
+        }
+      ]
+    }
+  ]
+}

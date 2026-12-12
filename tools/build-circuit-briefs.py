@@ -568,15 +568,16 @@ def render_manifest(groups: list[dict], circuits: dict, stats: dict) -> str:
 
 def render_sitemap(groups: list[dict], stats: dict) -> str:
     lastmod = "2026-09-06"  # Public page/navigation revision; source snapshot dates stay separate.
-    # Only pages actually changed by the discovery revision get a newer date.
-    revised = {f"{SITE_ORIGIN}/{path}" for path in (
-        '', 'knowledge.html', 'map.html', 'doc.html?file=README',
-        'find-community-organizations.html',
+    revisions = {f"{SITE_ORIGIN}/{path}": "2026-12-12" for path in (
+        '', 'map.html', 'doc.html?file=README', 'kansas-city.html',
     )}
+    for path in ('knowledge.html', 'find-community-organizations.html'):
+        revisions[f"{SITE_ORIGIN}/{path}"] = "2026-11-03"
     urls = [
         (f"{SITE_ORIGIN}/", "1.0"),
         (f"{SITE_ORIGIN}/knowledge.html", "1.0"),
         (f"{SITE_ORIGIN}/directory.html", "0.7"),
+        (f"{SITE_ORIGIN}/kansas-city.html", "0.8"),
         (f"{SITE_ORIGIN}/map.html", "0.9"),
         (f"{SITE_ORIGIN}/participate.html", "0.8"),
         (f"{SITE_ORIGIN}/briefs/index.html", "0.8"),
@@ -589,7 +590,7 @@ def render_sitemap(groups: list[dict], stats: dict) -> str:
         for group in groups
     )
     entries = "\n".join(
-        f"  <url><loc>{html(url)}</loc><lastmod>{'2026-11-03' if url in revised else html(lastmod)}</lastmod><priority>{priority}</priority></url>"
+        f"  <url><loc>{html(url)}</loc><lastmod>{html(revisions.get(url, lastmod))}</lastmod><priority>{priority}</priority></url>"
         for url, priority in urls
     )
     return (
